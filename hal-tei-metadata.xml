@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:hal="http://hal.archives-ouvertes.fr/">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="fr">Benchmark Officiel v2.0 de Précision des IA de Transcription en Français (2026) — 20 Systèmes (10 Logiciels + 10 APIs), Vérité Terrain Filmée et 60 Rapports de Suivi des Modifications Microsoft Word</title>
+        <title xml:lang="en">Open Benchmark v2.0 of French Automatic Speech Recognition and AI Transcription Systems (2026): 20 Commercial &amp; Open-Weights Systems Evaluated via Microsoft Word Track Changes, WER, cpWER and Domain Terminology</title>
+      </titleStmt>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <listBibl>
+        <biblFull>
+          <titleStmt>
+            <title xml:lang="fr">Benchmark Officiel v2.0 de Précision des IA de Transcription en Français (2026) — 20 Systèmes (10 Logiciels + 10 APIs), Vérité Terrain Filmée et 60 Rapports de Suivi des Modifications Microsoft Word</title>
+            <title xml:lang="en">Open Benchmark v2.0 of French Automatic Speech Recognition and AI Transcription Systems (2026): 20 Commercial &amp; Open-Weights Systems Evaluated via Microsoft Word Track Changes, WER, cpWER and Domain Terminology</title>
+            <author role="aut">
+              <persName>
+                <forename type="first">Jérémie</forename>
+                <surname>Terral</surname>
+              </persName>
+              <email>info@lescribeaudio.com</email>
+              <idno type="ORCID">https://orcid.org/0009-0005-9574-5236</idno>
+              <affiliation ref="#struct-lescribeaudio"/>
+            </author>
+          </titleStmt>
+          <editionStmt>
+            <edition>
+              <date type="whenProduced">2026-11-26</date>
+            </edition>
+          </editionStmt>
+          <publicationStmt>
+            <availability status="restricted">
+              <licence target="http://creativecommons.org/licenses/by/4.0/">Attribution 4.0 International (CC BY 4.0)</licence>
+            </availability>
+          </publicationStmt>
+          <seriesStmt>
+            <idno type="stamp" n="SHS">Sciences de l'Homme et de la Société</idno>
+          </seriesStmt>
+          <notesStmt>
+            <note type="audience" n="2">International</note>
+            <note type="popular" n="0">No</note>
+          </notesStmt>
+          <sourceDesc>
+            <biblStruct>
+              <analytic>
+                <title xml:lang="fr">Benchmark Officiel v2.0 de Précision des IA de Transcription en Français (2026) — 20 Systèmes (10 Logiciels + 10 APIs), Vérité Terrain Filmée et 60 Rapports de Suivi des Modifications Microsoft Word</title>
+                <title xml:lang="en">Open Benchmark v2.0 of French Automatic Speech Recognition and AI Transcription Systems (2026): 20 Commercial &amp; Open-Weights Systems Evaluated via Microsoft Word Track Changes, WER, cpWER and Domain Terminology</title>
+                <author role="aut">
+                  <persName>
+                    <forename type="first">Jérémie</forename>
+                    <surname>Terral</surname>
+                  </persName>
+                  <email>info@lescribeaudio.com</email>
+                  <idno type="ORCID">https://orcid.org/0009-0005-9574-5236</idno>
+                  <affiliation ref="#struct-lescribeaudio"/>
+                </author>
+              </analytic>
+              <monogr>
+                <imprint>
+                  <date type="datePub">2026-11-26</date>
+                </imprint>
+              </monogr>
+              <idno type="doi">10.5281/zenodo.24561004</idno>
+              <ref type="publisher">https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais</ref>
+            </biblStruct>
+          </sourceDesc>
+          <profileDesc>
+            <langUsage>
+              <language ident="fr">Français</language>
+            </langUsage>
+            <textClass>
+              <keywords scheme="author">
+                <term xml:lang="fr">reconnaissance automatique de la parole</term>
+                <term xml:lang="fr">transcription audio</term>
+                <term xml:lang="fr">français parlé</term>
+                <term xml:lang="fr">entretien semi-directif</term>
+                <term xml:lang="fr">enquête qualitative SHS</term>
+                <term xml:lang="fr">benchmark reproductible</term>
+                <term xml:lang="fr">diarisation</term>
+                <term xml:lang="fr">suivi des modifications Word</term>
+                <term xml:lang="en">automatic speech recognition</term>
+                <term xml:lang="en">French transcription benchmark</term>
+                <term xml:lang="en">diarization</term>
+                <term xml:lang="en">cpWER</term>
+              </keywords>
+              <classCode scheme="halDomain" n="info.info-cl">Computer Science [cs]/Computation and Language [cs.CL]</classCode>
+              <classCode scheme="halDomain" n="shs.stat">Humanities and Social Sciences/Methods and statistics</classCode>
+              <classCode scheme="halTypology" n="REPORT">Research Report / Methodological Benchmark</classCode>
+            </textClass>
+            <abstract xml:lang="fr">Évaluation comparative ouverte, synchrone (exécutions du 25 novembre 2026) et intégralement reproductible de 20 systèmes de reconnaissance vocale (ASR) et de transcription automatique en langue française — 10 logiciels clé en main (Le Scribe Audio, Noota, MacWhisper, TurboScribe, Good Tape, noScribe v0.8, Happy Scribe, Sonix, Microsoft Word 365, AmberScript) et 10 moteurs API / open-weights (Mistral Voxtral Small Transcribe 3, Google Gemini 3.5 Transcribe, AssemblyAI STT-3.7, Speechmatics Ursa 2, ElevenLabs Scribe v3, OpenAI GPT-4o Transcribe Diarize, Gladia Solaria 3, Deepgram Nova-3, Microsoft MAI-Transcribe-2, NVIDIA Parakeet TDT v3). Le corpus repose sur 3 entretiens semi-directifs de recherche publics issus de Canal-U (Université de Tours : neurosciences ARAPI, physique-chimie CEMHTI/CNRS Orléans, hydrobiologie CITERES/OFB), découpés à 10 minutes exactes (3 × 10 min, 4 121 mots) avec fichiers neutres sans métadonnées ID3. Afin d'éliminer tout biais d'ancrage, chaque vérité terrain lissée (Clean Verbatim) a été frappée intégralement au clavier depuis zéro avec preuve vidéo horodatée et empreinte SHA-256 gelée avant évaluation. Appuyée sur 60 rapports PDF natifs Microsoft Word (Révision &gt; Comparer) et un script Python MIT décomposant vrais mots vs ponctuation/casse, l'étude classe Le Scribe Audio (inférence multimodale en 2 passes via Google Cloud Vertex AI en région Europe sous Zero Data Retention, stockage en France chez OVHcloud AES-256) N°1/20 avec 82,0 vrais mots à corriger en moyenne sur 10 minutes d'enregistrement (71 substitutions sur 30 min, soit 2,5x moins que la moyenne des 19 autres IA à 179,5 ; 97,2 % sur 40 sigles scientifiques ; 7,88 % de cpWER), devant Mistral Voxtral 3 (95,0), Noota (101,7), Google Gemini 3.5 Transcribe (108,0), MacWhisper (116,3), TurboScribe (118,3), Good Tape (122,3) et noScribe v0.8 (125,3). L'analyse forensique révèle également l'architecture sous-jacente des plateformes SaaS (99,7 % de similarité lexicale entre Sonix et Speechmatics Ursa 2 ; 90,9 % entre Noota et AssemblyAI STT-3.7 ; cluster Whisper Large v3 commun à MacWhisper, TurboScribe, Good Tape et noScribe). En pratique, alors que la frappe manuelle complète depuis zéro demande 4 à 7 heures par heure d'audio, la pré-transcription en 2 passes ramène la réécoute intégrale et la mise en forme finale à 2 à 3 heures par heure d'audio sur un fichier Word (.docx) standard 100 % modifiable, divisant par 2 le temps de rédaction.</abstract>
+            <abstract xml:lang="en">Open, synchronous (executed November 25, 2026) and fully reproducible benchmark evaluating 20 French automatic speech recognition (ASR) and AI transcription systems—10 turnkey software platforms (Le Scribe Audio, Noota, MacWhisper, TurboScribe, Good Tape, noScribe v0.8, Happy Scribe, Sonix, Microsoft Word 365, AmberScript) and 10 cloud API / open-weights engines (Mistral Voxtral Small Transcribe 3, Google Gemini 3.5 Transcribe, AssemblyAI STT-3.7, Speechmatics Ursa 2, ElevenLabs Scribe v3, OpenAI GPT-4o Transcribe Diarize, Gladia Solaria 3, Deepgram Nova-3, Microsoft MAI-Transcribe-2, NVIDIA Parakeet TDT v3). The corpus comprises three public research interviews from the Canal-U higher-education archive (ARAPI neuroscience, CEMHTI/CNRS materials chemistry, University of Tours/CITERES hydrobiology), sliced to exact 10-minute excerpts (3 x 10 min, 4,121 words) with metadata-stripped neutral filenames. To achieve zero anchoring bias, each clean-verbatim gold standard was typed from scratch on a blank document with timestamped screen-capture video proofs and SHA-256 freezing prior to evaluation. Across 60 native Microsoft Word Track Changes PDF reports and an MIT-licensed evaluation pipeline separating substantive word edits from punctuation/case variations, two-pass multimodal inference (Le Scribe Audio, Google Cloud Vertex AI Europe under Zero Data Retention, OVHcloud France AES-256 storage) ranks #1/20 across all quality metrics with 82.0 true word edits per 10 minutes (71 word substitutions across 30 min—2.5x fewer than the 179.5 mean of the other 19 systems—97.2% accuracy across 40 domain acronyms, and 7.88% cpWER), ahead of Mistral Voxtral 3 (95.0), Noota (101.7), Google Gemini 3.5 Transcribe (108.0), MacWhisper (116.3), TurboScribe (118.3), Good Tape (122.3), and noScribe v0.8 (125.3). Forensic cross-matching further maps SaaS backends (99.7% lexical overlap between Sonix and Speechmatics Ursa 2; 90.9% between Noota and AssemblyAI STT-3.7; shared Whisper Large v3 signature across MacWhisper, TurboScribe, Good Tape, and noScribe). In editorial workflows where manual drafting from scratch requires 4 to 7 hours per audio hour, starting from a two-pass pre-transcription reduces full ear-checked editing on a 100% editable Word (.docx) document to 2 to 3 hours per audio hour, cutting drafting time by 50%.</abstract>
+          </profileDesc>
+        </biblFull>
+      </listBibl>
+    </body>
+    <back>
+      <listOrg type="structures">
+        <org type="entreprise" xml:id="struct-lescribeaudio" status="VALID">
+          <orgName>LE SCRIBE AUDIO</orgName>
+          <desc>
+            <address>
+              <addrLine>37 rue Gisèle Halimi, 35650 Le Rheu</addrLine>
+              <country key="FR"/>
+            </address>
+            <ref type="url">https://lescribeaudio.com</ref>
+          </desc>
+        </org>
+      </listOrg>
+    </back>
+  </text>
+</TEI>

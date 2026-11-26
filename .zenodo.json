@@ -1,0 +1,69 @@
+{
+  "upload_type": "dataset",
+  "publication_date": "2026-11-26",
+  "version": "2.0.0",
+  "title": "Benchmark Officiel v2.0 de Précision des IA de Transcription en Français (2026) — 20 Systèmes (10 Logiciels + 10 APIs), Vérité Terrain Filmée & 60 Rapports de Suivi des Modifications Microsoft Word",
+  "creators": [
+    {
+      "name": "LE SCRIBE AUDIO",
+      "affiliation": "Le Scribe Audio (Le Rheu / Rennes, France)"
+    },
+    {
+      "name": "Terral, Jérémie",
+      "affiliation": "LE SCRIBE AUDIO (Le Rheu / Rennes, France)",
+      "orcid": "0009-0005-9574-5236"
+    }
+  ],
+  "description": "<p><strong>Benchmark ouvert v2.0 (exécutions synchrones du 25 novembre 2026)</strong> évaluant <strong>20 solutions de transcription audio IA en français</strong> — <strong>10 logiciels clé en main</strong> (SaaS, bureautique et locaux) et <strong>10 moteurs API / open-weights</strong> — sur <strong>3 entretiens semi-directifs de recherche publics</strong> issus de la vidéothèque numérique <em>Canal-U</em> (Université de Tours : neurosciences ARAPI, physique-chimie des matériaux CEMHTI/CNRS Orléans, hydrobiologie CITERES/OFB). Chaque extrait porte sur exactement <strong>10 minutes d'enregistrement</strong> (30 min cumulées, 4 121 mots de vérité terrain), nommés de façon strictement neutre (<code>sample_01.mp3</code> à <code>sample_03.mp3</code>, métadonnées ID3 supprimées via <code>ffmpeg -map_metadata -1</code>).</p><p><strong>Protocole anti-biais &amp; auditabilité intégrale :</strong> (1) Une vérité terrain lissée (<em>Clean Verbatim</em>) unique par extrait, frappée intégralement au clavier depuis un document vierge sans aucun modèle IA (zéro biais d'ancrage), avec <strong>3 preuves vidéo de capture d'écran horodatées</strong> publiées sur YouTube et empreintes cryptographiques <code>SHA-256</code> gelées avant évaluation ; (2) <strong>60 rapports PDF natifs Microsoft Word</strong> (<code>Révision &gt; Comparer</code>) accompagnés des 60 fichiers <code>.docx</code> comparés, de toutes les sorties brutes et pré-normalisées des 20 systèmes, et du script Python MIT (<code>run_benchmark_eval.py</code>) dissociant mécaniquement les <strong>vrais mots à corriger</strong> des variations stylistiques de ponctuation/casse (<code>&lt;w:ins&gt;</code>/<code>&lt;w:del&gt;</code>), tout en calculant le <code>WER</code>, le <code>WER hors disfluences</code>, le <code>cpWER</code> (diarisation), la précision sur 40 sigles scientifiques, le facteur temps réel <code>e2e-RTF</code> et un <em>paired bootstrap</em> à 10 000 tirages.</p><p><strong>Principaux résultats sur 10 minutes d'enregistrement (moyenne sur 3 entretiens) :</strong> <strong>Le Scribe Audio</strong> (pipeline multimodal en 2 passes via Google Cloud Vertex AI en région Europe sans conservation ni entraînement — Zero Data Retention — et stockage en France chez OVHcloud en AES-256) se classe <strong>N°1/20</strong> sur l'ensemble des indicateurs de qualité avec <strong>82,0 vrais mots à corriger</strong> (<code>99 / 97 / 50</code> ; <code>206,0</code> révisions totales avec ponctuation/casse), <strong>71 mots faux / substitutions</strong> sur 30 min (<strong>2,5× moins</strong> que la moyenne des 19 autres IA à <code>179,5</code>), <strong>97,2 %</strong> d'exactitude sur les 40 sigles scientifiques et <strong>7,88 %</strong> de <code>cpWER</code>, devant <strong>Mistral Voxtral Small Transcribe 3</strong> (<code>95,0</code> vrais mots, <code>117</code> subst., <code>8,43 %</code> cpWER), <strong>Noota</strong> (<code>101,7</code>), <strong>Google Gemini 3.5 Transcribe</strong> (<code>108,0</code>), <strong>MacWhisper</strong> (<code>116,3</code>), <strong>TurboScribe</strong> (<code>118,3</code>), <strong>Good Tape</strong> (<code>122,3</code>), <strong>noScribe v0.8</strong> (<code>125,3</code>), <strong>Happy Scribe</strong> (<code>129,0</code>), <strong>AssemblyAI STT-3.7</strong> (<code>138,0</code>), <strong>Sonix</strong> (<code>141,3</code> — empreinte lexicale à <code>99,7 %</code> identique à <strong>Speechmatics Ursa 2</strong> à <code>141,7</code>), <strong>ElevenLabs Scribe v3</strong> (<code>153,3</code>), <strong>OpenAI GPT-4o Transcribe Diarize</strong> (<code>160,3</code>), <strong>Microsoft Word 365</strong> (<code>161,0</code>), <strong>AmberScript</strong> (<code>162,7</code>), <strong>Gladia Solaria 3</strong> (<code>179,0</code>), <strong>Deepgram Nova-3</strong> (<code>182,0</code>), <strong>Microsoft MAI-Transcribe-2</strong> (<code>211,7</code>) et <strong>NVIDIA Parakeet TDT v3</strong> (<code>220,3</code>).</p><p><strong>Impact opérationnel mesuré :</strong> alors que la frappe manuelle complète depuis zéro demande 4 à 7 heures de travail au casque par heure d'audio, une pré-transcription en 2 passes ramène la réécoute intégrale et la mise en forme finale à <strong>2 à 3 heures par heure d'audio</strong> sur un fichier Word (<code>.docx</code>) standard 100 % modifiable, divisant par 2 le temps de rédaction.</p><p><strong>Accès libre aux 60 preuves PDF, explorateur interactif et protocole complet :</strong> <a href=\"https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais\">https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais</a> · Archive ouverte CNRS HAL : <a href=\"https://hal.science/hal-05865820\">https://hal.science/hal-05865820</a>.</p>",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "language": "fra",
+  "keywords": [
+    "transcription automatique",
+    "reconnaissance vocale",
+    "speech-to-text",
+    "français",
+    "benchmark ASR",
+    "sciences humaines et sociales",
+    "diarisation",
+    "cpWER",
+    "Whisper",
+    "Voxtral",
+    "Canal-U",
+    "entretien semi-directif",
+    "suivi des modifications Word",
+    "Le Scribe Audio"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-technicalnote",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://hal.science/hal-05865820",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-report",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://lescribeaudio.com/logiciels-transcription-automatique-tutoriel-comparatif",
+      "relation": "isReferencedBy",
+      "resource_type": "publication-article",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://lescribeaudio.com/transcription-audio-enquete-qualitative",
+      "relation": "isReferencedBy",
+      "resource_type": "publication-technicalnote",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://lescribeaudio.com/comparatif-whisper-le-scribe-audio",
+      "relation": "isReferencedBy",
+      "resource_type": "publication-article",
+      "scheme": "url"
+    }
+  ]
+}

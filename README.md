@@ -1,116 +1,123 @@
-# Benchmarks Officiels de Précision des IA de Transcription en Français (2026 — `v1.1.0`) — Corpus Canal-U & 60 Preuves PDF
+---
+license: cc-by-4.0
+language:
+  - fr
+pretty_name: "Benchmark Officiel v2.0 de Précision des IA de Transcription en Français (20 Systèmes, 60 PDF Word)"
+size_categories:
+  - n<1K
+task_categories:
+  - automatic-speech-recognition
+tags:
+  - french
+  - speech-to-text
+  - asr-benchmark
+  - whisper
+  - voxtral
+  - diarization
+  - cpwer
+  - canal-u
+  - shs
+---
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24215193.svg)](https://doi.org/10.5281/zenodo.24215193)
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Format: Frictionless Data Package](https://img.shields.io/badge/Standard-Frictionless_Data_Package-0f172a.svg)](./datapackage.json)
-[![Preuves PDF: 60 Rapports Word](https://img.shields.io/badge/Preuves_V%C3%A9rifiables-60_PDF_Word-d97706.svg)](https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais)
+# Benchmark v2.0 — Transcription Audio IA en Français (20 Systèmes, Corpus Canal-U, Vérité Terrain Lissée)
 
-Jeu de données ouvert (`CSV`, `JSON`, `datapackage.json` compatible **data.gouv.fr** / **OpenAIRE** et `.zenodo.json` compatible **Zenodo / DataCite**) documentant l'évaluation comparative de **11 solutions de reconnaissance vocale (ASR) et de transcription automatique** sur de la parole francophone spontanée, académique et professionnelle, appuyée par **60 rapports PDF générés mécaniquement par l'outil `Révision > Comparer` de Microsoft Word**.
+[![DOI v2.0.0](https://zenodo.org/badge/DOI/10.5281/zenodo.24561004.svg)](https://doi.org/10.5281/zenodo.24561004)
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24087382.svg)](https://doi.org/10.5281/zenodo.24087382)
+[![HAL](https://img.shields.io/badge/CNRS_HAL-hal--05865820-1e3a8a.svg)](https://hal.science/hal-05865820)
+[![License: CC BY 4.0](https://img.shields.io/badge/Data-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![License: MIT](https://img.shields.io/badge/Scripts-MIT-green.svg)](./LICENSE)
 
-- **DOI officiel CERN / Zenodo (`v1.1.0`)** : [https://doi.org/10.5281/zenodo.24215193](https://doi.org/10.5281/zenodo.24215193) *(v1.0.0 : `10.5281/zenodo.24087383` — DOI conceptuel toutes versions : `10.5281/zenodo.24087382`)*
-- **Page canonique et consultation directe des 60 PDF** : [https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais](https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais)
-- **Éditeur du jeu de données** : **LE SCRIBE AUDIO** (Le Rheu / Rennes, France — `info@lescribeaudio.com` — `+33 9 61 44 46 64`)
-- **Licence** : Creative Commons Attribution 4.0 International (`CC-BY-4.0`)
+> **Statut : `v2.0.0` complet, publié et figé** — Toutes les transcriptions des **20 systèmes** (10 logiciels clé en main + 10 moteurs API / open-weights) ont été générées le **25 novembre 2026** sur les mêmes 3 extraits neutres de **10 minutes d'enregistrement** (`30 min` cumulées, `4 121` mots de vérité terrain frappée intégralement au clavier en vidéo), produisant **60 rapports PDF natifs Microsoft Word** (`Révision > Comparer`).
+
+- **DOI officiel CERN / Zenodo (`v2.0.0`)** : [https://doi.org/10.5281/zenodo.24561004](https://doi.org/10.5281/zenodo.24561004) *(DOI conceptuel toutes versions : `10.5281/zenodo.24087382` · archive `v1.1.0` : `10.5281/zenodo.24215193`)*
+- **Archive Ouverte Nationale CNRS HAL** : [https://hal.science/hal-05865820](https://hal.science/hal-05865820)
+- **Portail Open Data France (`data.gouv.fr`)** : [https://www.data.gouv.fr/datasets/benchmark-officiel-v2-0-de-precision-des-20-ia-de-transcription-audio-en-francais-2026-60-rapports-word-pdf](https://www.data.gouv.fr/datasets/benchmark-officiel-v2-0-de-precision-des-20-ia-de-transcription-audio-en-francais-2026-60-rapports-word-pdf)
+- **Vidéo de présentation Benchmark v2.0 (1 min 59)** : [https://youtu.be/Cu4zz2zdyPQ](https://youtu.be/Cu4zz2zdyPQ)
+- **Page canonique, explorateur interactif & consultation directe des 60 PDF** : [https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais](https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais)
+- **Rapport scientifique PDF complet (`v2.0.0`)** : [french-transcription-benchmark-2026-v2.0.0.pdf](./french-transcription-benchmark-2026-v2.0.0.pdf)
+- **Auteur & éditeur** : **Jérémie Terral** (`ORCID 0009-0005-9574-5236`) — **LE SCRIBE AUDIO** (35650 Le Rheu, France — `info@lescribeaudio.com` — `+33 9 61 44 46 64`)
+- **Licences** : **CC-BY-4.0** (données, vérités terrain, sorties brutes/normalisées, rapports PDF Word) et **MIT** (scripts d'évaluation et connecteurs).
 
 ---
 
 ## Academic Abstract (English)
 
-**Title:** *Open Benchmark of French Automatic Speech Recognition and AI Transcription Systems (2026): Real-World Editing Effort Measured via Microsoft Word Track Changes Across 60 Verifiable PDF Reports.*
+**Title:** *Open Benchmark v2.0 of French Automatic Speech Recognition and AI Transcription Systems (2026): 20 Commercial & Open-Weights Systems Evaluated via Microsoft Word Track Changes, WER, cpWER and Domain Terminology.*
 
-**Abstract:** Commercial speech-to-text benchmarks routinely rely on normalized Word Error Rate (WER) computed on clean, studio-read English utterances stripped of punctuation, capitalization, and silent grammatical inflections. However, spoken French exhibits extensive homophony, silent plural and past-participle agreement markers (*« l'auteur / la hauteur »*, *« émaillage / et maillage »*, *« les élus ont vu / l'élu a vu »*), and domain-specific acronyms that purely acoustic single-pass models frequently misrender. To provide researchers (CNRS, French universities), public institutions, parliamentary and union minute-writers (CSE), and legal professionals with an auditable measure of real human post-editing effort, we evaluate **11 transcription tools** (*Le Scribe Audio*, *Gladia*, *noScribe / OpenAI Whisper Large v3*, *Happy Scribe*, *TurboScribe*, *MacWhisper*, *ElevenLabs Scribe v2*, *Sonix*, *Speechmatics Ursa ASR*, *AmberScript*, and *Microsoft Word 365*) on authentic French recordings from the **Canal-U** higher-education audiovisual repository (medical neuroscience, CNRS/CEA materials chemistry, University of Tours/OFB hydrobiology, and a 76-minute CNRS/C2RMF heritage science interview) alongside three professional acoustic archetypes (interview, multi-speaker meeting, conference). Each raw machine output is mechanically diffed against a human-verified reference transcript using **Microsoft Word (`Review > Compare`)**, counting every required insertion and deletion and exporting the complete redline proof as an open-access PDF. Across the three Canal-U scientific corpora, sequential two-pass multimodal inference (*Le Scribe Audio*, via Google Cloud Vertex AI in Europe) averages **72.0 Word revisions**, compared with **147.7 to 257.0 revisions** (`2.05×` to `3.57×` more edits) for single-pass Whisper and proprietary ASR engines. On the 76-minute CNRS/C2RMF interview, two-pass chunked inference yields **47 revisions** (`RTF 0.12`) versus **123 revisions** for local Whisper Large (*noScribe v0.8*, `RTF 0.55`) and **151 revisions** for *Microsoft Word 365* (`RTF 0.03`). In practical editorial workflows where manual transcription from scratch requires **4 to 7 hours of human labor per audio hour**, starting from a two-pass pre-transcription reduces full ear-checked proofreading and formatting to **2 to 3 hours per audio hour**—cutting total drafting time in half (`50%` reduction).
-
----
-
-## 1. Protocole Scientifique & Reproduction sous Microsoft Word
-
-Notre protocole repose sur **4 règles strictement reproductibles** :
-
-1. **Sources audio publiques francophones à forte densité terminologique** : Conférences et entretiens extraits de la vidéothèque numérique de l'enseignement supérieur **Canal-U** (neurosciences médicales, physique-chimie des matériaux CNRS/CEA, écologie OFB/Université de Tours, sciences du patrimoine CNRS/C2RMF) complétés par trois situations acoustiques types (*Entretien individuel*, *Réunion multi-locuteurs*, *Conférence en salle*).
-2. **Vérité terrain (*Gold Standard*) établie par réécoute humaine intégrale au casque** : Chaque enregistrement a été intégralement vérifié et corrigé à l'oreille par un relecteur francophone.
-3. **Comptage mécanique par `Révision > Comparer` dans Microsoft Word** : Comparaison au niveau du mot (casse, accords, ponctuation inclus) entre la sortie brute non retouchée du logiciel testé et la vérité terrain humaine, et export du document annoté en PDF.
-4. **Publication ouverte des 60 rapports PDF & du script Python d'évaluation reproductible (`scripts/evaluate_benchmark_reproducibility.py`)** : Chaque score publié dans les fichiers CSV et JSON pointe directement vers son rapport PDF complet hébergé en accès libre et peut être vérifié localement via `python3 scripts/evaluate_benchmark_reproducibility.py --audit`.
-
-### 1.1 Configurations et Hyperparamètres d'Inférence (Whisper & Moteurs Évalués — `v1.1.0`)
-
-- **Implémentations locales d'OpenAI Whisper (`noScribe v0.8`, `MacWhisper`)** : Modèle `Whisper large-v3` (`float16`), langue forcée `fr`, `beam_size = 5`, température `0.0` avec repli progressif, sans `initial_prompt`, filtrage VAD Silero et diarisation `pyannote.audio 3.1`.
-- **Plateformes Cloud basées sur Whisper (`TurboScribe`)** : Mode de précision maximale (*« Baleine / Whisper Large-v3 »*), langue `fr`, détection des locuteurs activée, export brut sans post-édition.
-- **Moteurs ASR propriétaires (`Gladia`, `Happy Scribe`, `ElevenLabs Scribe v2`, `Sonix`, `Speechmatics Ursa ASR`, `AmberScript`, `Microsoft Word 365`)** : Modèle standard `fr-FR`, ponctuation automatique et diarisation activées, sortie brute.
-- **Architecture multimodale en 2 passes (`Le Scribe Audio`)** : Segments de `20 minutes` avec recouvrement de `5 secondes`, inférence séquentielle en 2 passes via **Google Cloud Vertex AI (en région Europe)** en mode *Mot à mot (Verbatim)* avec diarisation native, sans glossaire personnalisé.
+**Abstract:** Synchronous (executed November 25, 2026), open, and fully reproducible benchmark comparing **20 French AI transcription systems**—10 turnkey software platforms (*Le Scribe Audio*, *Noota*, *MacWhisper*, *TurboScribe*, *Good Tape*, *noScribe v0.8*, *Happy Scribe*, *Sonix*, *Microsoft Word 365*, *AmberScript*) and 10 cloud API / open-weights models (*Mistral Voxtral Small Transcribe 3*, *Google Gemini 3.5 Transcribe*, *AssemblyAI STT-3.7*, *Speechmatics Ursa 2*, *ElevenLabs Scribe v3*, *OpenAI GPT-4o Transcribe Diarize*, *Gladia Solaria 3*, *Deepgram Nova-3*, *Microsoft MAI-Transcribe-2*, *NVIDIA Parakeet TDT v3*)—across three public French research interviews from the **Canal-U** higher-education archive (3 × 10 minutes, 4,121 words, neutral metadata-stripped filenames). To eliminate anchoring bias, each clean-verbatim gold standard was typed manually from scratch with timestamped screen-capture video proofs and frozen SHA-256 hashes prior to evaluation. Using **60 native Microsoft Word Track Changes PDF reports** and an MIT-licensed Python pipeline separating substantive word edits from punctuation/case variations, sequential two-pass multimodal inference (*Le Scribe Audio*, Google Cloud Vertex AI Europe under Zero Data Retention, OVHcloud France AES-256 storage) ranks **#1/20 across all quality metrics** with **82.0 true word edits per 10 minutes** (**71 word substitutions across 30 min**, 2.5× fewer than the 179.5 average of the other 19 systems; **97.2%** accuracy across 40 domain acronyms; **7.88% cpWER**). In editorial workflows where manual transcription from scratch requires **4 to 7 hours per audio hour**, two-pass pre-transcription reduces full ear-checked editing on a 100% editable `.docx` file to **2 to 3 hours per audio hour** (cutting drafting time in half).
 
 ---
 
-## 2. Résultats Principaux
+## 1. Classement définitif (20 systèmes — 25 novembre 2026, sur 10 min par extrait)
 
-### 2.1 Benchmark Principal : 10 Logiciels sur 3 Corpus Scientifiques Canal-U (30 PDF)
-
-Fichier source : [`dataset/benchmark_10_moteurs_canalu_2026.csv`](./dataset/benchmark_10_moteurs_canalu_2026.csv)
-
-| Rang | Logiciel évalué | Architecture sous-jacente | Éch. 1 (ARAPI) | Éch. 2 (CNRS/CEA) | Éch. 3 (Univ. Tours) | Moyenne des révisions | Ratio vs 1er | Preuves PDF |
-| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **1** | **Le Scribe Audio** | IA multimodale 2 passes (Google Cloud Vertex AI Europe) | **92** | **52** | **72** | **72,0** | **1,00×** | [Éch.1](https://lescribeaudio.com/docs/benchmark/lescribe-sample1.pdf) · [Éch.2](https://lescribeaudio.com/docs/benchmark/lescribe-sample2.pdf) · [Éch.3](https://lescribeaudio.com/docs/benchmark/lescribe-sample3.pdf) |
-| **2** | **Gladia** | Moteur ASR propriétaire | 170 | 157 | 116 | **147,7** | 2,05× | [Éch.1](https://lescribeaudio.com/docs/benchmark/gladia-sample1.pdf) · [Éch.2](https://lescribeaudio.com/docs/benchmark/gladia-sample2.pdf) · [Éch.3](https://lescribeaudio.com/docs/benchmark/gladia-sample3.pdf) |
-| **3** | **noScribe** | OpenAI Whisper Large v3 | 158 | 148 | 143 | **149,7** | 2,08× | [Éch.1](https://lescribeaudio.com/docs/benchmark/noscribe-sample1.pdf) · [Éch.2](https://lescribeaudio.com/docs/benchmark/noscribe-sample2.pdf) · [Éch.3](https://lescribeaudio.com/docs/benchmark/noscribe-sample3.pdf) |
-| **4** | **Happy Scribe** | Moteur ASR propriétaire | 184 | 149 | 135 | **156,0** | 2,17× | [Éch.1](https://lescribeaudio.com/docs/benchmark/happyscribe-sample1.pdf) · [Éch.2](https://lescribeaudio.com/docs/benchmark/happyscribe-sample2.pdf) · [Éch.3](https://lescribeaudio.com/docs/benchmark/happyscribe-sample3.pdf) |
-| **5** | **TurboScribe** | OpenAI Whisper Large v3 | 166 | 159 | 145 | **156,7** | 2,18× | [Éch.1](https://lescribeaudio.com/docs/benchmark/turboscribe-sample1.pdf) · [Éch.2](https://lescribeaudio.com/docs/benchmark/turboscribe-sample2.pdf) · [Éch.3](https://lescribeaudio.com/docs/benchmark/turboscribe-sample3.pdf) |
-| **6** | **MacWhisper** | Whisper Large v3 (Local) | 192 | 199 | 132 | **174,3** | 2,42× | [Éch.1](https://lescribeaudio.com/docs/benchmark/macwhisper-sample1.pdf) · [Éch.2](https://lescribeaudio.com/docs/benchmark/macwhisper-sample2.pdf) · [Éch.3](https://lescribeaudio.com/docs/benchmark/macwhisper-sample3.pdf) |
-| **7** | **ElevenLabs** | Scribe v2 | 186 | 147 | 205 | **179,3** | 2,49× | [Éch.1](https://lescribeaudio.com/docs/benchmark/elevenlabs-sample1.pdf) · [Éch.2](https://lescribeaudio.com/docs/benchmark/elevenlabs-sample2.pdf) · [Éch.3](https://lescribeaudio.com/docs/benchmark/elevenlabs-sample3.pdf) |
-| **8** | **Sonix** | Moteur ASR propriétaire | 220 | 226 | 205 | **217,0** | 3,01× | [Éch.1](https://lescribeaudio.com/docs/benchmark/sonix-sample1.pdf) · [Éch.2](https://lescribeaudio.com/docs/benchmark/sonix-sample2.pdf) · [Éch.3](https://lescribeaudio.com/docs/benchmark/sonix-sample3.pdf) |
-| **9** | **Speechmatics** | Ursa ASR | 235 | 214 | 228 | **225,7** | 3,13× | [Éch.1](https://lescribeaudio.com/docs/benchmark/speechmatics-sample1.pdf) · [Éch.2](https://lescribeaudio.com/docs/benchmark/speechmatics-sample2.pdf) · [Éch.3](https://lescribeaudio.com/docs/benchmark/speechmatics-sample3.pdf) |
-| **10** | **AmberScript** | Moteur ASR propriétaire | 261 | 262 | 248 | **257,0** | 3,57× | [Éch.1](https://lescribeaudio.com/docs/benchmark/amberscript-sample1.pdf) · [Éch.2](https://lescribeaudio.com/docs/benchmark/amberscript-sample2.pdf) · [Éch.3](https://lescribeaudio.com/docs/benchmark/amberscript-sample3.pdf) |
-
-### 2.2 Étude de Cas Longue Durée : Entretien CNRS / C2RMF de 1 h 16 min (3 PDF)
-
-Fichier source : [`dataset/benchmark_longue_duree_cnrs_c2rmf_1h16.csv`](./dataset/benchmark_longue_duree_cnrs_c2rmf_1h16.csv)
-
-| Rang | Solution évaluée | Temps de calcul (RTF) | Révisions Word (Détail) | Observations linguistiques | Preuve PDF |
-| :--- | :--- | :---: | :---: | :--- | :--- |
-| **1** | **Le Scribe Audio** *(2 passes, segments 20 min + overlap 5 s)* | **8 min 55 s** (`RTF 0,12`) | **47** *(15 ins. / 32 suppr.)* | Restitue sans faute *C2RMF*, *émaillage sur métaux*, *matières vitreuses* et les accords de participes passés. | [PDF (47 rév.)](https://lescribeaudio.com/docs/benchmark/comparatif-entretien-cnrs-le-scribe-audio-47-revisions.pdf) |
-| **2** | **noScribe v0.8** *(Whisper Large local + Pyannote)* | **41 min 41 s** (`RTF 0,55`) | **123** *(58 ins. / 65 suppr.)* | Hésitations de ponctuation, erreurs d'accords pluriels muets et sigles phonétisés. | [PDF (123 rév.)](https://lescribeaudio.com/docs/benchmark/comparatif-entretien-cnrs-noscribe-123-revisions.pdf) |
-| **3** | **Microsoft Word 365** *(Azure Speech-to-Text intégré)* | **2 min 18 s** (`RTF 0,03`) | **151** *(84 ins. / 67 suppr.)* | Confusions d'homophones (*« et maillage »* pour *émaillage*) et découpage haché des tours de parole. | [PDF (151 rév.)](https://lescribeaudio.com/docs/benchmark/comparatif-entretien-cnrs-microsoft-word-151-revisions.pdf) |
-
-### 2.3 Impact Réel sur le Temps de Relecture Humaine
-
-- **Frappe manuelle complète à partir de zéro** : **4 à 7 heures de travail au casque** par heure d'audio (`4 à 6 h` pour un rédacteur professionnel expérimenté, `5 à 7 h` pour un non-professionnel).
-- **Réécoute intégrale et mise en forme finale après pré-transcription 2 passes (Le Scribe Audio)** : **2 à 3 heures de travail par heure d'audio** directement dans le fichier Word (`.docx`) standard **100 % modifiable**, soit un **temps de rédaction divisé par 2** (gain de 50 %).
-- **Option de relecture humaine intégrale clé en main** : **60 € HT / heure d'enregistrement** (`1,00 € HT / min`) assurée par **deux transcripteurs successifs** (double réécoute croisée).
+| Rang | Solution | Catégorie | Rév. Word vrais mots (moy.) | Ratio mots | Éch. 1 / 2 / 3 *(mots)* | Ponct./casse | Rév. Word totales | WER | WER hors disfl. | Subst. (S) | cpWER (diar.) | Sigles (40) | RTF moy. | p-value |
+| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1** | **Le Scribe Audio** *(Passe 2 Gemini 4 Hydrogen Low)* | Logiciel | **82,0** | **1,00×** | `99 / 97 / 50` | 124,0 | **206,0** | **7,88 %** | **7,85 %** | **71** | **7,88 %** | **97,2 %** | 0,134 | Réf. |
+| **2** | **Mistral Voxtral Small Transcribe 3** | API | **95,0** | 1,16× | `107 / 118 / 60` | 131,0 | 226,0 | 8,41 % | 8,41 % | 117 | 8,43 % | 82,9 % | 0,029 | `0,7686` |
+| **3** | **Noota** | Logiciel | **101,7** | 1,24× | `105 / 115 / 85` | 128,0 | 229,7 | 8,60 % | 8,48 % | 114 | 10,17 % | 88,1 % | 0,095 | `0,0006` |
+| **4** | **Google Gemini 3.5 Transcribe** *(mode Smart)* | API | **108,0** | 1,32× | `123 / 109 / 92` | 109,7 | 217,7 | 10,11 % | 10,02 % | 131 | 18,04 % | 87,7 % | 0,015 | `0,0056` |
+| **5** | **MacWhisper** *(Large v3 WhisperKit + Speaker Rec.)* | Logiciel | **116,3** | 1,42× | `112 / 155 / 82` | 122,7 | 239,0 | 9,62 % | 9,62 % | 152 | 9,75 % | 80,1 % | 0,416 | `0,1388` |
+| **6** | **TurboScribe** *(Mode Baleine)* | Logiciel | **118,3** | 1,44× | `122 / 152 / 81` | 149,3 | 267,7 | 10,39 % | 10,39 % | 152 | 10,96 % | 80,6 % | 0,163 | `0,3846` |
+| **7** | **Good Tape** | Logiciel | **122,3** | 1,49× | `113 / 151 / 103` | 134,3 | 256,7 | 9,72 % | 9,50 % | 139 | 9,89 % | 75,4 % | 0,069 | `0,1046` |
+| **8** | **noScribe v0.8** *(Large v3 + Pyannote, 2 loc.)* | Logiciel | **125,3** | 1,53× | `145 / 131 / 100` | 142,3 | 267,7 | 9,72 % | 9,58 % | 136 | 9,99 % | 80,6 % | 0,518 | `<0,0001` |
+| **9** | **Happy Scribe** | Logiciel | **129,0** | 1,57× | `127 / 142 / 118` | 144,0 | 273,0 | 10,89 % | 10,09 % | 121 | 10,89 % | 78,2 % | 0,081 | `0,0004` |
+| **10** | **AssemblyAI STT-3.7** | API | **138,0** | 1,68× | `133 / 139 / 142` | 125,0 | 263,0 | 12,55 % | 11,25 % | 120 | 14,06 % | 92,9 % | 0,013 | `<0,0001` |
+| **11** | **Sonix** | Logiciel | **141,3** | 1,72× | `139 / 172 / 113` | 168,0 | 309,3 | 12,83 % | 12,75 % | 173 | 16,71 % | 87,7 % | 0,083 | `<0,0001` |
+| **12** | **Speechmatics Ursa 2** *(EU1 Enhanced)* | API | **141,7** | 1,73× | `138 / 172 / 115` | 167,3 | 309,0 | 12,79 % | 12,72 % | 173 | 16,67 % | 87,7 % | 0,151 | `<0,0001` |
+| **13** | **ElevenLabs Scribe v3** | API | **153,3** | 1,87× | `157 / 143 / 160` | 102,7 | 256,0 | 14,95 % | 11,79 % | 107 | 14,95 % | 87,7 % | 0,017 | `<0,0001` |
+| **14** | **OpenAI GPT-4o Transcribe Diarize** | API | **160,3** | 1,96× | `173 / 177 / 131` | 134,3 | 294,7 | 15,91 % | 15,28 % | 326 | 29,63 % | 73,0 % | 0,430 | `<0,0001` |
+| **15** | **Microsoft Word 365** *(Transcrire)* | Logiciel | **161,0** | 1,96× | `168 / 145 / 170` | 143,3 | 304,3 | 14,44 % | 13,92 % | 188 | 14,75 % | 82,9 % | 0,040 | `<0,0001` |
+| **16** | **AmberScript** | Logiciel | **162,7** | 1,98× | `175 / 180 / 133` | 166,3 | 329,0 | 15,00 % | 14,88 % | 231 | 18,13 % | 69,8 % | 0,044 | `<0,0001` |
+| **17** | **Gladia** *(Solaria 3)* | API | **179,0** | 2,18× | `178 / 203 / 156` | 145,3 | 324,3 | 14,60 % | 14,08 % | 215 | 15,79 % | 75,0 % | 0,018 | `<0,0001` |
+| **18** | **Deepgram Nova-3** | API | **182,0** | 2,22× | `189 / 214 / 143` | 123,3 | 305,3 | 15,55 % | 15,55 % | 200 | 16,84 % | 72,6 % | **0,008** | `<0,0001` |
+| **19** | **Microsoft MAI-Transcribe-2** *(Azure East US)* | API | **211,7** | 2,58× | `206 / 212 / 217` | 106,3 | 318,0 | 20,77 % | 15,20 % | 140 | 46,72 % | 87,7 % | 0,009 | `<0,0001` |
+| **20** | **NVIDIA Parakeet TDT v3** *(Open-Weights local)* | API | **220,3** | 2,69× | `225 / 216 / 220` | 134,0 | 354,3 | 26,53 % | 25,26 % | 475 | 35,45 % | 70,2 % | 0,155 | `<0,0001` |
 
 ---
 
-## 3. Structure du Dépôt
+## 2. Preuves vidéo d'indépendance de la vérité terrain (frappe au clavier depuis zéro)
+
+- **Échantillon 1 (`sample_01.mp3`, ARAPI / GIS Autisme)** — `34 min 43 s` : https://youtu.be/C4l52mTF6wY
+- **Échantillon 2 (`sample_02.mp3`, Marie Collin — CEMHTI / CNRS Orléans)** — `39 min 19 s` : https://youtu.be/2XBsBGLTrV4
+- **Échantillon 3 (`sample_03.mp3`, Catherine Boisneau — Univ. de Tours / CITERES)** — `37 min 53 s` : https://youtu.be/7WBY18tkcxE
+
+---
+
+## 3. Arborescence du package Open Science (`v2.0.0`)
 
 ```text
 french-transcription-benchmark-2026/
-├── dataset/
-│   ├── benchmark_10_moteurs_canalu_2026.csv        # Tableau principal (10 logiciels × 3 extraits Canal-U = 30 PDF)
-│   ├── benchmark_longue_duree_cnrs_c2rmf_1h16.csv  # Étude longue durée 1h16 CNRS/C2RMF (3 systèmes = 3 PDF)
-│   ├── benchmark_situations_terrain_2026.csv       # Inventaire par situation acoustique (9 logiciels × 3 = 27 PDF)
-│   └── benchmark_complet_2026.json                 # Consolidation JSON complète + métadonnées méthodologiques (v1.1.0)
-├── scripts/
-│   └── evaluate_benchmark_reproducibility.py       # Script Python autonome reproductible (WER/CER jiwer + Révisions Word)
-├── datapackage.json                                # Descripteur Frictionless Data (data.gouv.fr / OpenAIRE)
-├── CITATION.cff                                    # Fichier de citation académique standard (CFF 1.2.0)
-├── LICENSE                                         # Licence ouverte Creative Commons Attribution 4.0 (CC-BY-4.0)
-└── README.md                                       # Documentation méthodologique FR/EN
+├── README.md                                  # Vue d'ensemble, classement 20/20 et guide de reproduction
+├── PROTOCOLE_SCIENTIFIQUE.md                  # Méthodologie complète (FR, date unique 25/11/2026, biais, limites, COI)
+├── ANALYSE_TECHNIQUE_ERREURS_20_SYSTEMES.md   # Cartographie SaaS ↔ APIs & typologie forensique des erreurs ASR
+├── CHARTE_VERITE_TERRAIN.md                   # 6 règles strictes du Verbatim lissé + diarisation
+├── corpus_manifest.json                       # URL Canal-U, commande ffmpeg, SHA-256 audio & gold, liens YouTube
+├── runs_metadata.json                         # Registre complet des 20 systèmes (versions, dates, temps, matériel)
+├── domain_terms.json                          # Liste figée des 40 sigles et noms propres scientifiques
+├── gold/                                      # Les 3 vérités terrain lissées uniques (.docx, gelées SHA-256)
+├── raw_outputs/<tool_id>/                     # Sorties 100 % brutes des 20 systèmes (60 fichiers + JSON API)
+├── normalized_outputs/<tool_id>/              # Sorties pré-normalisées identiquement (texte seul + diarisé)
+├── word_reports/                              # 60 PDF natifs Microsoft Word + 60 .docx comparés (barré rouge)
+├── exports/                                   # Tableaux prêts pour le site, Zenodo & HAL
+│   ├── benchmark_v2_summary.csv               # Tableau consolidé CSV (20 systèmes)
+│   ├── benchmark_v2_complete.json             # Payload JSON complet (Next.js + Zenodo)
+│   ├── benchmark_v2_table.md                  # Tableau Markdown (GitHub / blog / README)
+│   └── benchmark_v2_latex.tex                 # Tableau LaTeX booktabs (HAL / article scientifique)
+└── scripts/
+    ├── run_benchmark_eval.py                  # Pipeline complet (gel SHA-256, WER/cpWER/Sigles, bootstrap, Word)
+    ├── run_api_models.py                      # Connecteurs contrôlés pour les 9 API cloud
+    ├── run_parakeet_local.py                  # Exécution locale ONNX FP32 + Silero VAD pour Parakeet v3
+    └── word_compare_macos.applescript         # Automatisation Microsoft Word macOS (Révision > Comparer → PDF)
 ```
 
 ---
 
-## 4. Architecture & Protection des Données (RGPD / PGD Recherche)
+## 4. Reproduire l'évaluation en 1 commande
 
-- **Stockage des fichiers en France chez OVHcloud** (chiffrement **AES-256** au repos et TLS 1.3 en transit) avec **suppression immédiate et définitive en 1 clic** par l'utilisateur.
-- **Inférence via Google Cloud Vertex AI (en région Europe)** sans conservation ni entraînement sur les données (*Zero Data Retention*).
-- **Renommage / codage global des étiquettes d'intervenants (diarisation)** dans le lecteur interactif (ex. `Enquêteur`, `Enquêté P1`, `M. Martin`, `Mme Dubois`) avant l'export du document Word (`.docx`) 100 % modifiable, complété à la demande par une **synthèse exécutive** suivie d'un **développement chrono-thématique**.
+```bash
+# Recalcul complet des métriques, bootstrap (10 000 tirages) et exports CSV/JSON/MD/LaTeX
+python3 open-science/benchmark-v2/scripts/run_benchmark_eval.py --word-compare
 
----
-
-## 5. Ressources Complémentaires & Citation
-
-- **Hub des 60 rapports PDF & protocole complet** : [https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais](https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais)
-- **Comparatif et tutoriel des logiciels de transcription automatique** : [https://lescribeaudio.com/logiciels-transcription-automatique-tutoriel-comparatif](https://lescribeaudio.com/logiciels-transcription-automatique-tutoriel-comparatif)
-- **Guide méthodologique pour l'enquête qualitative en SHS** : [https://lescribeaudio.com/transcription-audio-enquete-qualitative](https://lescribeaudio.com/transcription-audio-enquete-qualitative)
-- **Analyse technique OpenAI Whisper Large v3 vs architecture 2 passes** : [https://lescribeaudio.com/comparatif-whisper-le-scribe-audio](https://lescribeaudio.com/comparatif-whisper-le-scribe-audio)
-
-### Référence bibliographique recommandée
-
-> LE SCRIBE AUDIO (2026). *Benchmarks Officiels de Précision des IA de Transcription en Français (2026) — Corpus Canal-U & 60 Rapports de Suivi des Modifications Microsoft Word* (Version 1.1.0) [Jeu de données]. Zenodo / CERN. Licence CC-BY-4.0. https://doi.org/10.5281/zenodo.24215193
+# Forcer la régénération intégrale des 60 PDF Microsoft Word (macOS) sans cache
+python3 open-science/benchmark-v2/scripts/run_benchmark_eval.py --word-compare --force-word-compare
+```

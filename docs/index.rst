@@ -23,7 +23,10 @@ Nos protocoles expérimentaux, jeux de données d'évaluation (WER, DER, révisi
 * **DOI Harvard Dataverse (Benchmark ASR Francophone) :** `doi:10.7910/DVN/EKCBKM <https://doi.org/10.7910/DVN/EKCBKM>`_
 * **DOI Center for Open Science — OSF (Benchmark ASR) :** `doi:10.17605/OSF.IO/HYZXD <https://doi.org/10.17605/OSF.IO/HYZXD>`_ (`Projet OSF hyzxd <https://osf.io/hyzxd/>`_)
 * **DOI Center for Open Science — OSF (Baromètre PV de CSE & AI Act 2026) :** `doi:10.17605/OSF.IO/VP7EM <https://doi.org/10.17605/OSF.IO/VP7EM>`_ (`Projet OSF vp7em <https://osf.io/vp7em/>`_)
-* **DOI CERN / Zenodo (Benchmark ASR 10 logiciels) :** `doi:10.5281/zenodo.24087383 <https://doi.org/10.5281/zenodo.24087383>`_
+* **DOI CERN / Zenodo (Benchmark ASR v2.0.0 — 20 IA, 60 PDF Word) :** `doi:10.5281/zenodo.24561004 <https://doi.org/10.5281/zenodo.24561004>`_ *(DOI conceptuel toutes versions : `doi:10.5281/zenodo.24087382 <https://doi.org/10.5281/zenodo.24087382>`_ · archive v1.1.0 : `10.5281/zenodo.24215193`)*
+* **Archive Ouverte Nationale CNRS HAL :** `hal-05865820 <https://hal.science/hal-05865820>`_
+* **Portail Open Data France (data.gouv.fr — Benchmark v2.0) :** `Jeu de données v2.0.0 <https://www.data.gouv.fr/datasets/benchmark-officiel-v2-0-de-precision-des-20-ia-de-transcription-audio-en-francais-2026-60-rapports-word-pdf>`_
+* **Vidéo Benchmark v2.0 (20 IA, 60 PDF Word) :** `https://youtu.be/Cu4zz2zdyPQ <https://youtu.be/Cu4zz2zdyPQ>`_
 * **DOI CERN / Zenodo (Librairie srt-vtt-cleaner-fr) :** `doi:10.5281/zenodo.24087394 <https://doi.org/10.5281/zenodo.24087394>`_
 * **DOI CERN / Zenodo (Serveur MCP lescribeaudio-mcp) :** `doi:10.5281/zenodo.24092283 <https://doi.org/10.5281/zenodo.24092283>`_
 * **DOI CERN / Zenodo (Baromètre PV de CSE 2026) :** `doi:10.5281/zenodo.24092285 <https://doi.org/10.5281/zenodo.24092285>`_

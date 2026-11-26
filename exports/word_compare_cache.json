@@ -1,0 +1,482 @@
+{
+  "lescribe_g4h-sample_01": {
+    "sig": "353ae4f30876b316f8311459d9988dfd4a4c3de6620522a003254a4665298b05",
+    "total": 191,
+    "ins": 105,
+    "del": 86,
+    "word_revs": 99,
+    "punct_revs": 92
+  },
+  "lescribe_g4h-sample_02": {
+    "sig": "88217359518acc77b024155d80e2bedd96b7094429a4c83edb3efa6a2e64b485",
+    "total": 218,
+    "ins": 99,
+    "del": 119,
+    "word_revs": 97,
+    "punct_revs": 121
+  },
+  "lescribe_g4h-sample_03": {
+    "sig": "2dcd8f7a7d2ef1966e2803a457ad80296640bf2f41a0e510a8fa981bf27e8188",
+    "total": 209,
+    "ins": 95,
+    "del": 114,
+    "word_revs": 50,
+    "punct_revs": 159
+  },
+  "google_gemini_3_5_transcribe-sample_01": {
+    "sig": "5c1c3303161480e79524d54fd802558b69a8de6facc9a56897217d004a406513",
+    "total": 228,
+    "ins": 114,
+    "del": 114,
+    "word_revs": 123,
+    "punct_revs": 105
+  },
+  "google_gemini_3_5_transcribe-sample_02": {
+    "sig": "cdbb3e43debe4c6349433f26eff0ca2283b6df3e3cf5801ceeb786e01ea8d756",
+    "total": 186,
+    "ins": 85,
+    "del": 101,
+    "word_revs": 109,
+    "punct_revs": 77
+  },
+  "google_gemini_3_5_transcribe-sample_03": {
+    "sig": "9efdbc1c1c795833d4d9ff87c564597a9e75f10b52776e3016a75fa61db87265",
+    "total": 239,
+    "ins": 140,
+    "del": 99,
+    "word_revs": 92,
+    "punct_revs": 147
+  },
+  "mistral_voxtral_3-sample_01": {
+    "sig": "406f87b4a21a66c7b496afab0d57d143649e31bf1e531f226605c6a2eac1e4cd",
+    "total": 227,
+    "ins": 109,
+    "del": 118,
+    "word_revs": 107,
+    "punct_revs": 120
+  },
+  "mistral_voxtral_3-sample_02": {
+    "sig": "7d623e4936aae5e6890eeda65d162bc340347b9bdbd914be5bcd2ff978adfb60",
+    "total": 239,
+    "ins": 110,
+    "del": 129,
+    "word_revs": 118,
+    "punct_revs": 121
+  },
+  "mistral_voxtral_3-sample_03": {
+    "sig": "8723485ab179374dfa18f23c482bb78991360210f365d6cd4911d98eac9fc28d",
+    "total": 212,
+    "ins": 101,
+    "del": 111,
+    "word_revs": 60,
+    "punct_revs": 152
+  },
+  "elevenlabs_scribe_v3-sample_01": {
+    "sig": "00b80e144c9c086dd86b869bb7b18bfce312003c332b92c223f81665083eef8b",
+    "total": 255,
+    "ins": 104,
+    "del": 151,
+    "word_revs": 157,
+    "punct_revs": 98
+  },
+  "elevenlabs_scribe_v3-sample_02": {
+    "sig": "ab6bd08d717fbdd610b6bf5423b9769e0b5bfa55de8b886b2d47812bff34c9f8",
+    "total": 230,
+    "ins": 90,
+    "del": 140,
+    "word_revs": 143,
+    "punct_revs": 87
+  },
+  "elevenlabs_scribe_v3-sample_03": {
+    "sig": "d95aef4be8a41fbaaea5820df53597f05a775d4c386419349ce226d09905752f",
+    "total": 283,
+    "ins": 110,
+    "del": 173,
+    "word_revs": 160,
+    "punct_revs": 123
+  },
+  "assemblyai_stt_3_7-sample_01": {
+    "sig": "6e1cc2b855dc4bae6d6193cc89ec1849a058a9ab7dc09f2a623b3c2bfc9ef2c8",
+    "total": 252,
+    "ins": 111,
+    "del": 141,
+    "word_revs": 133,
+    "punct_revs": 119
+  },
+  "assemblyai_stt_3_7-sample_02": {
+    "sig": "33a00033d3447cd15ad6fd3126ca755442a187aadd41e3910e670f26f6c99b86",
+    "total": 254,
+    "ins": 121,
+    "del": 133,
+    "word_revs": 139,
+    "punct_revs": 115
+  },
+  "assemblyai_stt_3_7-sample_03": {
+    "sig": "8d29cd1686dff267d4536e521e07d8ca4f821ec382aa6499d44bf2cb99336dee",
+    "total": 283,
+    "ins": 132,
+    "del": 151,
+    "word_revs": 142,
+    "punct_revs": 141
+  },
+  "deepgram_nova_3-sample_01": {
+    "sig": "ef95c257972c82cbec55f5e47fdfa80f49865fade36ec1ac06cdbb21db60b970",
+    "total": 282,
+    "ins": 125,
+    "del": 157,
+    "word_revs": 189,
+    "punct_revs": 93
+  },
+  "deepgram_nova_3-sample_02": {
+    "sig": "44c3b38bce22fb1cc4d98185cf54896d57bb2653430e26846e425cb63e9d43a8",
+    "total": 319,
+    "ins": 153,
+    "del": 166,
+    "word_revs": 214,
+    "punct_revs": 105
+  },
+  "deepgram_nova_3-sample_03": {
+    "sig": "0682f2c0931a75a828e67a45ed754c86e1285c3a5727df89704a6e20888202a8",
+    "total": 315,
+    "ins": 183,
+    "del": 132,
+    "word_revs": 143,
+    "punct_revs": 172
+  },
+  "speechmatics-sample_01": {
+    "sig": "a5ca307d4af7a0ae4545e1d003d6fa2a0a3f2e0cc6f4cb8949809cd5cde605a0",
+    "total": 286,
+    "ins": 143,
+    "del": 143,
+    "word_revs": 138,
+    "punct_revs": 148
+  },
+  "speechmatics-sample_02": {
+    "sig": "325d5deefb60e8f050d397a1faba8ef9aa4d3ec0434f72663794f1f6111cd82d",
+    "total": 326,
+    "ins": 162,
+    "del": 164,
+    "word_revs": 172,
+    "punct_revs": 154
+  },
+  "speechmatics-sample_03": {
+    "sig": "837d8a7f26310250094ce7987b3c3df313f420b28d69e879250548d5a4ffaf4f",
+    "total": 315,
+    "ins": 168,
+    "del": 147,
+    "word_revs": 115,
+    "punct_revs": 200
+  },
+  "microsoft_mai_transcribe_2-sample_01": {
+    "sig": "04e03538f0cbc547bf9524e43ba9efa267486a70b0dec96d781c2c1395a5a00e",
+    "total": 304,
+    "ins": 113,
+    "del": 191,
+    "word_revs": 206,
+    "punct_revs": 98
+  },
+  "microsoft_mai_transcribe_2-sample_02": {
+    "sig": "5e351960982d0970f0c5accdb974a92590cc0c547896abd73de1a4d363de6098",
+    "total": 306,
+    "ins": 112,
+    "del": 194,
+    "word_revs": 212,
+    "punct_revs": 94
+  },
+  "microsoft_mai_transcribe_2-sample_03": {
+    "sig": "c8931471a0e98ac26679e95ffa42846a6b0fb388e1e678b0197da54b6a8eba39",
+    "total": 344,
+    "ins": 132,
+    "del": 212,
+    "word_revs": 217,
+    "punct_revs": 127
+  },
+  "gladia-sample_01": {
+    "sig": "27c3296a6f59711622bdedb9de12dd63540254ac2b1fc91e7bf60df064934fbf",
+    "total": 307,
+    "ins": 147,
+    "del": 160,
+    "word_revs": 178,
+    "punct_revs": 129
+  },
+  "gladia-sample_02": {
+    "sig": "d79e7b1a5087728d7604426df572ff881bf193cc43fff35e29f76d4a7a6b8a35",
+    "total": 335,
+    "ins": 167,
+    "del": 168,
+    "word_revs": 203,
+    "punct_revs": 132
+  },
+  "gladia-sample_03": {
+    "sig": "608573bcc8195c49fd687be3af4c9388fd23b63f9aa6bf46c2428ae8c6cea589",
+    "total": 331,
+    "ins": 167,
+    "del": 164,
+    "word_revs": 156,
+    "punct_revs": 175
+  },
+  "openai_gpt_transcribe_diarize-sample_01": {
+    "sig": "968c22176e86026b6c41ad75c6cceef2d11efd1815bc31fdb251c6d1aa3a3734",
+    "total": 289,
+    "ins": 147,
+    "del": 142,
+    "word_revs": 173,
+    "punct_revs": 116
+  },
+  "openai_gpt_transcribe_diarize-sample_02": {
+    "sig": "a0e14c179806f0c6fd9c1ccba43f5ded71dcf35aa057bc2129122ba1756e9ada",
+    "total": 295,
+    "ins": 154,
+    "del": 141,
+    "word_revs": 177,
+    "punct_revs": 118
+  },
+  "openai_gpt_transcribe_diarize-sample_03": {
+    "sig": "f164c0e53ff695013cdc26b2359764e2f4b3d0602fe06174c7497ccb0e61573f",
+    "total": 300,
+    "ins": 167,
+    "del": 133,
+    "word_revs": 131,
+    "punct_revs": 169
+  },
+  "nvidia_parakeet_v3-sample_01": {
+    "sig": "2462c66ad573e64fb7a57325b17eca460752dfce672f70b32fc378584707793f",
+    "total": 356,
+    "ins": 171,
+    "del": 185,
+    "word_revs": 225,
+    "punct_revs": 131
+  },
+  "nvidia_parakeet_v3-sample_02": {
+    "sig": "c1016520b853a087588fe34bd1e562e3da647b70d8252973a47948049f1f429d",
+    "total": 315,
+    "ins": 154,
+    "del": 161,
+    "word_revs": 216,
+    "punct_revs": 99
+  },
+  "nvidia_parakeet_v3-sample_03": {
+    "sig": "2b4800e224bc3477351c9b4c0679db7882c7a6bfdc78ab9a6740ea1640fd9d74",
+    "total": 392,
+    "ins": 192,
+    "del": 200,
+    "word_revs": 220,
+    "punct_revs": 172
+  },
+  "microsoft_word_365-sample_01": {
+    "sig": "66694fef2045eca78816f94bb50911c8b7c9434e35ff3d5d45e015a7ecc2c859",
+    "total": 283,
+    "ins": 137,
+    "del": 146,
+    "word_revs": 168,
+    "punct_revs": 115
+  },
+  "microsoft_word_365-sample_02": {
+    "sig": "492c9128317f6eae6ebedebb09c09ff54c78b9e6f27ac2c709928ecfbfce5eda",
+    "total": 247,
+    "ins": 125,
+    "del": 122,
+    "word_revs": 145,
+    "punct_revs": 102
+  },
+  "microsoft_word_365-sample_03": {
+    "sig": "cd4069f4f17c4526edcc9af6c8ac96eb3b1ee178194410289e735e46ef0fef35",
+    "total": 383,
+    "ins": 186,
+    "del": 197,
+    "word_revs": 170,
+    "punct_revs": 213
+  },
+  "noscribe-sample_01": {
+    "sig": "b8342b8f4e168987395b5a96480311bce5f6065d3f55ef4e67ead3590eb19572",
+    "total": 266,
+    "ins": 120,
+    "del": 146,
+    "word_revs": 145,
+    "punct_revs": 121
+  },
+  "noscribe-sample_02": {
+    "sig": "990e95af915532f20f5f5d6c258e0404156e949b7e3d15fdea92e89a687d5ce4",
+    "total": 280,
+    "ins": 121,
+    "del": 159,
+    "word_revs": 131,
+    "punct_revs": 149
+  },
+  "noscribe-sample_03": {
+    "sig": "f41c24c90ce8d4144385478c77c54092316f0a51e487189312bd707e33f49ee8",
+    "total": 257,
+    "ins": 111,
+    "del": 146,
+    "word_revs": 100,
+    "punct_revs": 157
+  },
+  "macwhisper-sample_01": {
+    "sig": "9450c49720dc2b5d0625cdf9abecb1c59ddf622706f6def33e8e891a22519715",
+    "total": 228,
+    "ins": 114,
+    "del": 114,
+    "word_revs": 112,
+    "punct_revs": 116
+  },
+  "macwhisper-sample_02": {
+    "sig": "07ac3a928d36d205a84e3895193c026a7cc5491f06e5e0cf6350a65dc14404a3",
+    "total": 277,
+    "ins": 139,
+    "del": 138,
+    "word_revs": 155,
+    "punct_revs": 122
+  },
+  "macwhisper-sample_03": {
+    "sig": "84368b0c59a091ef97db6e4d1d06150a792edd4f4d188f8a11bc812152c89732",
+    "total": 212,
+    "ins": 106,
+    "del": 106,
+    "word_revs": 82,
+    "punct_revs": 130
+  },
+  "happyscribe-sample_01": {
+    "sig": "6a50555f7adaeabdf379c4b0173d4b4652fe4a506c755e6ff7740509f73aeda8",
+    "total": 241,
+    "ins": 95,
+    "del": 146,
+    "word_revs": 127,
+    "punct_revs": 114
+  },
+  "happyscribe-sample_02": {
+    "sig": "67bc40f019277a882274a0ce41680b6eb843241dd37ab628397a50d6a1a89097",
+    "total": 297,
+    "ins": 103,
+    "del": 194,
+    "word_revs": 142,
+    "punct_revs": 155
+  },
+  "happyscribe-sample_03": {
+    "sig": "20ea30c0b2facaf313bd840fa68e0683a34ae9a7293789a337f2d48f18309aff",
+    "total": 281,
+    "ins": 114,
+    "del": 167,
+    "word_revs": 118,
+    "punct_revs": 163
+  },
+  "noota-sample_01": {
+    "sig": "f6acbceaa759e9fd487e0da4896c1d2d78f3d905fae49084bc7b2196d4d40fbe",
+    "total": 232,
+    "ins": 114,
+    "del": 118,
+    "word_revs": 105,
+    "punct_revs": 127
+  },
+  "noota-sample_02": {
+    "sig": "7067b7becfb3c84cf3ce244ec1756af75075d5963a6e8770064c907ea320ca00",
+    "total": 227,
+    "ins": 107,
+    "del": 120,
+    "word_revs": 115,
+    "punct_revs": 112
+  },
+  "noota-sample_03": {
+    "sig": "9448dc7efae48816bade4b4f87b57e5158735f22d63715f65ada681816f129f6",
+    "total": 230,
+    "ins": 122,
+    "del": 108,
+    "word_revs": 85,
+    "punct_revs": 145
+  },
+  "goodtape-sample_01": {
+    "sig": "63a152d3c7db51e89317ff67c361e55052d6824c58f2b0fb8b556f9c0e5d09a7",
+    "total": 243,
+    "ins": 113,
+    "del": 130,
+    "word_revs": 113,
+    "punct_revs": 130
+  },
+  "goodtape-sample_02": {
+    "sig": "54aa6cb616b191f0d3fe5c7ce656e3e82d29d31eddc32366cae601c63f72b463",
+    "total": 266,
+    "ins": 120,
+    "del": 146,
+    "word_revs": 151,
+    "punct_revs": 115
+  },
+  "goodtape-sample_03": {
+    "sig": "d9765f7c3412c990b0732d6ce3da6ac70e88ee653627883df894f2d3c60f0c9a",
+    "total": 261,
+    "ins": 126,
+    "del": 135,
+    "word_revs": 103,
+    "punct_revs": 158
+  },
+  "turboscribe-sample_01": {
+    "sig": "1c139e861c83ce1e4093c691151eec8ef2deada3096728f08fa695b068ec9017",
+    "total": 240,
+    "ins": 110,
+    "del": 130,
+    "word_revs": 122,
+    "punct_revs": 118
+  },
+  "turboscribe-sample_02": {
+    "sig": "0159512a6dcc4f7632cae2c5e1ed5d99f1a302404172e2ba49a2a0390d3e4a32",
+    "total": 318,
+    "ins": 195,
+    "del": 123,
+    "word_revs": 152,
+    "punct_revs": 166
+  },
+  "turboscribe-sample_03": {
+    "sig": "d667e0411d0b213480ecf4982edffd59be8b046653eea22ea7cf3ab1220a59be",
+    "total": 245,
+    "ins": 110,
+    "del": 135,
+    "word_revs": 81,
+    "punct_revs": 164
+  },
+  "sonix-sample_01": {
+    "sig": "a2bc88811c413fb7c19a2dfa4f18913f7f1fa3b33410f87fc2bd695e9a4ec840",
+    "total": 287,
+    "ins": 143,
+    "del": 144,
+    "word_revs": 139,
+    "punct_revs": 148
+  },
+  "sonix-sample_02": {
+    "sig": "607c2591547372d7a1d31cd6139cf89e9a667f3965f0e3f81a94b85e54f53c7b",
+    "total": 325,
+    "ins": 162,
+    "del": 163,
+    "word_revs": 172,
+    "punct_revs": 153
+  },
+  "sonix-sample_03": {
+    "sig": "67da7982eb4326e85767999b025ed55b85f387c9451f67530d60d0c9467c7227",
+    "total": 316,
+    "ins": 170,
+    "del": 146,
+    "word_revs": 113,
+    "punct_revs": 203
+  },
+  "amberscript-sample_01": {
+    "sig": "e8fbe84f9056467c11ab732f5a611b51f8010d4cf4457d1c0ec3dbe27f8bc38d",
+    "total": 310,
+    "ins": 154,
+    "del": 156,
+    "word_revs": 175,
+    "punct_revs": 135
+  },
+  "amberscript-sample_02": {
+    "sig": "cdf740b3e70c05e52d0023e3ebb1c7df4f9575d6ca639f910fdc6a3082e1fda6",
+    "total": 337,
+    "ins": 163,
+    "del": 174,
+    "word_revs": 180,
+    "punct_revs": 157
+  },
+  "amberscript-sample_03": {
+    "sig": "3651fb114874167c26dd8c135734dcd7ebe51e56b82db3a07b854f60d62c0180",
+    "total": 340,
+    "ins": 178,
+    "del": 162,
+    "word_revs": 133,
+    "punct_revs": 207
+  }
+}

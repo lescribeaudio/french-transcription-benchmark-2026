@@ -1,0 +1,387 @@
+{
+  "benchmark_version": "2.0.0",
+  "leader_tool_id": "lescribe_g4h",
+  "audio_duration_sec_per_sample": 600.0,
+  "tools": [
+    {
+      "tool_id": "lescribe_g4h",
+      "display_name": "Le Scribe Audio (Passe 2 Gemini 4 Hydrogen Low)",
+      "short_name": "Le Scribe Audio",
+      "category": "software",
+      "engine_version": "Pipeline 2 passes (Vertex AI Europe — Passe 1 gemini-3.8-flash + Passe 2 gemini-4-hydrogen-low)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "clean_verbatim_native_2pass",
+      "rtf_measurement_mode": "server_logs_and_ui_stopwatch",
+      "hardware_or_network_context": "Cloud (OVHcloud FR + Google Cloud Vertex AI Europe), 2 passes complètes incluses (thinking=LOW)",
+      "processing_sec": {
+        "sample_01": 63.08,
+        "sample_02": 106.84,
+        "sample_03": 71.87
+      },
+      "notes": "Prod réelle (nouveau prompt mode clean déployé le 25/11/2026, verbatim_mode=clean, generate_summary=False, has_context_hints=False, fichiers neutres sample_01..03.mp3). Temps e2e complets avec alignement audio+Word : 63.08s / 106.84s / 71.87s (dont Passe 1+2 pures : 39.73s / 74.06s / 45.43s ; jobs lancés en parallèle à 10:41:51-10:42:07Z).",
+      "status": "completed"
+    },
+    {
+      "tool_id": "microsoft_word_365",
+      "display_name": "Microsoft Word 365",
+      "short_name": "Word 365",
+      "category": "software",
+      "engine_version": "Word 365 Transcrire intégré (fr-FR)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "ui_stopwatch",
+      "hardware_or_network_context": "Cloud Microsoft 365 (post-upload)",
+      "processing_sec": {
+        "sample_01": 24.0,
+        "sample_02": 26.0,
+        "sample_03": 22.0
+      },
+      "notes": "Sortie brute de la fonction Transcrire intégrée dans Microsoft Word.",
+      "status": "completed"
+    },
+    {
+      "tool_id": "noscribe",
+      "display_name": "noScribe",
+      "short_name": "noScribe",
+      "category": "software",
+      "engine_version": "noScribe v0.8 (Whisper Large v3 + Pyannote, 2 locuteurs, mots de remplissage=Non)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "local_wall_clock",
+      "hardware_or_network_context": "Local macOS 26.6.2 — Apple M1 Pro, 16 Go RAM",
+      "processing_sec": {
+        "sample_01": 272.0,
+        "sample_02": 290.0,
+        "sample_03": 370.0
+      },
+      "notes": "Référence open-source locale utilisée en recherche qualitative SHS.",
+      "status": "completed"
+    },
+    {
+      "tool_id": "macwhisper",
+      "display_name": "MacWhisper",
+      "short_name": "MacWhisper",
+      "category": "software",
+      "engine_version": "Whisper Large v3 WhisperKit + Speaker Recognition (Local macOS)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "local_wall_clock",
+      "hardware_or_network_context": "Local macOS 26.6.2 — Apple M1 Pro, 16 Go RAM (WhisperKit + Speaker Recognition)",
+      "processing_sec": {
+        "sample_01": 218.0,
+        "sample_02": 283.0,
+        "sample_03": 248.0
+      },
+      "notes": "Application locale macOS populaire chez chercheurs et journalistes.",
+      "status": "completed"
+    },
+    {
+      "tool_id": "happyscribe",
+      "display_name": "Happy Scribe",
+      "short_name": "Happy Scribe",
+      "category": "software",
+      "engine_version": "Moteur ASR propriétaire (fr-FR)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "ui_stopwatch",
+      "hardware_or_network_context": "SaaS Cloud UE (post-upload)",
+      "processing_sec": {
+        "sample_01": 45.0,
+        "sample_02": 55.0,
+        "sample_03": 45.0
+      },
+      "notes": "Concurrent SaaS européen historique.",
+      "status": "completed"
+    },
+    {
+      "tool_id": "turboscribe",
+      "display_name": "TurboScribe",
+      "short_name": "TurboScribe",
+      "category": "software",
+      "engine_version": "Whisper Large v3 — Mode Baleine (Cloud)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "ui_stopwatch",
+      "hardware_or_network_context": "SaaS Cloud (post-upload)",
+      "processing_sec": {
+        "sample_01": 97.0,
+        "sample_02": 97.0,
+        "sample_03": 99.0
+      },
+      "notes": "Mode précision maximale Baleine + diarisation.",
+      "status": "completed"
+    },
+    {
+      "tool_id": "sonix",
+      "display_name": "Sonix",
+      "short_name": "Sonix",
+      "category": "software",
+      "engine_version": "Moteur ASR propriétaire (fr-FR)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "ui_stopwatch",
+      "hardware_or_network_context": "SaaS Cloud US (post-upload)",
+      "processing_sec": {
+        "sample_01": 43.0,
+        "sample_02": 43.0,
+        "sample_03": 63.0
+      },
+      "notes": "Plateforme pro recherche / médias / juridique.",
+      "status": "completed"
+    },
+    {
+      "tool_id": "amberscript",
+      "display_name": "AmberScript",
+      "short_name": "AmberScript",
+      "category": "software",
+      "engine_version": "Moteur ASR propriétaire (fr-FR)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "ui_stopwatch",
+      "hardware_or_network_context": "SaaS Cloud UE (post-upload)",
+      "processing_sec": {
+        "sample_01": 25.0,
+        "sample_02": 18.0,
+        "sample_03": 36.0
+      },
+      "notes": "SaaS européen très implanté dans les universités.",
+      "status": "completed"
+    },
+    {
+      "tool_id": "noota",
+      "display_name": "Noota",
+      "short_name": "Noota",
+      "category": "software",
+      "engine_version": "SaaS FR (fr-FR)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "ui_stopwatch",
+      "hardware_or_network_context": "SaaS Cloud FR (post-upload)",
+      "processing_sec": {
+        "sample_01": 62.0,
+        "sample_02": 57.0,
+        "sample_03": 52.0
+      },
+      "notes": "Concurrent SaaS français positionné RGPD / entretiens & réunions.",
+      "status": "completed"
+    },
+    {
+      "tool_id": "goodtape",
+      "display_name": "Good Tape",
+      "short_name": "Good Tape",
+      "category": "software",
+      "engine_version": "SaaS UE (fr-FR)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "ui_stopwatch",
+      "hardware_or_network_context": "SaaS Cloud UE (post-upload)",
+      "processing_sec": {
+        "sample_01": 38.0,
+        "sample_02": 43.0,
+        "sample_03": 43.0
+      },
+      "notes": "Alternative européenne populaire chez journalistes et chercheurs (remplaçable par Trint ou Vook.ai si besoin).",
+      "status": "completed"
+    },
+    {
+      "tool_id": "microsoft_mai_transcribe_2",
+      "display_name": "Microsoft MAI-Transcribe-2",
+      "short_name": "MAI-Transcribe-2",
+      "category": "api_model",
+      "engine_version": "MAI-Transcribe-2 (Azure Fast Transcription 2025-10-15, MAI-Transcribe-2+diarization)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud Azure / Microsoft Foundry",
+      "processing_sec": {
+        "sample_01": 6.24,
+        "sample_02": 5.39,
+        "sample_03": 4.18
+      },
+      "notes": "Top 2 mondial Artificial Analysis, diarisation native.",
+      "status": "completed"
+    },
+    {
+      "tool_id": "elevenlabs_scribe_v3",
+      "display_name": "ElevenLabs Scribe v3",
+      "short_name": "ElevenLabs v3",
+      "category": "api_model",
+      "engine_version": "scribe_v3 (language=fra, diarize=true)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud ElevenLabs",
+      "processing_sec": {
+        "sample_01": 9.47,
+        "sample_02": 11.56,
+        "sample_03": 9.0
+      },
+      "notes": "Nouvelle génération Scribe v3 (remplace Scribe v2 de la v1.1).",
+      "status": "completed"
+    },
+    {
+      "tool_id": "mistral_voxtral_3",
+      "display_name": "Mistral Voxtral Small Transcribe 3",
+      "short_name": "Mistral Voxtral 3",
+      "category": "api_model",
+      "engine_version": "voxtral-small-transcribe-3",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud Mistral AI (UE)",
+      "processing_sec": {
+        "sample_01": 17.43,
+        "sample_02": 18.28,
+        "sample_03": 16.69
+      },
+      "notes": "Modèle européen flagship Mistral AI, langue fr, diarisation activée.",
+      "status": "completed"
+    },
+    {
+      "tool_id": "google_gemini_3_5_transcribe",
+      "display_name": "Google Gemini 3.5 Transcribe",
+      "short_name": "Gemini 3.5 Transcribe",
+      "category": "api_model",
+      "engine_version": "gemini-3.5-transcribe",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "smart_transcription",
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud Google / Vertex AI",
+      "processing_sec": {
+        "sample_01": 7.96,
+        "sample_02": 9.96,
+        "sample_03": 9.46
+      },
+      "notes": "Successeur de Chirp 3 ; mode Smart Transcription activé pour équité sur cible lissée. | mode=interactions_v1beta_default | mode=interactions_v1beta_smart_fr",
+      "status": "completed"
+    },
+    {
+      "tool_id": "openai_gpt_transcribe_diarize",
+      "display_name": "OpenAI GPT-4o Transcribe Diarize",
+      "short_name": "GPT Transcribe",
+      "category": "api_model",
+      "engine_version": "gpt-4o-transcribe-diarize (fr, diarized_json)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud OpenAI",
+      "processing_sec": {
+        "sample_01": 259.28,
+        "sample_02": 258.42,
+        "sample_03": 255.8
+      },
+      "notes": "Endpoint OpenAI post-Whisper avec diarisation native (diarized_json).",
+      "status": "completed"
+    },
+    {
+      "tool_id": "assemblyai_stt_3_7",
+      "display_name": "AssemblyAI STT-3.7",
+      "short_name": "AssemblyAI 3.7",
+      "category": "api_model",
+      "engine_version": "assemblyai-stt-3-7 (fr, speaker_labels=true)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud AssemblyAI (post-upload)",
+      "processing_sec": {
+        "sample_01": 7.45,
+        "sample_02": 8.26,
+        "sample_03": 7.2
+      },
+      "notes": "Référence mondiale API batch & diarisation.",
+      "status": "completed"
+    },
+    {
+      "tool_id": "deepgram_nova_3",
+      "display_name": "Deepgram Nova-3",
+      "short_name": "Deepgram Nova-3",
+      "category": "api_model",
+      "engine_version": "nova-3 (fr, smart_format=true, diarize=true)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud Deepgram",
+      "processing_sec": {
+        "sample_01": 4.84,
+        "sample_02": 4.57,
+        "sample_03": 5.74
+      },
+      "notes": "API STT haute vitesse avec smart_format=true et diarize=true.",
+      "status": "completed"
+    },
+    {
+      "tool_id": "gladia",
+      "display_name": "Gladia",
+      "short_name": "Gladia",
+      "category": "api_model",
+      "engine_version": "Gladia solaria-3 (fr, diarization=true)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud Gladia (post-upload)",
+      "processing_sec": {
+        "sample_01": 14.05,
+        "sample_02": 9.8,
+        "sample_03": 8.24
+      },
+      "notes": "2e de la v1.1 ; acteur européen spécialisé ASR multilingue.",
+      "status": "completed"
+    },
+    {
+      "tool_id": "speechmatics",
+      "display_name": "Speechmatics Ursa 2",
+      "short_name": "Speechmatics",
+      "category": "api_model",
+      "engine_version": "Speechmatics Ursa 2 (EU1, enhanced, fr, speaker diarization)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": true,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud Speechmatics (post-upload)",
+      "processing_sec": {
+        "sample_01": 49.17,
+        "sample_02": 47.58,
+        "sample_03": 174.91
+      },
+      "notes": "Référence ASR auto-supervisée (SSL) européenne.",
+      "status": "completed"
+    },
+    {
+      "tool_id": "nvidia_parakeet_v3",
+      "display_name": "NVIDIA Parakeet TDT v3 (Open-Weights)",
+      "short_name": "NVIDIA Parakeet v3",
+      "category": "api_model",
+      "engine_version": "nvidia/parakeet-tdt-0.6b-v3 (ONNX FP32 + Silero VAD, sans diarisation)",
+      "run_date": "2026-11-25",
+      "diarization_enabled": false,
+      "smoothing_mode": "asr_default",
+      "rtf_measurement_mode": "local_wall_clock",
+      "hardware_or_network_context": "Local macOS 26.6.2 — Apple M1 Pro, 16 Go RAM (onnx-asr CPU FP32 + Silero VAD)",
+      "processing_sec": {
+        "sample_01": 82.64,
+        "sample_02": 92.05,
+        "sample_03": 104.06
+      },
+      "notes": "Nouveau champion open-source européen post-Whisper (licence ouverte, sans diarisation native).",
+      "status": "completed"
+    }
+  ]
+}

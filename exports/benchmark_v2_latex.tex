@@ -1,0 +1,32 @@
+% Tableau prêt pour article scientifique / prépublication HAL (package booktabs requis)
+\begin{table}[htbp]
+\centering
+\caption{Benchmark v2.0 de précision des IA de transcription en français (3 extraits Canal-U de 10 min, vérité terrain lissée).}
+\label{tab:benchmark_fr_v2}
+\begin{tabular}{clrrrrrrrrr}
+\toprule
+Rang & Solution & Cat. & Rév. mots & Rév. tot. & WER (\%) & WER sans disf. (\%) & cpWER (\%) & Sigles (\%) & RTF \\
+\midrule
+1 & Le Scribe Audio & Logiciel & 82.0 & 206.0 & 7.88 & 7.85 & 7.88 & 97.2 & 0.134 \\
+2 & Mistral Voxtral 3 & API & 95.0 & 226.0 & 8.41 & 8.41 & 8.43 & 82.9 & 0.029 \\
+3 & Noota & Logiciel & 101.7 & 229.7 & 8.60 & 8.48 & 10.17 & 88.1 & 0.095 \\
+4 & Gemini 3.5 Transcribe & API & 108.0 & 217.7 & 10.11 & 10.02 & 18.04 & 87.7 & 0.015 \\
+5 & MacWhisper & Logiciel & 116.3 & 239.0 & 9.62 & 9.62 & 9.75 & 80.1 & 0.416 \\
+6 & TurboScribe & Logiciel & 118.3 & 267.7 & 10.39 & 10.39 & 10.96 & 80.6 & 0.163 \\
+7 & Good Tape & Logiciel & 122.3 & 256.7 & 9.72 & 9.50 & 9.89 & 75.4 & 0.069 \\
+8 & noScribe & Logiciel & 125.3 & 267.7 & 9.72 & 9.58 & 9.99 & 80.6 & 0.518 \\
+9 & Happy Scribe & Logiciel & 129.0 & 273.0 & 10.89 & 10.09 & 10.89 & 78.2 & 0.081 \\
+10 & AssemblyAI 3.7 & API & 138.0 & 263.0 & 12.55 & 11.25 & 14.06 & 92.9 & 0.013 \\
+11 & Sonix & Logiciel & 141.3 & 309.3 & 12.83 & 12.75 & 16.71 & 87.7 & 0.083 \\
+12 & Speechmatics & API & 141.7 & 309.0 & 12.79 & 12.72 & 16.67 & 87.7 & 0.151 \\
+13 & ElevenLabs v3 & API & 153.3 & 256.0 & 14.95 & 11.79 & 14.95 & 87.7 & 0.017 \\
+14 & GPT Transcribe & API & 160.3 & 294.7 & 15.91 & 15.28 & 29.63 & 73.0 & 0.430 \\
+15 & Word 365 & Logiciel & 161.0 & 304.3 & 14.44 & 13.92 & 14.75 & 82.9 & 0.040 \\
+16 & AmberScript & Logiciel & 162.7 & 329.0 & 15.00 & 14.88 & 18.13 & 69.8 & 0.044 \\
+17 & Gladia & API & 179.0 & 324.3 & 14.60 & 14.08 & 15.79 & 75.0 & 0.018 \\
+18 & Deepgram Nova-3 & API & 182.0 & 305.3 & 15.55 & 15.55 & 16.84 & 72.6 & 0.008 \\
+19 & MAI-Transcribe-2 & API & 211.7 & 318.0 & 20.77 & 15.20 & 46.72 & 87.7 & 0.009 \\
+20 & NVIDIA Parakeet v3 & API & 220.3 & 354.3 & 26.53 & 25.26 & 35.45 & 70.2 & 0.155 \\
+\bottomrule
+\end{tabular}
+\end{table}

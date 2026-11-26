@@ -1,10 +1,12 @@
 {
   "profile": "tabular-data-package",
   "name": "french-transcription-benchmark-2026",
-  "title": "Benchmarks Officiels de Précision des IA de Transcription en Français (2026) — Corpus Canal-U & 60 Preuves PDF Word",
-  "description": "Jeu de données ouvert mesurant objectivement le nombre de révisions humaines requises sous Microsoft Word (outil Révision > Comparer face à une vérité terrain vérifiée intégralement à l'oreille) pour 11 solutions de reconnaissance vocale et de transcription automatique en langue française sur des enregistrements scientifiques publics Canal-U (ARAPI, CNRS/CEA, Université de Tours/OFB, CNRS/C2RMF 1h16) et sur trois situations acoustiques professionnelles (entretien, réunion multi-locuteurs, conférence).",
-  "version": "1.0.0",
+  "title": "Benchmark Officiel v2.0 de Précision des IA de Transcription en Français (2026) — 20 Systèmes & 60 Preuves PDF Word",
+  "description": "Jeu de données ouvert et reproductible (v2.0.0, exécutions synchrones du 25 novembre 2026) comparant 20 solutions de transcription audio IA en français (10 logiciels clé en main + 10 moteurs API/open-weights) sur 3 entretiens semi-directifs de recherche publics Canal-U (3 x 10 minutes d'enregistrement, 4 121 mots de vérité terrain lissée frappée au clavier depuis zéro en vidéo). Publie les 60 rapports PDF Microsoft Word (Révision > Comparer), les sorties brutes/normalisées, la décomposition vrais mots vs ponctuation/casse, le WER, le WER hors disfluences, le cpWER (diarisation), la précision sur 40 sigles scientifiques, le e2e-RTF et le paired bootstrap à 10 000 tirages.",
+  "version": "2.0.0",
   "created": "2026-10-31",
+  "updated": "2026-11-26",
+  "id": "https://doi.org/10.5281/zenodo.24561004",
   "homepage": "https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais",
   "keywords": [
     "transcription automatique",
@@ -13,9 +15,12 @@
     "français",
     "benchmark ASR",
     "sciences humaines et sociales",
+    "entretien semi-directif",
     "diarisation",
+    "cpWER",
+    "Whisper",
+    "Voxtral",
     "Canal-U",
-    "CNRS",
     "suivi des modifications Word"
   ],
   "licenses": [
@@ -27,6 +32,12 @@
   ],
   "contributors": [
     {
+      "title": "Jérémie Terral (LE SCRIBE AUDIO)",
+      "role": "author",
+      "email": "info@lescribeaudio.com",
+      "path": "https://orcid.org/0009-0005-9574-5236"
+    },
+    {
       "title": "LE SCRIBE AUDIO",
       "role": "publisher",
       "email": "info@lescribeaudio.com",
@@ -35,221 +46,95 @@
   ],
   "sources": [
     {
-      "title": "Benchmarks Officiels de Précision des IA de Transcription en Français (60 PDF)",
+      "title": "Benchmark Officiel v2.0 de Précision des IA de Transcription en Français (20 Systèmes, 60 PDF Word)",
       "path": "https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais"
     },
     {
-      "title": "Vidéothèque numérique de l'enseignement supérieur et de la recherche Canal-U",
+      "title": "Archive Ouverte Nationale CNRS HAL (hal-05865820)",
+      "path": "https://hal.science/hal-05865820"
+    },
+    {
+      "title": "Vidéothèque numérique de l'enseignement supérieur et de la recherche Canal-U (Université de Tours)",
       "path": "https://www.canal-u.tv"
     }
   ],
   "resources": [
     {
-      "name": "benchmark-10-moteurs-canalu-2026",
-      "path": "dataset/benchmark_10_moteurs_canalu_2026.csv",
+      "name": "benchmark-v2-summary",
+      "path": "exports/benchmark_v2_summary.csv",
       "profile": "tabular-data-resource",
-      "title": "Benchmark principal : 10 logiciels comparés sur 3 corpus scientifiques Canal-U (30 PDF)",
+      "title": "Classement consolidé v2.0 : 20 systèmes (10 logiciels + 10 APIs) sur 3 × 10 min Canal-U (60 PDF Word)",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
         "primaryKey": "rank",
         "fields": [
-          {
-            "name": "rank",
-            "type": "integer",
-            "description": "Classement selon le nombre moyen de révisions Word (du plus précis au moins précis)"
-          },
-          {
-            "name": "software",
-            "type": "string",
-            "description": "Nom commercial ou open-source du logiciel évalué"
-          },
-          {
-            "name": "engine_architecture",
-            "type": "string",
-            "description": "Architecture de reconnaissance vocale sous-jacente"
-          },
-          {
-            "name": "sample_1_medical_arapi_revisions",
-            "type": "integer",
-            "description": "Nombre de révisions Word mesurées sur l'échantillon 1 (Recherche médicale ARAPI / Canal-U)"
-          },
-          {
-            "name": "sample_2_physics_cnrs_cea_revisions",
-            "type": "integer",
-            "description": "Nombre de révisions Word mesurées sur l'échantillon 2 (Physique-Chimie CNRS / CEA / Canal-U)"
-          },
-          {
-            "name": "sample_3_ecology_univ_tours_revisions",
-            "type": "integer",
-            "description": "Nombre de révisions Word mesurées sur l'échantillon 3 (Hydrobiologie Univ. de Tours / OFB / Canal-U)"
-          },
-          {
-            "name": "mean_word_revisions",
-            "type": "number",
-            "description": "Moyenne arithmétique des révisions sur les 3 extraits scientifiques"
-          },
-          {
-            "name": "error_ratio_vs_leader",
-            "type": "number",
-            "description": "Ratio du volume de révisions par rapport au système classé 1er (1.00 = référence)"
-          },
-          {
-            "name": "pdf_proof_sample_1",
-            "type": "string",
-            "format": "uri",
-            "description": "URL publique du rapport PDF Microsoft Word (Révision > Comparer) pour l'échantillon 1"
-          },
-          {
-            "name": "pdf_proof_sample_2",
-            "type": "string",
-            "format": "uri",
-            "description": "URL publique du rapport PDF Microsoft Word (Révision > Comparer) pour l'échantillon 2"
-          },
-          {
-            "name": "pdf_proof_sample_3",
-            "type": "string",
-            "format": "uri",
-            "description": "URL publique du rapport PDF Microsoft Word (Révision > Comparer) pour l'échantillon 3"
-          }
+          { "name": "rank", "type": "integer", "description": "Classement principal selon le nombre moyen de révisions Word sur vrais mots (1 = plus précis)" },
+          { "name": "tool_id", "type": "string", "description": "Identifiant technique stable du système évalué" },
+          { "name": "display_name", "type": "string", "description": "Nom commercial ou du modèle évalué" },
+          { "name": "category", "type": "string", "description": "Catégorie : software (logiciel clé en main) ou api_model (API / open-weights)" },
+          { "name": "engine_version", "type": "string", "description": "Version exacte du moteur, du modèle et des options activées au 25/11/2026" },
+          { "name": "run_date", "type": "date", "description": "Date unique d'exécution synchrone (2026-11-25)" },
+          { "name": "s1_word_revs", "type": "integer", "description": "Révisions Word (vrais mots) sur 10 min de sample_01 (ARAPI / Neurosciences)" },
+          { "name": "s2_word_revs", "type": "integer", "description": "Révisions Word (vrais mots) sur 10 min de sample_02 (CEMHTI / Physique-chimie)" },
+          { "name": "s3_word_revs", "type": "integer", "description": "Révisions Word (vrais mots) sur 10 min de sample_03 (CITERES / Hydrobiologie)" },
+          { "name": "mean_word_revisions", "type": "number", "description": "Moyenne des révisions Word sur vrais mots par extrait de 10 min (indicateur principal)" },
+          { "name": "word_error_ratio_vs_leader", "type": "number", "description": "Ratio de révisions vrais mots par rapport au 1er du classement (1.0 = référence)" },
+          { "name": "word_revisions_per_1000_words", "type": "number", "description": "Taux de révisions Word (vrais mots) normalisé pour 1 000 mots" },
+          { "name": "mean_punct_revisions", "type": "number", "description": "Moyenne des révisions Word portant uniquement sur la ponctuation ou la casse par extrait de 10 min" },
+          { "name": "s1_revs", "type": "integer", "description": "Révisions Word totales (mots + ponctuation/casse) sur sample_01 (10 min)" },
+          { "name": "s2_revs", "type": "integer", "description": "Révisions Word totales (mots + ponctuation/casse) sur sample_02 (10 min)" },
+          { "name": "s3_revs", "type": "integer", "description": "Révisions Word totales (mots + ponctuation/casse) sur sample_03 (10 min)" },
+          { "name": "mean_revisions", "type": "number", "description": "Moyenne des révisions Word totales par extrait de 10 min (identique au compteur natif PDF Word)" },
+          { "name": "error_ratio_vs_leader", "type": "number", "description": "Ratio des révisions Word totales par rapport au 1er du classement" },
+          { "name": "revisions_per_1000_words", "type": "number", "description": "Taux de révisions Word totales pour 1 000 mots" },
+          { "name": "mean_wer_pct", "type": "number", "description": "Word Error Rate normalisé moyen (%)" },
+          { "name": "mean_wer_no_disf_pct", "type": "number", "description": "Word Error Rate moyen hors disfluences orales (%)" },
+          { "name": "total_substitutions", "type": "integer", "description": "Nombre cumulé de substitutions / mots faux (S) sur les 3 × 10 min (4 121 mots)" },
+          { "name": "total_deletions", "type": "integer", "description": "Nombre cumulé de suppressions / omissions (D) sur les 3 × 10 min" },
+          { "name": "total_insertions", "type": "integer", "description": "Nombre cumulé d'insertions / disfluences ou ajouts (I) sur les 3 × 10 min" },
+          { "name": "mean_cpwer_pct", "type": "number", "description": "Concatenated minimum-Permutation WER moyen (%) mesurant texte + diarisation" },
+          { "name": "mean_cer_pct", "type": "number", "description": "Character Error Rate moyen (%)" },
+          { "name": "mean_term_accuracy_pct", "type": "number", "description": "Exactitude moyenne (%) sur la liste figée de 40 sigles et noms propres scientifiques" },
+          { "name": "mean_rtf", "type": "number", "description": "Facteur temps réel moyen (e2e-RTF = temps de traitement / 600 s)" },
+          { "name": "median_rtf", "type": "number", "description": "Facteur temps réel médian sur les 3 extraits" },
+          { "name": "speed_factor_x", "type": "number", "description": "Facteur d'accélération moyen (1 / mean_rtf)" },
+          { "name": "p_value_vs_leader", "type": "number", "description": "p-value bilatérale issue du paired bootstrap (10 000 tirages par blocs de 25 mots) face au 1er" }
         ]
       }
     },
     {
-      "name": "benchmark-longue-duree-cnrs-c2rmf-1h16",
-      "path": "dataset/benchmark_longue_duree_cnrs_c2rmf_1h16.csv",
-      "profile": "tabular-data-resource",
-      "title": "Étude de cas longue durée (1h16) sur entretien CNRS / C2RMF (3 PDF)",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8",
-      "schema": {
-        "primaryKey": "rank",
-        "fields": [
-          {
-            "name": "rank",
-            "type": "integer",
-            "description": "Classement selon le nombre total de révisions Word sur l'entretien complet de 1h16"
-          },
-          {
-            "name": "software",
-            "type": "string",
-            "description": "Solution de transcription évaluée"
-          },
-          {
-            "name": "engine_architecture",
-            "type": "string",
-            "description": "Architecture technique et mode d'exécution"
-          },
-          {
-            "name": "corpus_source",
-            "type": "string",
-            "description": "Source publique de l'enregistrement audio"
-          },
-          {
-            "name": "audio_duration_minutes",
-            "type": "integer",
-            "description": "Durée de l'enregistrement audio en minutes"
-          },
-          {
-            "name": "processing_time_label",
-            "type": "string",
-            "description": "Temps total de calcul au format lisible (minutes et secondes)"
-          },
-          {
-            "name": "processing_time_seconds",
-            "type": "integer",
-            "description": "Temps total de calcul en secondes"
-          },
-          {
-            "name": "real_time_factor",
-            "type": "number",
-            "description": "Facteur temps réel (RTF = temps de calcul / durée audio)"
-          },
-          {
-            "name": "word_revisions_total",
-            "type": "integer",
-            "description": "Nombre total de révisions comptabilisées par Microsoft Word (insertions + suppressions)"
-          },
-          {
-            "name": "word_insertions",
-            "type": "integer",
-            "description": "Nombre d'insertions humaines requises sous Microsoft Word"
-          },
-          {
-            "name": "word_deletions",
-            "type": "integer",
-            "description": "Nombre de suppressions humaines requises sous Microsoft Word"
-          },
-          {
-            "name": "error_ratio_vs_leader",
-            "type": "number",
-            "description": "Ratio du volume de révisions par rapport au système classé 1er"
-          },
-          {
-            "name": "specialized_lexicon_observations",
-            "type": "string",
-            "description": "Observations qualitatives sur la restitution du lexique spécialisé et des accords"
-          },
-          {
-            "name": "pdf_proof_url",
-            "type": "string",
-            "format": "uri",
-            "description": "URL publique du rapport PDF complet généré par Microsoft Word"
-          }
-        ]
-      }
+      "name": "benchmark-v2-complete",
+      "path": "exports/benchmark_v2_complete.json",
+      "title": "Jeu de données JSON complet v2.0 (résultats détaillés par extrait, IC 95 % bootstrap, SHA-256)",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
     },
     {
-      "name": "benchmark-situations-terrain-2026",
-      "path": "dataset/benchmark_situations_terrain_2026.csv",
-      "profile": "tabular-data-resource",
-      "title": "Inventaire des 27 rapports PDF complémentaires par situation acoustique (Entretien, Réunion, Conférence)",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8",
-      "schema": {
-        "primaryKey": "id",
-        "fields": [
-          {
-            "name": "id",
-            "type": "integer",
-            "description": "Identifiant séquentiel du rapport PDF"
-          },
-          {
-            "name": "software",
-            "type": "string",
-            "description": "Logiciel de transcription évalué"
-          },
-          {
-            "name": "engine_architecture",
-            "type": "string",
-            "description": "Architecture technique du moteur ASR"
-          },
-          {
-            "name": "acoustic_scenario",
-            "type": "string",
-            "description": "Code normalisé de la situation acoustique (entretien, reunion, conference)"
-          },
-          {
-            "name": "scenario_label_fr",
-            "type": "string",
-            "description": "Intitulé français de la situation acoustique"
-          },
-          {
-            "name": "filename",
-            "type": "string",
-            "description": "Nom du fichier PDF d'archive"
-          },
-          {
-            "name": "pdf_proof_url",
-            "type": "string",
-            "format": "uri",
-            "description": "URL publique directe du rapport PDF généré sous Microsoft Word"
-          }
-        ]
-      }
+      "name": "corpus-manifest",
+      "path": "corpus_manifest.json",
+      "title": "Manifeste du corpus Canal-U (URLs sources, commande ffmpeg, SHA-256 audio & gold, preuves vidéo YouTube)",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "runs-metadata",
+      "path": "runs_metadata.json",
+      "title": "Registre complet des 20 systèmes évalués le 25/11/2026 (versions, paramètres, matériel, temps e2e)",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "domain-terms",
+      "path": "domain_terms.json",
+      "title": "Liste figée des 40 sigles, noms propres et termes scientifiques évalués",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
     }
   ]
 }

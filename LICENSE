@@ -1,19 +1,18 @@
 Creative Commons Attribution 4.0 International Public License (CC BY 4.0)
+& MIT License (for evaluation and connector scripts)
 =========================================================================
 
 Copyright (c) 2026 LE SCRIBE AUDIO (https://lescribeaudio.com)
 
-By exercising the Licensed Rights (defined below), You accept and agree to be
-bound by the terms and conditions of this Creative Commons Attribution 4.0
-International Public License ("Public License"). To the extent this Public
-License may be interpreted as a contract, You are granted the Licensed Rights
-in consideration of Your acceptance of these terms and conditions, and the
-Licensor grants You such rights in consideration of benefits the Licensor
-receives from making the Licensed Material available under these terms and
-conditions.
+1. DATA, DOCUMENTATION, GOLD STANDARDS, OUTPUTS & WORD PDF REPORTS (CC BY 4.0)
+------------------------------------------------------------------------------
+All datasets (CSV, JSON, Frictionless Data Package), documentation (Markdown,
+LaTeX, PDF scientific report), frozen gold-standard transcripts, raw and
+normalized tool outputs, and the 60 Microsoft Word Track Changes comparison
+reports (.pdf and .docx) are licensed under the Creative Commons Attribution
+4.0 International Public License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
 
-Summary of Rights (Deed — Not a Substitute for the Full Legal Code):
---------------------------------------------------------------------
 You are free to:
   * Share — copy and redistribute the material in any medium or format for any
     purpose, even commercially.
@@ -23,15 +22,37 @@ You are free to:
 Under the following terms:
   * Attribution — You must give appropriate credit to "LE SCRIBE AUDIO" and
     link to the canonical source
-    (https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais),
-    provide a link to the license (https://creativecommons.org/licenses/by/4.0/),
-    and indicate if changes were made. You may do so in any reasonable manner,
-    but not in any way that suggests the licensor endorses you or your use.
-  * No additional restrictions — You may not apply legal terms or technological
-    measures that legally restrict others from doing anything the license permits.
+    (https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais)
+    or DOI (https://doi.org/10.5281/zenodo.24561004 / concept DOI
+    https://doi.org/10.5281/zenodo.24087382), provide a link to the license,
+    and indicate if changes were made.
 
-Full Legal Code:
-----------------
-The full legal text of the Creative Commons Attribution 4.0 International
-Public License is incorporated herein by reference and permanently available at:
-https://creativecommons.org/licenses/by/4.0/legalcode
+Note on source audio recordings:
+The three source audio excerpts are publicly hosted on the French higher
+education audiovisual repository Canal-U (Université de Tours). They are NOT
+redistributed in this archive; exact source URLs, ffmpeg slicing commands,
+and SHA-256 verification checksums are provided in corpus_manifest.json.
+
+2. EVALUATION & CONNECTOR SCRIPTS (MIT LICENSE)
+-----------------------------------------------
+All source code located under scripts/ (Python evaluation pipeline, API
+connectors, local ONNX runner, and macOS Word AppleScript) is licensed under
+the MIT License:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

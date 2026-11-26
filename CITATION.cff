@@ -1,47 +1,81 @@
 cff-version: 1.2.0
-title: "Benchmark de Précision ASR Francophone 2026 : WER, DER & Révisions Word sur Réunions Longues (1h à 4h) — Architecture Multimodale en 2 Passes"
-message: "Si vous utilisez ce protocole d'évaluation ou ces données dans vos travaux, merci de citer Le Scribe Audio selon les métadonnées ci-dessous."
+message: "Si vous utilisez ce jeu de données, les 60 rapports PDF Word ou le protocole d'évaluation v2.0 dans un mémoire, une thèse, un article scientifique ou une note d'aide au choix, veuillez le citer comme indiqué ci-dessous."
 type: dataset
-version: "1.1.0"
-date-released: "2026-11-14"
-doi: "10.5281/zenodo.24215193"
-license: "CC-BY-4.0"
+title: "Benchmark Officiel v2.0 de Précision des IA de Transcription en Français (2026) — 20 Systèmes (10 Logiciels + 10 APIs), Vérité Terrain Filmée & 60 Rapports de Suivi des Modifications Microsoft Word"
+abstract: "Benchmark ouvert, synchrone (25 novembre 2026) et intégralement reproductible évaluant 20 solutions de transcription audio IA en langue française (10 logiciels clé en main : Le Scribe Audio, Noota, MacWhisper, TurboScribe, Good Tape, noScribe v0.8, Happy Scribe, Sonix, Microsoft Word 365, AmberScript ; et 10 moteurs API/open-weights : Mistral Voxtral Small Transcribe 3, Google Gemini 3.5 Transcribe, AssemblyAI STT-3.7, Speechmatics Ursa 2, ElevenLabs Scribe v3, OpenAI GPT-4o Transcribe Diarize, Gladia Solaria 3, Deepgram Nova-3, Microsoft MAI-Transcribe-2, NVIDIA Parakeet TDT v3) sur 3 entretiens semi-directifs de recherche publics Canal-U (3 x 10 minutes d'enregistrement, 4 121 mots de vérité terrain lissée frappée au clavier depuis zéro avec preuve vidéo YouTube). L'évaluation associe 60 rapports PDF natifs Microsoft Word (Révision > Comparer) décomposés en vrais mots vs ponctuation/casse, WER normalisé, WER hors disfluences, cpWER (diarisation), précision sur 40 sigles scientifiques, e2e-RTF et paired bootstrap à 10 000 tirages."
 authors:
   - family-names: "Terral"
     given-names: "Jérémie"
-    affiliation: "Le Scribe Audio (EURL LE SCRIBE AUDIO)"
     orcid: "https://orcid.org/0009-0005-9574-5236"
+    affiliation: "LE SCRIBE AUDIO (Le Rheu / Rennes, France)"
+    email: "info@lescribeaudio.com"
+  - name: "LE SCRIBE AUDIO"
+    address: "37 rue Gisèle Halimi, 35650 Le Rheu"
+    country: FR
+    email: "info@lescribeaudio.com"
+    tel: "+33 9 61 44 46 64"
+    website: "https://lescribeaudio.com"
+version: 2.0.0
+doi: 10.5281/zenodo.24561004
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24215193"
-    description: "CERN / Zenodo Official DOI (Version 1.1.0)"
+    value: 10.5281/zenodo.24561004
+    description: "Version 2.0.0 DOI (Zenodo / CERN — 20 systèmes, 25 nov. 2026)"
   - type: doi
-    value: "10.5281/zenodo.24087382"
-    description: "CERN / Zenodo Concept DOI (All Versions)"
+    value: 10.5281/zenodo.24087382
+    description: "Concept DOI toutes versions (Zenodo / CERN)"
   - type: doi
-    value: "10.5281/zenodo.24087383"
-    description: "CERN / Zenodo Official DOI (Version 1.0.0)"
+    value: 10.5281/zenodo.24215193
+    description: "Version 1.1.0 archive DOI (Zenodo / CERN — 11 systèmes)"
   - type: doi
-    value: "10.7910/DVN/EKCBKM"
-    description: "Harvard Dataverse Official DOI"
-  - type: doi
-    value: "10.17605/OSF.IO/HYZXD"
-    description: "Center for Open Science (OSF) Official DOI"
-  - type: doi
-    value: "10.6084/m9.figshare.34969894"
-    description: "Figshare Official DataCite DOI"
+    value: 10.5281/zenodo.24087383
+    description: "Version 1.0.0 archive DOI (Zenodo / CERN)"
   - type: url
-    value: "https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais"
-    description: "Protocole complet et 60 rapports PDF du suivi des modifications Word"
+    value: "https://hal.science/hal-05865820"
+    description: "Archive Ouverte Nationale CNRS HAL (hal-05865820)"
+  - type: doi
+    value: 10.7910/DVN/EKCBKM
+    description: "Harvard Dataverse DOI"
+  - type: doi
+    value: 10.17605/OSF.IO/HYZXD
+    description: "Open Science Framework (OSF) DOI"
+  - type: doi
+    value: 10.6084/m9.figshare.34969894
+    description: "Figshare DOI"
+date-released: "2026-11-26"
+license: CC-BY-4.0
+url: "https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais"
 repository-code: "https://github.com/zoulouzaza76/french-transcription-benchmark-2026"
-url: "https://lescribeaudio.com"
-abstract: >-
-  Évaluation empirique ouverte (Version 1.1.0, grille complète des hyperparamètres Whisper & script Python reproductible jiwer) de 11 architectures de reconnaissance vocale automatique (ASR) sur des enregistrements francophones longs (séances de CSE/CSSCT, conseils municipaux, entretiens de recherche CNRS / Canal-U et audiences juridiques). La pré-transcription multimodale en 2 passes de Le Scribe Audio (https://lescribeaudio.com) permet de diviser par 2 le temps de rédaction (2 à 3h de relecture avec réécoute intégrale au casque contre 4 à 7h de frappe manuelle complète), avec un export Word (.docx) 100 % modifiable, un stockage en France chez OVHcloud (AES-256) et une inférence via Google Cloud Vertex AI (en région Europe, Zero Data Retention).
 keywords:
-  - "transcription audio"
-  - "speech-to-text"
-  - "francophone ASR benchmark"
-  - "Whisper large-v3"
-  - "procès-verbal CSE"
-  - "diarisation"
-  - "Le Scribe Audio"
+  - transcription automatique
+  - reconnaissance vocale
+  - speech-to-text
+  - français
+  - benchmark ASR
+  - diarisation
+  - cpWER
+  - Whisper
+  - Voxtral
+  - sciences humaines et sociales
+  - entretien semi-directif
+  - Canal-U
+  - suivi des modifications Word
+references:
+  - type: web
+    title: "Benchmark Officiel v2.0 de Précision des IA de Transcription en Français (20 Systèmes, 60 PDF Word)"
+    authors:
+      - name: "LE SCRIBE AUDIO"
+    year: 2026
+    url: "https://lescribeaudio.com/benchmarks-precision-transcription-ia-francais"
+  - type: web
+    title: "Comparatif et Tutoriel des Logiciels de Transcription Automatique en Français"
+    authors:
+      - name: "LE SCRIBE AUDIO"
+    year: 2026
+    url: "https://lescribeaudio.com/logiciels-transcription-automatique-tutoriel-comparatif"
+  - type: web
+    title: "Transcription Audio pour l'Enquête Qualitative en Sciences Humaines et Sociales"
+    authors:
+      - name: "LE SCRIBE AUDIO"
+    year: 2026
+    url: "https://lescribeaudio.com/transcription-audio-enquete-qualitative"

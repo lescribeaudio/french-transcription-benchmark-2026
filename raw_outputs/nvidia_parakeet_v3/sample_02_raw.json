@@ -1,0 +1,498 @@
+{
+  "model": "nemo-parakeet-tdt-0.6b-v3",
+  "runtime": "onnx-asr (CPUExecutionProvider FP32) + silero VAD",
+  "processing_sec": 92.053,
+  "text": "Mm. Oui, donc Marie, aujourd'hui, tu travailles, enfin tu travailles depuis un an... pour le conduit CNRS dans le cadre de la recherche vivace. Et on aimerait savoir un peu quel parcours tu as eu précédemment, enfin qu'est-ce qui t'a conduit à à venir travailler sur à rejoindre l'équipe de cette recherche. Yeah. Alors Si on part vraiment dans le cadre des études supérieures et qu'on passe outre les déviations de chemin qui ont forcément lieu à la fin du bac. J'ai commencé en licence de physique-chimie, spécialité plutôt chimie du coup. à l'université de ce qui était alors l'université de Metz, qui est maintenant l'université de Lorraine, parce qu'ils ont furisionné avec Nancy. Donc il y a une licence de trois ans que j'ai faite là-bas. suivi d'un master de deux ans à l'université de Lens. Sachant que ce master en Master 2, se spécialiser dans tout ce qui est technique et méthode analytique. appliqués aux matériaux du patrimoine. Donc ça avait vraiment pour but derrière d'essayer d'avoir... de rejoindre les laboratoires d'analyse des œuvres d'art et ce genre de choses. Donc dans le cadre de ce Master 2, j'ai fait un stage de fin d'études. au laboratoire, c'est le C2 RMF qui est le laboratoire du Louvre, donc c'est le centre de recherche et restauration des musées de France. où j'ai eu l'occasion pendant six mois d'étudier. En fait, c'était des matières premières qui avaient pour but d'être utilisées pour faire de l'émaillage sur mes taux. Donc en fait c'est là que j'ai commencé à étudier le verre pour la première fois parce que ces matières, c'était des matières vitreuses. Donc j'ai fait cette étude pendant six mois, à la suite de laquelle j'ai voulu m'orienter vers une thèse. Et en février de l'année d'après, j'ai vu passer l'annonce de la thèse, d'une thèse sur... le comportement à long terme des vers nucléaires. Donc j'ai postulé, j'ai été choisie comme candidate. Et du coup la thèse a débuté en juin. Donc de septembre à juin j'étais au chômage quand même. Du coup oui j'ai fait une thèse pendant trois ans au CEA de Marcoul. Dans le sud de la France, à côté d'Avignon, où j'ai travaillé à l'étude du comportement à long terme des matrices de confinement, donc matrice vitreuse dans lesquelles on vient vraiment confiner les déchets ultimes hautement radioactifs. In fact, on travail sur des verres simplifiés, the composition qui reproduise c'est des compositions qui sont analogues au verre nucléaire. à la différence près que ce sont des verres qui ne sont pas radioactifs, donc ça nous permet de les manipuler avec beaucoup plus de facilité. C'est des compositions qui sont plus simples parce que les vrais verres nucléaires, donc les verres R7 et T7 qui sont produits à la hague, c'est des verres avec plus d'une trentaine d'oxydes à l'intérieur, donc c'est vraiment complexe à étudier. No on travaille sur des compositions beaucoup plus simple. Moi typically the verre que j'ai étudié pendant ma thèse y'avait que six oxydes at l'intérieur. Ce qui est déjà en soi un peu compliqué quand on commence à faire des études type RMN par exemple. Donc on prenait ce vert simplifié. Et derrière, l'idée pour nous, c'était vraiment de venir regarder l'interaction entre l'eau. Et ce verre, et plus particulièrement entre l'eau et la pellicule d'altération qui se forme à la surface du verre quand on le met en contact avec l'eau. Donc ça a été une thèse très expérimentale, avec aussi une petite partie de simulation. Donc on essayait, on faisait des calculs informatiques for essay d'avoir des informations sur la diffusion de l'eau. en milieu très confiné et ce genre de choses. Sachant que c'était une thèse qui était bah... en partie financé par le département de l'énergie atomique américaine, donc une thèse dans laquelle il y a eu beaucoup de collaboration avec des laboratoires and des universités américaines. Et puis du coup j'ai soutenu ma thèse en juin 2018. Yeah Et j'ai commencé le postdoc ici en Septembre, sachant que Nadia m'avait été présentée par un ami à moi qui avait travaillé avec elle en janvier 2017. Non, non, non, ça remontait déjà en 2017, je l'ai rencontré à une soutenance de thèse. Et donc j'étais venue passer ici un petit entretien en janvier ou février 2018, je ne me rappelle plus vraiment. Et puis ça avait vraiment bien matché entre nous. Donc elle m'avait proposé le postdoc, elle m'avait présenté un petit peu le projet. Et du coup je suis arrivée ici pour débuter le postdoc en septembre deux mille dix-huit. Et donc là on arrive à la fin. à la fin du projet pour moi. Alors, tu dis qu'à la sortie du bac, tu t'as mis du temps un petit peu à trouver ton orientation? Euh bah c'est juste qu'en fait euh... Quand je... Avant de finir mon mes études, enfin avant de finir le bac et compagnie... L'idée pour moi, c'était de devenir restauratrice de céramique. Et du coup, j'étais encore partie là-dessus quand j'ai eu mon bac, donc j'ai fait une année de ce qu'on appelle une mise à niveau en arra piquée. qui est une année intermédiaire qui permet ensuite de se diriger vers tout ce qui est BTS communication visuelle ou des BTS beaucoup plus... pratique J'ai une amie notamment avec qui j'étais en mana, donc la fameuse mise à niveau en Arapiquée, qui est devenue céramiste d'art. Donc j'avais fait cette fameuse mana pour pouvoir derrière prétendre à... Passer les concours dans les écoles de restauration. Le problème c'était que ces écoles de restauration, quand j'ai fini ma manade, n'autorisaient l'entrée au concours qu'aux personnes de plus de vingt ans. Donc j'avais 19 ans à l'époque, donc j'ai commencé ma première année de licence de chimie un peu par hasard, sans trop me poser de questions. Pourquoi tu avais choisi la chimie? Parce que ça plaisait encore assez bien la chimie quand j'ai été au lycée and le concours en fait quand on passait le concours il y avait trois appareils. et une épreuve de science. Et à la sortie de la manage, je m'étais dit, bon l'histoire de l'art et le dessin, j'en ai fait pendant un an, j'ai parfait de science depuis le... Depuis le bac et je sentais que mon niveau avait un petit peu diminué, donc je m'étais dit oh bah je vais aller faire une première année de licence, on verra bien ce que ça donne. À la fin de la première année de licence, j'ai passé le concours de l'INP. où je me suis royalement plantée. J'ai dû avoir, je sais plus, j'ai eu 7 en dessin, 7 ans en histoire de l'art et 18 en science. Donc là je me suis dit qu'il y avait peut-être un truc à creuser. Et bah du coup j'ai continué à la licence et c'est marrant parce que en fait je me rends compte que ça a été tout le temps un peu comme ça pendant tout mon parcours mais en deuxième année de licence en fait il y a une fille qui est arrivée En lissant sa messe avec nous. qui venait d'une école de restauration, justement, qui avait fait des études de restauration à Avignon sur tout ce qui est... Œuvres contemporaines. Et elle, elle avait bien aimé, mais bon, il lui manquait aussi un petit aspect scientifique dans tout ça. Donc elle est arrivée en licence et elle m'a parlé des fameux parcours qui permettent... d'allier un peu science et matériaux du patrimoine. Elle m'a parlé du C2 RMF, en fait je l'ai suivi derrière parce que c'est elle qui est partie au master à Metz et je l'ai rejoint derrière parce que moi à la base j'étais partie dans un master à Paris, j'ai tenu trois jours et puis euh. J'ai arrêté et je suis partie avec elle à l'ensemble. Pourquoi parce qu'à Paris c'était... En fait à la fin de la licence, on avait regardé toutes les deux vu qu'on s'était rendu compte qu'on cherchait un parcours un petit peu similaire, qu'on voulait faire à peu près la même chose. Et en France, des parcours scientifiques avec une composante patrimoine, il n'y en a pas des masses. Donc il y avait le master de lance à l'époque. Il y avait un master archéomatériaux Um Bordeaux, si je ne dis pas de bêtises. et un master à Créteil. Qui euh I have a composant of patrimony a little bit restraint. It's material, their battery, and the sort of things in fact. But I've postulated a celui de Paris, Créteil, on dising it's really celui that I've heard. She arrived and the first day of master is very oriental biology. Et je me suis rendu compte que si je restais là, bof. ça allait être une catastrophe et que j'aurais pas m'en année quoi. Donc j'ai recontacté mon ami Tiffaine qui était à Lens et puis je lui ai demandé s'ils acceptaient les nouveaux étudiants là-bas. Ils étaient ravis parce que c'était un tout petit master, ils étaient peut-être sept avant que j'arrive, donc on était huit après, c'était extra. Yeah. And they're doing oh, pas de souci, on accept the nouveau students. C'était magic. Mais uh mais voilà, du coup je suis arrivée à Lens où où j'ai passé un an et demi avant de faire le stage de fin d'études. Donc voilà, ça a vraiment toujours été un peu... C'est jamais, de toute façon les études supérieures, c'est très rarement, très droit, ça fluctue énormément, mais... But le master de lance était assez intéressant surtout en deuxième année parce que effectivement ils essayaient de construire énormément de collaboration avec les laboratoires des musées comme le C2RMF, le LRMH. But she's fermé depuis d'ailleurs it exists plus master.",
+  "segments": [
+    {
+      "start": 11.554,
+      "end": 11.87,
+      "text": "Mm."
+    },
+    {
+      "start": 12.898,
+      "end": 17.566,
+      "text": "Oui, donc Marie, aujourd'hui, tu travailles, enfin tu travailles depuis un an..."
+    },
+    {
+      "start": 18.338,
+      "end": 22.782,
+      "text": "pour le conduit CNRS dans le cadre de la recherche vivace."
+    },
+    {
+      "start": 23.138,
+      "end": 29.342,
+      "text": "Et on aimerait savoir un peu quel parcours tu as eu précédemment, enfin qu'est-ce qui t'a conduit à"
+    },
+    {
+      "start": 29.666,
+      "end": 33.854,
+      "text": "à venir travailler sur à rejoindre l'équipe de cette recherche."
+    },
+    {
+      "start": 34.274,
+      "end": 34.526,
+      "text": "Yeah."
+    },
+    {
+      "start": 35.138,
+      "end": 35.902,
+      "text": "Alors"
+    },
+    {
+      "start": 36.002,
+      "end": 44.35,
+      "text": "Si on part vraiment dans le cadre des études supérieures et qu'on passe outre les déviations de chemin qui ont forcément lieu à la fin du bac."
+    },
+    {
+      "start": 44.482,
+      "end": 51.806,
+      "text": "J'ai commencé en licence de physique-chimie, spécialité plutôt chimie du coup."
+    },
+    {
+      "start": 52.066,
+      "end": 58.59,
+      "text": "à l'université de ce qui était alors l'université de Metz, qui est maintenant l'université de Lorraine, parce qu'ils ont furisionné avec Nancy."
+    },
+    {
+      "start": 59.426,
+      "end": 62.59,
+      "text": "Donc il y a une licence de trois ans que j'ai faite là-bas."
+    },
+    {
+      "start": 62.69,
+      "end": 67.582,
+      "text": "suivi d'un master de deux ans à l'université de Lens."
+    },
+    {
+      "start": 68.322,
+      "end": 75.23,
+      "text": "Sachant que ce master en Master 2, se spécialiser dans tout ce qui est technique et méthode analytique."
+    },
+    {
+      "start": 75.682,
+      "end": 77.726,
+      "text": "appliqués aux matériaux du patrimoine."
+    },
+    {
+      "start": 78.53,
+      "end": 81.982,
+      "text": "Donc ça avait vraiment pour but derrière d'essayer d'avoir..."
+    },
+    {
+      "start": 82.114,
+      "end": 86.174,
+      "text": "de rejoindre les laboratoires d'analyse des œuvres d'art et ce genre de choses."
+    },
+    {
+      "start": 86.338,
+      "end": 90.814,
+      "text": "Donc dans le cadre de ce Master 2, j'ai fait un stage de fin d'études."
+    },
+    {
+      "start": 91.17,
+      "end": 99.102,
+      "text": "au laboratoire, c'est le C2 RMF qui est le laboratoire du Louvre, donc c'est le centre de recherche et restauration des musées de France."
+    },
+    {
+      "start": 99.682,
+      "end": 109.438,
+      "text": "où j'ai eu l'occasion pendant six mois d'étudier. En fait, c'était des matières premières qui avaient pour but d'être utilisées pour faire de l'émaillage sur mes taux."
+    },
+    {
+      "start": 109.73,
+      "end": 114.846,
+      "text": "Donc en fait c'est là que j'ai commencé à étudier le verre pour la première fois parce que ces matières, c'était des matières vitreuses."
+    },
+    {
+      "start": 115.586,
+      "end": 121.406,
+      "text": "Donc j'ai fait cette étude pendant six mois, à la suite de laquelle j'ai voulu m'orienter vers une thèse."
+    },
+    {
+      "start": 121.602,
+      "end": 132.83,
+      "text": ""
+    },
+    {
+      "start": 133.538,
+      "end": 141.95,
+      "text": "Et en février de l'année d'après, j'ai vu passer l'annonce de la thèse, d'une thèse sur..."
+    },
+    {
+      "start": 142.498,
+      "end": 145.63,
+      "text": "le comportement à long terme des vers nucléaires."
+    },
+    {
+      "start": 146.338,
+      "end": 151.71,
+      "text": "Donc j'ai postulé, j'ai été choisie comme candidate."
+    },
+    {
+      "start": 151.97,
+      "end": 154.59,
+      "text": "Et du coup la thèse a débuté en juin."
+    },
+    {
+      "start": 154.882,
+      "end": 157.598,
+      "text": "Donc de septembre à juin j'étais au chômage quand même."
+    },
+    {
+      "start": 158.754,
+      "end": 163.518,
+      "text": "Du coup oui j'ai fait une thèse pendant trois ans au CEA de Marcoul."
+    },
+    {
+      "start": 163.81,
+      "end": 175.102,
+      "text": "Dans le sud de la France, à côté d'Avignon, où j'ai travaillé à l'étude du comportement à long terme des matrices de confinement, donc matrice vitreuse dans lesquelles on vient vraiment confiner les déchets ultimes hautement radioactifs."
+    },
+    {
+      "start": 176.642,
+      "end": 191.678,
+      "text": "In fact, on travail sur des verres simplifiés, the composition qui reproduise c'est des compositions qui sont analogues au verre nucléaire."
+    },
+    {
+      "start": 191.906,
+      "end": 197.886,
+      "text": "à la différence près que ce sont des verres qui ne sont pas radioactifs, donc ça nous permet de les manipuler avec beaucoup plus de facilité."
+    },
+    {
+      "start": 198.402,
+      "end": 209.118,
+      "text": "C'est des compositions qui sont plus simples parce que les vrais verres nucléaires, donc les verres R7 et T7 qui sont produits à la hague, c'est des verres avec plus d'une trentaine d'oxydes à l'intérieur, donc c'est vraiment complexe à étudier."
+    },
+    {
+      "start": 209.314,
+      "end": 217.15,
+      "text": "No on travaille sur des compositions beaucoup plus simple. Moi typically the verre que j'ai étudié pendant ma thèse y'avait que six oxydes at l'intérieur."
+    },
+    {
+      "start": 217.57,
+      "end": 222.43,
+      "text": "Ce qui est déjà en soi un peu compliqué quand on commence à faire des études type RMN par exemple."
+    },
+    {
+      "start": 223.426,
+      "end": 225.95,
+      "text": "Donc on prenait ce vert simplifié."
+    },
+    {
+      "start": 226.274,
+      "end": 231.742,
+      "text": "Et derrière, l'idée pour nous, c'était vraiment de venir regarder l'interaction entre l'eau."
+    },
+    {
+      "start": 232.002,
+      "end": 239.038,
+      "text": "Et ce verre, et plus particulièrement entre l'eau et la pellicule d'altération qui se forme à la surface du verre quand on le met en contact avec l'eau."
+    },
+    {
+      "start": 239.874,
+      "end": 252.222,
+      "text": "Donc ça a été une thèse très expérimentale, avec aussi une petite partie de simulation. Donc on essayait, on faisait des calculs informatiques for essay d'avoir des informations sur la diffusion de l'eau."
+    },
+    {
+      "start": 252.386,
+      "end": 255.262,
+      "text": "en milieu très confiné et ce genre de choses."
+    },
+    {
+      "start": 256.866,
+      "end": 259.774,
+      "text": "Sachant que c'était une thèse qui était bah..."
+    },
+    {
+      "start": 259.906,
+      "end": 270.526,
+      "text": "en partie financé par le département de l'énergie atomique américaine, donc une thèse dans laquelle il y a eu beaucoup de collaboration avec des laboratoires and des universités américaines."
+    },
+    {
+      "start": 272.93,
+      "end": 278.526,
+      "text": "Et puis du coup j'ai soutenu ma thèse en juin 2018."
+    },
+    {
+      "start": 279.138,
+      "end": 281.182,
+      "text": "Yeah"
+    },
+    {
+      "start": 281.378,
+      "end": 295.262,
+      "text": "Et j'ai commencé le postdoc ici en Septembre, sachant que Nadia m'avait été présentée par un ami à moi qui avait travaillé avec elle en janvier 2017. Non, non, non, ça remontait déjà en 2017, je l'ai rencontré à une soutenance de thèse."
+    },
+    {
+      "start": 295.458,
+      "end": 308.286,
+      "text": "Et donc j'étais venue passer ici un petit entretien en janvier ou février 2018, je ne me rappelle plus vraiment. Et puis ça avait vraiment bien matché entre nous. Donc elle m'avait proposé le postdoc, elle m'avait présenté un petit peu le projet."
+    },
+    {
+      "start": 308.93,
+      "end": 313.534,
+      "text": "Et du coup je suis arrivée ici pour débuter le postdoc en septembre deux mille dix-huit."
+    },
+    {
+      "start": 313.698,
+      "end": 315.486,
+      "text": "Et donc là on arrive à la fin."
+    },
+    {
+      "start": 315.586,
+      "end": 315.838,
+      "text": ""
+    },
+    {
+      "start": 316.354,
+      "end": 318.206,
+      "text": "à la fin du projet pour moi."
+    },
+    {
+      "start": 318.658,
+      "end": 326.398,
+      "text": "Alors, tu dis qu'à la sortie du bac, tu t'as mis du temps un petit peu à trouver ton orientation?"
+    },
+    {
+      "start": 326.978,
+      "end": 329.342,
+      "text": "Euh bah c'est juste qu'en fait euh..."
+    },
+    {
+      "start": 329.474,
+      "end": 335.166,
+      "text": "Quand je... Avant de finir mon mes études, enfin avant de finir le bac et compagnie..."
+    },
+    {
+      "start": 335.33,
+      "end": 338.238,
+      "text": "L'idée pour moi, c'était de devenir restauratrice de céramique."
+    },
+    {
+      "start": 338.946,
+      "end": 345.438,
+      "text": "Et du coup, j'étais encore partie là-dessus quand j'ai eu mon bac, donc j'ai fait une année de ce qu'on appelle une mise à niveau en arra piquée."
+    },
+    {
+      "start": 346.146,
+      "end": 353.982,
+      "text": "qui est une année intermédiaire qui permet ensuite de se diriger vers tout ce qui est BTS communication visuelle ou des BTS beaucoup plus..."
+    },
+    {
+      "start": 354.146,
+      "end": 355.198,
+      "text": "pratique"
+    },
+    {
+      "start": 355.33,
+      "end": 360.958,
+      "text": "J'ai une amie notamment avec qui j'étais en mana, donc la fameuse mise à niveau en Arapiquée, qui est devenue céramiste d'art."
+    },
+    {
+      "start": 361.442,
+      "end": 365.982,
+      "text": "Donc j'avais fait cette fameuse mana pour pouvoir derrière prétendre à..."
+    },
+    {
+      "start": 366.082,
+      "end": 368.542,
+      "text": "Passer les concours dans les écoles de restauration."
+    },
+    {
+      "start": 369.41,
+      "end": 375.806,
+      "text": "Le problème c'était que ces écoles de restauration, quand j'ai fini ma manade, n'autorisaient l'entrée au concours qu'aux personnes de plus de vingt ans."
+    },
+    {
+      "start": 376.418,
+      "end": 384.126,
+      "text": "Donc j'avais 19 ans à l'époque, donc j'ai commencé ma première année de licence de chimie un peu par hasard, sans trop me poser de questions. Pourquoi tu avais choisi la chimie?"
+    },
+    {
+      "start": 384.322,
+      "end": 396.99,
+      "text": "Parce que ça plaisait encore assez bien la chimie quand j'ai été au lycée and le concours en fait quand on passait le concours il y avait trois appareils."
+    },
+    {
+      "start": 397.154,
+      "end": 398.398,
+      "text": "et une épreuve de science."
+    },
+    {
+      "start": 398.882,
+      "end": 405.15,
+      "text": "Et à la sortie de la manage, je m'étais dit, bon l'histoire de l'art et le dessin, j'en ai fait pendant un an, j'ai parfait de science depuis le..."
+    },
+    {
+      "start": 405.57,
+      "end": 413.022,
+      "text": "Depuis le bac et je sentais que mon niveau avait un petit peu diminué, donc je m'étais dit oh bah je vais aller faire une première année de licence, on verra bien ce que ça donne."
+    },
+    {
+      "start": 413.41,
+      "end": 416.542,
+      "text": "À la fin de la première année de licence, j'ai passé le concours de l'INP."
+    },
+    {
+      "start": 417.314,
+      "end": 419.678,
+      "text": "où je me suis royalement plantée."
+    },
+    {
+      "start": 419.81,
+      "end": 424.926,
+      "text": "J'ai dû avoir, je sais plus, j'ai eu 7 en dessin, 7 ans en histoire de l'art et 18 en science."
+    },
+    {
+      "start": 425.154,
+      "end": 428.51,
+      "text": "Donc là je me suis dit qu'il y avait peut-être un truc à creuser."
+    },
+    {
+      "start": 429.186,
+      "end": 439.87,
+      "text": "Et bah du coup j'ai continué à la licence et c'est marrant parce que en fait je me rends compte que ça a été tout le temps un peu comme ça pendant tout mon parcours mais en deuxième année de licence en fait il y a une fille qui est arrivée"
+    },
+    {
+      "start": 440.642,
+      "end": 442.398,
+      "text": "En lissant sa messe avec nous."
+    },
+    {
+      "start": 442.626,
+      "end": 450.526,
+      "text": "qui venait d'une école de restauration, justement, qui avait fait des études de restauration à Avignon sur tout ce qui est..."
+    },
+    {
+      "start": 450.754,
+      "end": 451.902,
+      "text": "Œuvres contemporaines."
+    },
+    {
+      "start": 452.386,
+      "end": 460.99,
+      "text": "Et elle, elle avait bien aimé, mais bon, il lui manquait aussi un petit aspect scientifique dans tout ça. Donc elle est arrivée en licence et elle m'a parlé des fameux parcours qui permettent..."
+    },
+    {
+      "start": 461.218,
+      "end": 464.382,
+      "text": "d'allier un peu science et matériaux du patrimoine."
+    },
+    {
+      "start": 464.77,
+      "end": 474.238,
+      "text": "Elle m'a parlé du C2 RMF, en fait je l'ai suivi derrière parce que c'est elle qui est partie au master à Metz et je l'ai rejoint derrière parce que moi à la base j'étais partie dans un master à Paris, j'ai tenu trois jours et puis euh."
+    },
+    {
+      "start": 474.594,
+      "end": 477.342,
+      "text": "J'ai arrêté et je suis partie avec elle à l'ensemble."
+    },
+    {
+      "start": 477.634,
+      "end": 488.062,
+      "text": "Pourquoi parce qu'à Paris c'était... En fait à la fin de la licence, on avait regardé toutes les deux vu qu'on s'était rendu compte qu'on cherchait un parcours un petit peu similaire, qu'on voulait faire à peu près la même chose."
+    },
+    {
+      "start": 488.386,
+      "end": 494.43,
+      "text": "Et en France, des parcours scientifiques avec une composante patrimoine, il n'y en a pas des masses."
+    },
+    {
+      "start": 494.626,
+      "end": 497.278,
+      "text": "Donc il y avait le master de lance à l'époque."
+    },
+    {
+      "start": 497.858,
+      "end": 500.766,
+      "text": "Il y avait un master archéomatériaux"
+    },
+    {
+      "start": 500.994,
+      "end": 501.342,
+      "text": "Um"
+    },
+    {
+      "start": 501.474,
+      "end": 504.35,
+      "text": "Bordeaux, si je ne dis pas de bêtises."
+    },
+    {
+      "start": 505.026,
+      "end": 508.638,
+      "text": "et un master à Créteil."
+    },
+    {
+      "start": 509.858,
+      "end": 511.518,
+      "text": "Qui euh"
+    },
+    {
+      "start": 511.746,
+      "end": 526.846,
+      "text": "I have a composant of patrimony a little bit restraint. It's material, their battery, and the sort of things in fact. But I've postulated a celui de Paris, Créteil, on dising it's really celui that I've heard. She arrived and the first day of master is very oriental biology."
+    },
+    {
+      "start": 527.074,
+      "end": 529.374,
+      "text": "Et je me suis rendu compte que si je restais là, bof."
+    },
+    {
+      "start": 529.474,
+      "end": 531.838,
+      "text": "ça allait être une catastrophe et que j'aurais pas m'en année quoi."
+    },
+    {
+      "start": 532.098,
+      "end": 545.022,
+      "text": "Donc j'ai recontacté mon ami Tiffaine qui était à Lens et puis je lui ai demandé s'ils acceptaient les nouveaux étudiants là-bas. Ils étaient ravis parce que c'était un tout petit master, ils étaient peut-être sept avant que j'arrive, donc on était huit après, c'était extra."
+    },
+    {
+      "start": 545.186,
+      "end": 545.47,
+      "text": "Yeah."
+    },
+    {
+      "start": 546.21,
+      "end": 556.734,
+      "text": "And they're doing oh, pas de souci, on accept the nouveau students. C'était magic."
+    },
+    {
+      "start": 557.282,
+      "end": 560.222,
+      "text": "Mais uh mais voilà, du coup je suis arrivée à Lens où"
+    },
+    {
+      "start": 560.77,
+      "end": 562.27,
+      "text": "où j'ai passé un an et demi"
+    },
+    {
+      "start": 563.074,
+      "end": 564.67,
+      "text": "avant de faire le stage de fin d'études."
+    },
+    {
+      "start": 566.082,
+      "end": 568.062,
+      "text": "Donc voilà, ça a vraiment toujours été un peu..."
+    },
+    {
+      "start": 568.706,
+      "end": 574.782,
+      "text": "C'est jamais, de toute façon les études supérieures, c'est très rarement, très droit, ça fluctue énormément, mais..."
+    },
+    {
+      "start": 575.81,
+      "end": 587.518,
+      "text": "But le master de lance était assez intéressant surtout en deuxième année parce que effectivement ils essayaient de construire énormément de collaboration avec les laboratoires des musées comme le C2RMF, le LRMH."
+    },
+    {
+      "start": 587.906,
+      "end": 600.0,
+      "text": "But she's fermé depuis d'ailleurs it exists plus master."
+    }
+  ]
+}

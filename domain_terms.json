@@ -1,0 +1,51 @@
+{
+  "description": "Liste figée des sigles, noms propres scientifiques et termes de spécialité effectivement présents dans les 3 vérités terrain Canal-U (gelée avant comparaison complète des 20 outils).",
+  "samples": {
+    "sample_01": [
+      "ARAPI",
+      "CNRS",
+      "INSERM",
+      "autisme",
+      "inadaptations",
+      "Salpêtrière",
+      "Aussois",
+      "Modane",
+      "Croisic",
+      "Lelord",
+      "Lebovici",
+      "Bursztejn",
+      "Grémy",
+      "université d'automne"
+    ],
+    "sample_02": [
+      "CNRS",
+      "VIVACE",
+      "CEA",
+      "C2RMF",
+      "LRMH",
+      "INP",
+      "MANAA",
+      "RMN",
+      "Marcoule",
+      "Hague",
+      "émaillage",
+      "instrumentation"
+    ],
+    "sample_03": [
+      "Catherine Boisneau",
+      "OFB",
+      "GPN",
+      "DEA",
+      "BTS",
+      "Loire",
+      "Allier",
+      "Paimpont",
+      "Roscoff",
+      "Neuvic",
+      "Corrèze",
+      "échantillonnage",
+      "pêcherie",
+      "filet barrage"
+    ]
+  }
+}

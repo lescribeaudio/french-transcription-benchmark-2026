@@ -1,0 +1,3492 @@
+{
+  "benchmark_version": "2.0.0",
+  "generated_at": "2026-11-25T19:19:06.955483+00:00",
+  "metric_source": "microsoft_word_native",
+  "corpus": {
+    "benchmark_version": "2.0.0",
+    "created_at": "2026-11-24",
+    "target_convention": "clean_verbatim_fr",
+    "slicing_command": "ffmpeg -y -i <source> -ss 00:00:00 -t 00:10:00 -vn -map_metadata -1 -acodec libmp3lame -b:a 192k -ar 44100 <output>",
+    "samples": [
+      {
+        "sample_id": "sample_01",
+        "neutral_filename": "sample_01.mp3",
+        "domain": "Recherche médicale & neurosciences (ARAPI / GIS Autisme)",
+        "page_url": "https://www.canal-u.tv/chaines/univtours/3-creer-des-reseaux-et-mobilier-les-politiques-de-l-arapi-association-pour-la",
+        "media_source_url": "https://vod.canal-u.tv/audios/2024/01/03-C-Barthelemy-Cr%C3%A9er%20des%20r%C3%A9seaux%20et%20mobiliser%20les%20politiques.mp3",
+        "start_sec": 0.0,
+        "duration_sec": 600.0,
+        "bytes": 14401453,
+        "sha256": "785dc7c8fad4c4dbe5bc7c19a505a5211067f34d207cc1fff8caefed2992bafc",
+        "gold_file": "gold/gold_sample_01.docx",
+        "gold_sha256": "00826dbc641dcb3197e281e817f770e5bfd777cc0bb6649d534f0872a52ce7f0",
+        "gold_frozen_at": "2026-11-25T10:22:47.994280+00:00",
+        "gold_proof_video_youtube_id": "C4l52mTF6wY",
+        "gold_proof_video_url": "https://youtu.be/C4l52mTF6wY",
+        "gold_proof_video_duration": "34:43",
+        "gold_proof_video_visibility": "unlisted",
+        "gold_proof_video_published_at": "2026-11-25T09:39:49Z"
+      },
+      {
+        "sample_id": "sample_02",
+        "neutral_filename": "sample_02.mp3",
+        "domain": "Physique & chimie des matériaux (Marie Collin — CEMHTI / CNRS Orléans, projet VIVACE)",
+        "page_url": "https://www.canal-u.tv/chaines/univtours/industrie-et-artisanat-du-verre/marie-collin-ingenieure-de-recherche-au",
+        "media_source_url": "https://vod.canal-u.tv/hls/universite_de_tours/marie.collin.ing.nieure.de.recherche.au.laboratoire.cemthi.cnrs.orleans.parcours.professionnel.et.implication.dans.la.recherche.vivace_54677/marie_collin_entretien_3_hd.mp4/master.m3u8",
+        "start_sec": 0.0,
+        "duration_sec": 600.0,
+        "bytes": 14401453,
+        "sha256": "a8bb649a7e8fe671eea718026396980f45194e94a07bc4f0c61d538b046848fe",
+        "gold_file": "gold/gold_sample_02.docx",
+        "gold_sha256": "27fd01e7623f51e3cbe1280ce8adad81240803638be1a9bd8be0b7d1ed0b771d",
+        "gold_frozen_at": "2026-11-25T10:22:47.994757+00:00",
+        "gold_proof_video_youtube_id": "2XBsBGLTrV4",
+        "gold_proof_video_url": "https://youtu.be/2XBsBGLTrV4",
+        "gold_proof_video_duration": "39:19",
+        "gold_proof_video_visibility": "unlisted",
+        "gold_proof_video_published_at": "2026-11-25T09:40:29Z"
+      },
+      {
+        "sample_id": "sample_03",
+        "neutral_filename": "sample_03.mp3",
+        "domain": "Sciences de l'environnement & hydrobiologie (Catherine Boisneau — Univ. de Tours / CITERES, piste 1 : Enfance et études)",
+        "page_url": "https://www.canal-u.tv/chaines/univtours/catherine-boisneau-parcours-de-chercheur-e-s",
+        "media_source_url": "https://vod.canal-u.tv/audios/2024/12/1-%20Enfance%20et%20%C3%A9tudes-Catherine%20Boisneau.mp3",
+        "start_sec": 0.0,
+        "duration_sec": 600.0,
+        "bytes": 14401453,
+        "sha256": "c04dcfd8d3c810acb530b8e75624bcd325377f75570f80943a616a191761a188",
+        "gold_file": "gold/gold_sample_03.docx",
+        "gold_sha256": "3d8217440e0fa59503527228cd753ac348a0c1ee81e1a22e23de5554d5c969a1",
+        "gold_frozen_at": "2026-11-25T10:22:47.994868+00:00",
+        "gold_proof_video_youtube_id": "7WBY18tkcxE",
+        "gold_proof_video_url": "https://youtu.be/7WBY18tkcxE",
+        "gold_proof_video_duration": "37:53",
+        "gold_proof_video_visibility": "unlisted",
+        "gold_proof_video_published_at": "2026-11-25T09:41:10Z"
+      }
+    ]
+  },
+  "results": [
+    {
+      "tool_id": "lescribe_g4h",
+      "display_name": "Le Scribe Audio (Passe 2 Gemini 4 Hydrogen Low)",
+      "short_name": "Le Scribe Audio",
+      "category": "software",
+      "engine_version": "Pipeline 2 passes (Vertex AI Europe — Passe 1 gemini-3.8-flash + Passe 2 gemini-4-hydrogen-low)",
+      "run_date": "2026-11-25",
+      "s1_revs": 191,
+      "s2_revs": 218,
+      "s3_revs": 209,
+      "mean_revisions": 206.0,
+      "s1_word_revs": 99,
+      "s2_word_revs": 97,
+      "s3_word_revs": 50,
+      "mean_word_revisions": 82.0,
+      "mean_punct_revisions": 124.0,
+      "word_revisions_per_1000_words": 59.7,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 150.0,
+      "mean_wer_pct": 7.88,
+      "mean_wer_no_disf_pct": 7.85,
+      "total_substitutions": 71,
+      "total_deletions": 140,
+      "total_insertions": 90,
+      "mean_cpwer_pct": 7.88,
+      "mean_cer_pct": 6.04,
+      "mean_term_accuracy_pct": 97.2,
+      "mean_rtf": 0.1343,
+      "median_rtf": 0.1198,
+      "speed_factor_x": 7.4,
+      "rtf_measurement_mode": "server_logs_and_ui_stopwatch",
+      "hardware_or_network_context": "Cloud (OVHcloud FR + Google Cloud Vertex AI Europe), 2 passes complètes incluses (thinking=LOW)",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 986,
+          "wer_pct": 12.89,
+          "wer_no_disfluencies_pct": 12.8,
+          "cpwer_pct": 12.89,
+          "diarization": {
+            "cpwer_pct": 12.89,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenante 1",
+              "intervenant 2": "intervenante 2"
+            }
+          },
+          "cer_pct": 10.3,
+          "wer_detail": {
+            "S": 22,
+            "D": 87,
+            "I": 26,
+            "H": 938
+          },
+          "word_equiv_revisions": 420,
+          "word_equiv_per_1000_words": 401.1,
+          "word_native_revisions": 191,
+          "word_native_insertions": 105,
+          "word_native_deletions": 86,
+          "word_native_per_1000_words": 182.4,
+          "word_pdf_path": "word_reports/lescribe_g4h-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 14,
+            "term_accuracy_pct": 100.0,
+            "missed_terms": []
+          },
+          "word_native_word_revisions": 99,
+          "word_native_punct_revisions": 92,
+          "word_native_word_per_1000_words": 94.6
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1688,
+          "wer_pct": 5.75,
+          "wer_no_disfluencies_pct": 5.75,
+          "cpwer_pct": 5.75,
+          "diarization": {
+            "cpwer_pct": 5.75,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenante 1",
+              "intervenant 2": "marie"
+            }
+          },
+          "cer_pct": 4.17,
+          "wer_detail": {
+            "S": 35,
+            "D": 22,
+            "I": 39,
+            "H": 1614
+          },
+          "word_equiv_revisions": 376,
+          "word_equiv_per_1000_words": 225.0,
+          "word_native_revisions": 218,
+          "word_native_insertions": 99,
+          "word_native_deletions": 119,
+          "word_native_per_1000_words": 130.5,
+          "word_pdf_path": "word_reports/lescribe_g4h-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 11,
+            "term_accuracy_pct": 91.7,
+            "missed_terms": [
+              "VIVACE"
+            ]
+          },
+          "word_native_word_revisions": 97,
+          "word_native_punct_revisions": 121,
+          "word_native_word_per_1000_words": 58.0
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1397,
+          "wer_pct": 4.99,
+          "wer_no_disfluencies_pct": 4.99,
+          "cpwer_pct": 4.99,
+          "diarization": {
+            "cpwer_pct": 4.99,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "anne",
+              "intervenant 2": "catherine boisneau"
+            }
+          },
+          "cer_pct": 3.66,
+          "wer_detail": {
+            "S": 14,
+            "D": 31,
+            "I": 25,
+            "H": 1358
+          },
+          "word_equiv_revisions": 363,
+          "word_equiv_per_1000_words": 258.7,
+          "word_native_revisions": 209,
+          "word_native_insertions": 95,
+          "word_native_deletions": 114,
+          "word_native_per_1000_words": 149.0,
+          "word_pdf_path": "word_reports/lescribe_g4h-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 14,
+            "term_accuracy_pct": 100.0,
+            "missed_terms": []
+          },
+          "word_native_word_revisions": 50,
+          "word_native_punct_revisions": 159,
+          "word_native_word_per_1000_words": 35.6
+        }
+      },
+      "rank": 1,
+      "is_leader": true,
+      "error_ratio_vs_leader": 1.0,
+      "word_error_ratio_vs_leader": 1.0,
+      "wer_diff_ci95_vs_leader": null,
+      "p_value_vs_leader": null
+    },
+    {
+      "tool_id": "mistral_voxtral_3",
+      "display_name": "Mistral Voxtral Small Transcribe 3",
+      "short_name": "Mistral Voxtral 3",
+      "category": "api_model",
+      "engine_version": "voxtral-small-transcribe-3",
+      "run_date": "2026-11-25",
+      "s1_revs": 227,
+      "s2_revs": 239,
+      "s3_revs": 212,
+      "mean_revisions": 226.0,
+      "s1_word_revs": 107,
+      "s2_word_revs": 118,
+      "s3_word_revs": 60,
+      "mean_word_revisions": 95.0,
+      "mean_punct_revisions": 131.0,
+      "word_revisions_per_1000_words": 69.2,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 164.5,
+      "mean_wer_pct": 8.41,
+      "mean_wer_no_disf_pct": 8.41,
+      "total_substitutions": 117,
+      "total_deletions": 53,
+      "total_insertions": 154,
+      "mean_cpwer_pct": 8.43,
+      "mean_cer_pct": 4.82,
+      "mean_term_accuracy_pct": 82.9,
+      "mean_rtf": 0.0291,
+      "median_rtf": 0.029,
+      "speed_factor_x": 34.4,
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud Mistral AI (UE)",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1099,
+          "wer_pct": 13.56,
+          "wer_no_disfluencies_pct": 13.56,
+          "cpwer_pct": 13.56,
+          "diarization": {
+            "cpwer_pct": 13.56,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 7.52,
+          "wer_detail": {
+            "S": 48,
+            "D": 21,
+            "I": 73,
+            "H": 978
+          },
+          "word_equiv_revisions": 469,
+          "word_equiv_per_1000_words": 447.9,
+          "word_native_revisions": 227,
+          "word_native_insertions": 109,
+          "word_native_deletions": 118,
+          "word_native_per_1000_words": 216.8,
+          "word_pdf_path": "word_reports/mistral_voxtral_3-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 10,
+            "term_accuracy_pct": 71.4,
+            "missed_terms": [
+              "Salpêtrière",
+              "Aussois",
+              "Lelord",
+              "Bursztejn"
+            ]
+          },
+          "word_native_word_revisions": 107,
+          "word_native_punct_revisions": 120,
+          "word_native_word_per_1000_words": 102.2
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1713,
+          "wer_pct": 6.82,
+          "wer_no_disfluencies_pct": 6.82,
+          "cpwer_pct": 6.88,
+          "diarization": {
+            "cpwer_pct": 6.88,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 4.17,
+          "wer_detail": {
+            "S": 46,
+            "D": 13,
+            "I": 55,
+            "H": 1612
+          },
+          "word_equiv_revisions": 404,
+          "word_equiv_per_1000_words": 241.8,
+          "word_native_revisions": 239,
+          "word_native_insertions": 110,
+          "word_native_deletions": 129,
+          "word_native_per_1000_words": 143.0,
+          "word_pdf_path": "word_reports/mistral_voxtral_3-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 11,
+            "term_accuracy_pct": 91.7,
+            "missed_terms": [
+              "VIVACE"
+            ]
+          },
+          "word_native_word_revisions": 118,
+          "word_native_punct_revisions": 121,
+          "word_native_word_per_1000_words": 70.6
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1410,
+          "wer_pct": 4.85,
+          "wer_no_disfluencies_pct": 4.85,
+          "cpwer_pct": 4.85,
+          "diarization": {
+            "cpwer_pct": 4.85,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 2.76,
+          "wer_detail": {
+            "S": 23,
+            "D": 19,
+            "I": 26,
+            "H": 1361
+          },
+          "word_equiv_revisions": 340,
+          "word_equiv_per_1000_words": 242.3,
+          "word_native_revisions": 212,
+          "word_native_insertions": 101,
+          "word_native_deletions": 111,
+          "word_native_per_1000_words": 151.1,
+          "word_pdf_path": "word_reports/mistral_voxtral_3-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 12,
+            "term_accuracy_pct": 85.7,
+            "missed_terms": [
+              "Catherine Boisneau",
+              "Paimpont"
+            ]
+          },
+          "word_native_word_revisions": 60,
+          "word_native_punct_revisions": 152,
+          "word_native_word_per_1000_words": 42.8
+        }
+      },
+      "rank": 2,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.1,
+      "word_error_ratio_vs_leader": 1.16,
+      "wer_diff_ci95_vs_leader": [
+        -3.64,
+        4.84
+      ],
+      "p_value_vs_leader": 0.7686
+    },
+    {
+      "tool_id": "noota",
+      "display_name": "Noota",
+      "short_name": "Noota",
+      "category": "software",
+      "engine_version": "SaaS FR (fr-FR)",
+      "run_date": "2026-11-25",
+      "s1_revs": 232,
+      "s2_revs": 227,
+      "s3_revs": 230,
+      "mean_revisions": 229.67,
+      "s1_word_revs": 105,
+      "s2_word_revs": 115,
+      "s3_word_revs": 85,
+      "mean_word_revisions": 101.67,
+      "mean_punct_revisions": 128.0,
+      "word_revisions_per_1000_words": 74.0,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 167.2,
+      "mean_wer_pct": 8.6,
+      "mean_wer_no_disf_pct": 8.48,
+      "total_substitutions": 114,
+      "total_deletions": 51,
+      "total_insertions": 168,
+      "mean_cpwer_pct": 10.17,
+      "mean_cer_pct": 5.4,
+      "mean_term_accuracy_pct": 88.1,
+      "mean_rtf": 0.095,
+      "median_rtf": 0.095,
+      "speed_factor_x": 10.5,
+      "rtf_measurement_mode": "ui_stopwatch",
+      "hardware_or_network_context": "SaaS Cloud FR (post-upload)",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1089,
+          "wer_pct": 13.09,
+          "wer_no_disfluencies_pct": 13.09,
+          "cpwer_pct": 13.09,
+          "diarization": {
+            "cpwer_pct": 13.09,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "speaker 0",
+              "intervenant 2": "speaker 1"
+            }
+          },
+          "cer_pct": 7.72,
+          "wer_detail": {
+            "S": 43,
+            "D": 26,
+            "I": 68,
+            "H": 978
+          },
+          "word_equiv_revisions": 460,
+          "word_equiv_per_1000_words": 439.4,
+          "word_native_revisions": 232,
+          "word_native_insertions": 114,
+          "word_native_deletions": 118,
+          "word_native_per_1000_words": 221.6,
+          "word_pdf_path": "word_reports/noota-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 12,
+            "term_accuracy_pct": 85.7,
+            "missed_terms": [
+              "Aussois",
+              "Bursztejn"
+            ]
+          },
+          "word_native_word_revisions": 105,
+          "word_native_punct_revisions": 127,
+          "word_native_word_per_1000_words": 100.3
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1719,
+          "wer_pct": 6.64,
+          "wer_no_disfluencies_pct": 6.52,
+          "cpwer_pct": 11.37,
+          "diarization": {
+            "cpwer_pct": 11.37,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervieweur",
+              "intervenant 2": "marie, chercheuse en postdoctorat au cnrs"
+            }
+          },
+          "cer_pct": 4.8,
+          "wer_detail": {
+            "S": 37,
+            "D": 13,
+            "I": 61,
+            "H": 1621
+          },
+          "word_equiv_revisions": 360,
+          "word_equiv_per_1000_words": 215.4,
+          "word_native_revisions": 227,
+          "word_native_insertions": 107,
+          "word_native_deletions": 120,
+          "word_native_per_1000_words": 135.8,
+          "word_pdf_path": "word_reports/noota-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 12,
+            "term_accuracy_pct": 100.0,
+            "missed_terms": []
+          },
+          "word_native_word_revisions": 115,
+          "word_native_punct_revisions": 112,
+          "word_native_word_per_1000_words": 68.8
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1430,
+          "wer_pct": 6.06,
+          "wer_no_disfluencies_pct": 5.84,
+          "cpwer_pct": 6.06,
+          "diarization": {
+            "cpwer_pct": 6.06,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "speaker 0",
+              "intervenant 2": "speaker 1"
+            }
+          },
+          "cer_pct": 3.68,
+          "wer_detail": {
+            "S": 34,
+            "D": 12,
+            "I": 39,
+            "H": 1357
+          },
+          "word_equiv_revisions": 381,
+          "word_equiv_per_1000_words": 271.6,
+          "word_native_revisions": 230,
+          "word_native_insertions": 122,
+          "word_native_deletions": 108,
+          "word_native_per_1000_words": 163.9,
+          "word_pdf_path": "word_reports/noota-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 11,
+            "term_accuracy_pct": 78.6,
+            "missed_terms": [
+              "Catherine Boisneau",
+              "Paimpont",
+              "filet barrage"
+            ]
+          },
+          "word_native_word_revisions": 85,
+          "word_native_punct_revisions": 145,
+          "word_native_word_per_1000_words": 60.6
+        }
+      },
+      "rank": 3,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.11,
+      "word_error_ratio_vs_leader": 1.24,
+      "wer_diff_ci95_vs_leader": [
+        -12.33,
+        -3.54
+      ],
+      "p_value_vs_leader": 0.0006
+    },
+    {
+      "tool_id": "google_gemini_3_5_transcribe",
+      "display_name": "Google Gemini 3.5 Transcribe",
+      "short_name": "Gemini 3.5 Transcribe",
+      "category": "api_model",
+      "engine_version": "gemini-3.5-transcribe",
+      "run_date": "2026-11-25",
+      "s1_revs": 228,
+      "s2_revs": 186,
+      "s3_revs": 239,
+      "mean_revisions": 217.67,
+      "s1_word_revs": 123,
+      "s2_word_revs": 109,
+      "s3_word_revs": 92,
+      "mean_word_revisions": 108.0,
+      "mean_punct_revisions": 109.67,
+      "word_revisions_per_1000_words": 78.6,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 158.5,
+      "mean_wer_pct": 10.11,
+      "mean_wer_no_disf_pct": 10.02,
+      "total_substitutions": 131,
+      "total_deletions": 119,
+      "total_insertions": 150,
+      "mean_cpwer_pct": 18.04,
+      "mean_cer_pct": 6.59,
+      "mean_term_accuracy_pct": 87.7,
+      "mean_rtf": 0.0152,
+      "median_rtf": 0.0158,
+      "speed_factor_x": 65.8,
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud Google / Vertex AI",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1063,
+          "wer_pct": 14.23,
+          "wer_no_disfluencies_pct": 14.23,
+          "cpwer_pct": 24.45,
+          "diarization": {
+            "cpwer_pct": 24.45,
+            "ref_speakers": 2,
+            "hyp_speakers": 1,
+            "speaker_mapping": {
+              "intervenant 1": null,
+              "intervenant 2": "__speaker_0__"
+            }
+          },
+          "cer_pct": 8.6,
+          "wer_detail": {
+            "S": 55,
+            "D": 39,
+            "I": 55,
+            "H": 953
+          },
+          "word_equiv_revisions": 473,
+          "word_equiv_per_1000_words": 451.8,
+          "word_native_revisions": 228,
+          "word_native_insertions": 114,
+          "word_native_deletions": 114,
+          "word_native_per_1000_words": 217.8,
+          "word_pdf_path": "word_reports/google_gemini_3_5_transcribe-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 11,
+            "term_accuracy_pct": 78.6,
+            "missed_terms": [
+              "Aussois",
+              "Lelord",
+              "Grémy"
+            ]
+          },
+          "word_native_word_revisions": 123,
+          "word_native_punct_revisions": 105,
+          "word_native_word_per_1000_words": 117.5
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1689,
+          "wer_pct": 9.46,
+          "wer_no_disfluencies_pct": 9.34,
+          "cpwer_pct": 14.12,
+          "diarization": {
+            "cpwer_pct": 14.12,
+            "ref_speakers": 2,
+            "hyp_speakers": 1,
+            "speaker_mapping": {
+              "intervenant 1": null,
+              "intervenant 2": "__speaker_0__"
+            }
+          },
+          "cer_pct": 7.13,
+          "wer_detail": {
+            "S": 48,
+            "D": 46,
+            "I": 64,
+            "H": 1577
+          },
+          "word_equiv_revisions": 397,
+          "word_equiv_per_1000_words": 237.6,
+          "word_native_revisions": 186,
+          "word_native_insertions": 85,
+          "word_native_deletions": 101,
+          "word_native_per_1000_words": 111.3,
+          "word_pdf_path": "word_reports/google_gemini_3_5_transcribe-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 11,
+            "term_accuracy_pct": 91.7,
+            "missed_terms": [
+              "VIVACE"
+            ]
+          },
+          "word_native_word_revisions": 109,
+          "word_native_punct_revisions": 77,
+          "word_native_word_per_1000_words": 65.2
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1400,
+          "wer_pct": 6.63,
+          "wer_no_disfluencies_pct": 6.49,
+          "cpwer_pct": 15.54,
+          "diarization": {
+            "cpwer_pct": 15.54,
+            "ref_speakers": 2,
+            "hyp_speakers": 1,
+            "speaker_mapping": {
+              "intervenant 1": null,
+              "intervenant 2": "__speaker_0__"
+            }
+          },
+          "cer_pct": 4.04,
+          "wer_detail": {
+            "S": 28,
+            "D": 34,
+            "I": 31,
+            "H": 1341
+          },
+          "word_equiv_revisions": 385,
+          "word_equiv_per_1000_words": 274.4,
+          "word_native_revisions": 239,
+          "word_native_insertions": 140,
+          "word_native_deletions": 99,
+          "word_native_per_1000_words": 170.3,
+          "word_pdf_path": "word_reports/google_gemini_3_5_transcribe-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 13,
+            "term_accuracy_pct": 92.9,
+            "missed_terms": [
+              "Catherine Boisneau"
+            ]
+          },
+          "word_native_word_revisions": 92,
+          "word_native_punct_revisions": 147,
+          "word_native_word_per_1000_words": 65.6
+        }
+      },
+      "rank": 4,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.06,
+      "word_error_ratio_vs_leader": 1.32,
+      "wer_diff_ci95_vs_leader": [
+        -10.26,
+        -1.88
+      ],
+      "p_value_vs_leader": 0.0056
+    },
+    {
+      "tool_id": "macwhisper",
+      "display_name": "MacWhisper",
+      "short_name": "MacWhisper",
+      "category": "software",
+      "engine_version": "Whisper Large v3 WhisperKit + Speaker Recognition (Local macOS)",
+      "run_date": "2026-11-25",
+      "s1_revs": 228,
+      "s2_revs": 277,
+      "s3_revs": 212,
+      "mean_revisions": 239.0,
+      "s1_word_revs": 112,
+      "s2_word_revs": 155,
+      "s3_word_revs": 82,
+      "mean_word_revisions": 116.33,
+      "mean_punct_revisions": 122.67,
+      "word_revisions_per_1000_words": 84.7,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 174.0,
+      "mean_wer_pct": 9.62,
+      "mean_wer_no_disf_pct": 9.62,
+      "total_substitutions": 152,
+      "total_deletions": 87,
+      "total_insertions": 138,
+      "mean_cpwer_pct": 9.75,
+      "mean_cer_pct": 5.49,
+      "mean_term_accuracy_pct": 80.1,
+      "mean_rtf": 0.4161,
+      "median_rtf": 0.4133,
+      "speed_factor_x": 2.4,
+      "rtf_measurement_mode": "local_wall_clock",
+      "hardware_or_network_context": "Local macOS 26.6.2 — Apple M1 Pro, 16 Go RAM (WhisperKit + Speaker Recognition)",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1086,
+          "wer_pct": 14.52,
+          "wer_no_disfluencies_pct": 14.52,
+          "cpwer_pct": 14.71,
+          "diarization": {
+            "cpwer_pct": 14.71,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "speaker 1",
+              "intervenant 2": "speaker 2"
+            }
+          },
+          "cer_pct": 8.31,
+          "wer_detail": {
+            "S": 59,
+            "D": 27,
+            "I": 66,
+            "H": 961
+          },
+          "word_equiv_revisions": 487,
+          "word_equiv_per_1000_words": 465.1,
+          "word_native_revisions": 228,
+          "word_native_insertions": 114,
+          "word_native_deletions": 114,
+          "word_native_per_1000_words": 217.8,
+          "word_pdf_path": "word_reports/macwhisper-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 10,
+            "term_accuracy_pct": 71.4,
+            "missed_terms": [
+              "Salpêtrière",
+              "Aussois",
+              "Lelord",
+              "Bursztejn"
+            ]
+          },
+          "word_native_word_revisions": 112,
+          "word_native_punct_revisions": 116,
+          "word_native_word_per_1000_words": 107.0
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1694,
+          "wer_pct": 8.86,
+          "wer_no_disfluencies_pct": 8.86,
+          "cpwer_pct": 9.04,
+          "diarization": {
+            "cpwer_pct": 9.04,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "speaker 1",
+              "intervenant 2": "speaker 2"
+            }
+          },
+          "cer_pct": 5.06,
+          "wer_detail": {
+            "S": 63,
+            "D": 31,
+            "I": 54,
+            "H": 1577
+          },
+          "word_equiv_revisions": 463,
+          "word_equiv_per_1000_words": 277.1,
+          "word_native_revisions": 277,
+          "word_native_insertions": 139,
+          "word_native_deletions": 138,
+          "word_native_per_1000_words": 165.8,
+          "word_pdf_path": "word_reports/macwhisper-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 10,
+            "term_accuracy_pct": 83.3,
+            "missed_terms": [
+              "MANAA",
+              "émaillage"
+            ]
+          },
+          "word_native_word_revisions": 155,
+          "word_native_punct_revisions": 122,
+          "word_native_word_per_1000_words": 92.8
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1392,
+          "wer_pct": 5.49,
+          "wer_no_disfluencies_pct": 5.49,
+          "cpwer_pct": 5.49,
+          "diarization": {
+            "cpwer_pct": 5.49,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "speaker 1",
+              "intervenant 2": "speaker 2"
+            }
+          },
+          "cer_pct": 3.1,
+          "wer_detail": {
+            "S": 30,
+            "D": 29,
+            "I": 18,
+            "H": 1344
+          },
+          "word_equiv_revisions": 349,
+          "word_equiv_per_1000_words": 248.8,
+          "word_native_revisions": 212,
+          "word_native_insertions": 106,
+          "word_native_deletions": 106,
+          "word_native_per_1000_words": 151.1,
+          "word_pdf_path": "word_reports/macwhisper-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 12,
+            "term_accuracy_pct": 85.7,
+            "missed_terms": [
+              "Paimpont",
+              "Neuvic"
+            ]
+          },
+          "word_native_word_revisions": 82,
+          "word_native_punct_revisions": 130,
+          "word_native_word_per_1000_words": 58.4
+        }
+      },
+      "rank": 5,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.16,
+      "word_error_ratio_vs_leader": 1.42,
+      "wer_diff_ci95_vs_leader": [
+        -8.02,
+        1.09
+      ],
+      "p_value_vs_leader": 0.1388
+    },
+    {
+      "tool_id": "turboscribe",
+      "display_name": "TurboScribe",
+      "short_name": "TurboScribe",
+      "category": "software",
+      "engine_version": "Whisper Large v3 — Mode Baleine (Cloud)",
+      "run_date": "2026-11-25",
+      "s1_revs": 240,
+      "s2_revs": 318,
+      "s3_revs": 245,
+      "mean_revisions": 267.67,
+      "s1_word_revs": 122,
+      "s2_word_revs": 152,
+      "s3_word_revs": 81,
+      "mean_word_revisions": 118.33,
+      "mean_punct_revisions": 149.33,
+      "word_revisions_per_1000_words": 86.1,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 194.9,
+      "mean_wer_pct": 10.39,
+      "mean_wer_no_disf_pct": 10.39,
+      "total_substitutions": 152,
+      "total_deletions": 105,
+      "total_insertions": 157,
+      "mean_cpwer_pct": 10.96,
+      "mean_cer_pct": 6.25,
+      "mean_term_accuracy_pct": 80.6,
+      "mean_rtf": 0.1628,
+      "median_rtf": 0.1617,
+      "speed_factor_x": 6.1,
+      "rtf_measurement_mode": "ui_stopwatch",
+      "hardware_or_network_context": "SaaS Cloud (post-upload)",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1086,
+          "wer_pct": 14.33,
+          "wer_no_disfluencies_pct": 14.33,
+          "cpwer_pct": 15.47,
+          "diarization": {
+            "cpwer_pct": 15.47,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 2",
+              "intervenant 2": "intervenant 1"
+            }
+          },
+          "cer_pct": 8.39,
+          "wer_detail": {
+            "S": 55,
+            "D": 28,
+            "I": 67,
+            "H": 964
+          },
+          "word_equiv_revisions": 469,
+          "word_equiv_per_1000_words": 447.9,
+          "word_native_revisions": 240,
+          "word_native_insertions": 110,
+          "word_native_deletions": 130,
+          "word_native_per_1000_words": 229.2,
+          "word_pdf_path": "word_reports/turboscribe-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 10,
+            "term_accuracy_pct": 71.4,
+            "missed_terms": [
+              "Salpêtrière",
+              "Aussois",
+              "Lelord",
+              "Bursztejn"
+            ]
+          },
+          "word_native_word_revisions": 122,
+          "word_native_punct_revisions": 118,
+          "word_native_word_per_1000_words": 116.5
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1681,
+          "wer_pct": 10.35,
+          "wer_no_disfluencies_pct": 10.35,
+          "cpwer_pct": 10.29,
+          "diarization": {
+            "cpwer_pct": 10.29,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 2",
+              "intervenant 2": "intervenant 1"
+            }
+          },
+          "cer_pct": 6.72,
+          "wer_detail": {
+            "S": 63,
+            "D": 50,
+            "I": 60,
+            "H": 1558
+          },
+          "word_equiv_revisions": 553,
+          "word_equiv_per_1000_words": 330.9,
+          "word_native_revisions": 318,
+          "word_native_insertions": 195,
+          "word_native_deletions": 123,
+          "word_native_per_1000_words": 190.3,
+          "word_pdf_path": "word_reports/turboscribe-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 11,
+            "term_accuracy_pct": 91.7,
+            "missed_terms": [
+              "MANAA"
+            ]
+          },
+          "word_native_word_revisions": 152,
+          "word_native_punct_revisions": 166,
+          "word_native_word_per_1000_words": 91.0
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1406,
+          "wer_pct": 6.49,
+          "wer_no_disfluencies_pct": 6.49,
+          "cpwer_pct": 7.13,
+          "diarization": {
+            "cpwer_pct": 7.13,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 2",
+              "intervenant 2": "intervenant 1"
+            }
+          },
+          "cer_pct": 3.64,
+          "wer_detail": {
+            "S": 34,
+            "D": 27,
+            "I": 30,
+            "H": 1342
+          },
+          "word_equiv_revisions": 430,
+          "word_equiv_per_1000_words": 306.5,
+          "word_native_revisions": 245,
+          "word_native_insertions": 110,
+          "word_native_deletions": 135,
+          "word_native_per_1000_words": 174.6,
+          "word_pdf_path": "word_reports/turboscribe-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 11,
+            "term_accuracy_pct": 78.6,
+            "missed_terms": [
+              "Catherine Boisneau",
+              "Paimpont",
+              "Neuvic"
+            ]
+          },
+          "word_native_word_revisions": 81,
+          "word_native_punct_revisions": 164,
+          "word_native_word_per_1000_words": 57.7
+        }
+      },
+      "rank": 6,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.3,
+      "word_error_ratio_vs_leader": 1.44,
+      "wer_diff_ci95_vs_leader": [
+        -2.6,
+        6.79
+      ],
+      "p_value_vs_leader": 0.3846
+    },
+    {
+      "tool_id": "goodtape",
+      "display_name": "Good Tape",
+      "short_name": "Good Tape",
+      "category": "software",
+      "engine_version": "SaaS UE (fr-FR)",
+      "run_date": "2026-11-25",
+      "s1_revs": 243,
+      "s2_revs": 266,
+      "s3_revs": 261,
+      "mean_revisions": 256.67,
+      "s1_word_revs": 113,
+      "s2_word_revs": 151,
+      "s3_word_revs": 103,
+      "mean_word_revisions": 122.33,
+      "mean_punct_revisions": 134.33,
+      "word_revisions_per_1000_words": 89.1,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 186.8,
+      "mean_wer_pct": 9.72,
+      "mean_wer_no_disf_pct": 9.5,
+      "total_substitutions": 139,
+      "total_deletions": 61,
+      "total_insertions": 182,
+      "mean_cpwer_pct": 9.89,
+      "mean_cer_pct": 5.72,
+      "mean_term_accuracy_pct": 75.4,
+      "mean_rtf": 0.0689,
+      "median_rtf": 0.0717,
+      "speed_factor_x": 14.5,
+      "rtf_measurement_mode": "ui_stopwatch",
+      "hardware_or_network_context": "SaaS Cloud UE (post-upload)",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1102,
+          "wer_pct": 14.14,
+          "wer_no_disfluencies_pct": 14.04,
+          "cpwer_pct": 14.71,
+          "diarization": {
+            "cpwer_pct": 14.71,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "speaker a",
+              "intervenant 2": "speaker b"
+            }
+          },
+          "cer_pct": 8.1,
+          "wer_detail": {
+            "S": 49,
+            "D": 22,
+            "I": 77,
+            "H": 976
+          },
+          "word_equiv_revisions": 512,
+          "word_equiv_per_1000_words": 489.0,
+          "word_native_revisions": 243,
+          "word_native_insertions": 113,
+          "word_native_deletions": 130,
+          "word_native_per_1000_words": 232.1,
+          "word_pdf_path": "word_reports/goodtape-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 9,
+            "term_accuracy_pct": 64.3,
+            "missed_terms": [
+              "Salpêtrière",
+              "Aussois",
+              "Lelord",
+              "Lebovici",
+              "Bursztejn"
+            ]
+          },
+          "word_native_word_revisions": 113,
+          "word_native_punct_revisions": 130,
+          "word_native_word_per_1000_words": 107.9
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1723,
+          "wer_pct": 8.74,
+          "wer_no_disfluencies_pct": 8.26,
+          "cpwer_pct": 8.68,
+          "diarization": {
+            "cpwer_pct": 8.68,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "speaker a",
+              "intervenant 2": "speaker b"
+            }
+          },
+          "cer_pct": 5.27,
+          "wer_detail": {
+            "S": 54,
+            "D": 20,
+            "I": 72,
+            "H": 1597
+          },
+          "word_equiv_revisions": 481,
+          "word_equiv_per_1000_words": 287.9,
+          "word_native_revisions": 266,
+          "word_native_insertions": 120,
+          "word_native_deletions": 146,
+          "word_native_per_1000_words": 159.2,
+          "word_pdf_path": "word_reports/goodtape-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 10,
+            "term_accuracy_pct": 83.3,
+            "missed_terms": [
+              "VIVACE",
+              "MANAA"
+            ]
+          },
+          "word_native_word_revisions": 151,
+          "word_native_punct_revisions": 115,
+          "word_native_word_per_1000_words": 90.4
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1417,
+          "wer_pct": 6.27,
+          "wer_no_disfluencies_pct": 6.2,
+          "cpwer_pct": 6.27,
+          "diarization": {
+            "cpwer_pct": 6.27,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "speaker a",
+              "intervenant 2": "speaker b"
+            }
+          },
+          "cer_pct": 3.8,
+          "wer_detail": {
+            "S": 36,
+            "D": 19,
+            "I": 33,
+            "H": 1348
+          },
+          "word_equiv_revisions": 436,
+          "word_equiv_per_1000_words": 310.8,
+          "word_native_revisions": 261,
+          "word_native_insertions": 126,
+          "word_native_deletions": 135,
+          "word_native_per_1000_words": 186.0,
+          "word_pdf_path": "word_reports/goodtape-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 11,
+            "term_accuracy_pct": 78.6,
+            "missed_terms": [
+              "Catherine Boisneau",
+              "Paimpont",
+              "Neuvic"
+            ]
+          },
+          "word_native_word_revisions": 103,
+          "word_native_punct_revisions": 158,
+          "word_native_word_per_1000_words": 73.4
+        }
+      },
+      "rank": 7,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.25,
+      "word_error_ratio_vs_leader": 1.49,
+      "wer_diff_ci95_vs_leader": [
+        -0.63,
+        7.68
+      ],
+      "p_value_vs_leader": 0.1046
+    },
+    {
+      "tool_id": "noscribe",
+      "display_name": "noScribe",
+      "short_name": "noScribe",
+      "category": "software",
+      "engine_version": "noScribe v0.8 (Whisper Large v3 + Pyannote, 2 locuteurs, mots de remplissage=Non)",
+      "run_date": "2026-11-25",
+      "s1_revs": 266,
+      "s2_revs": 280,
+      "s3_revs": 257,
+      "mean_revisions": 267.67,
+      "s1_word_revs": 145,
+      "s2_word_revs": 131,
+      "s3_word_revs": 100,
+      "mean_word_revisions": 125.33,
+      "mean_punct_revisions": 142.33,
+      "word_revisions_per_1000_words": 91.2,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 194.9,
+      "mean_wer_pct": 9.72,
+      "mean_wer_no_disf_pct": 9.58,
+      "total_substitutions": 136,
+      "total_deletions": 59,
+      "total_insertions": 179,
+      "mean_cpwer_pct": 9.99,
+      "mean_cer_pct": 5.77,
+      "mean_term_accuracy_pct": 80.6,
+      "mean_rtf": 0.5178,
+      "median_rtf": 0.4833,
+      "speed_factor_x": 1.9,
+      "rtf_measurement_mode": "local_wall_clock",
+      "hardware_or_network_context": "Local macOS 26.6.2 — Apple M1 Pro, 16 Go RAM",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1094,
+          "wer_pct": 15.47,
+          "wer_no_disfluencies_pct": 15.38,
+          "cpwer_pct": 16.33,
+          "diarization": {
+            "cpwer_pct": 16.33,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "s00",
+              "intervenant 2": "s01"
+            }
+          },
+          "cer_pct": 8.89,
+          "wer_detail": {
+            "S": 57,
+            "D": 29,
+            "I": 76,
+            "H": 961
+          },
+          "word_equiv_revisions": 513,
+          "word_equiv_per_1000_words": 490.0,
+          "word_native_revisions": 266,
+          "word_native_insertions": 120,
+          "word_native_deletions": 146,
+          "word_native_per_1000_words": 254.1,
+          "word_pdf_path": "word_reports/noscribe-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 10,
+            "term_accuracy_pct": 71.4,
+            "missed_terms": [
+              "Salpêtrière",
+              "Aussois",
+              "Lelord",
+              "Bursztejn"
+            ]
+          },
+          "word_native_word_revisions": 145,
+          "word_native_punct_revisions": 121,
+          "word_native_word_per_1000_words": 138.5
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1726,
+          "wer_pct": 7.36,
+          "wer_no_disfluencies_pct": 7.3,
+          "cpwer_pct": 7.3,
+          "diarization": {
+            "cpwer_pct": 7.3,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "s00",
+              "intervenant 2": "s01"
+            }
+          },
+          "cer_pct": 4.45,
+          "wer_detail": {
+            "S": 48,
+            "D": 10,
+            "I": 65,
+            "H": 1613
+          },
+          "word_equiv_revisions": 460,
+          "word_equiv_per_1000_words": 275.3,
+          "word_native_revisions": 280,
+          "word_native_insertions": 121,
+          "word_native_deletions": 159,
+          "word_native_per_1000_words": 167.6,
+          "word_pdf_path": "word_reports/noscribe-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 11,
+            "term_accuracy_pct": 91.7,
+            "missed_terms": [
+              "MANAA"
+            ]
+          },
+          "word_native_word_revisions": 131,
+          "word_native_punct_revisions": 149,
+          "word_native_word_per_1000_words": 78.4
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1421,
+          "wer_pct": 6.34,
+          "wer_no_disfluencies_pct": 6.06,
+          "cpwer_pct": 6.34,
+          "diarization": {
+            "cpwer_pct": 6.34,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "s00",
+              "intervenant 2": "s01"
+            }
+          },
+          "cer_pct": 3.98,
+          "wer_detail": {
+            "S": 31,
+            "D": 20,
+            "I": 38,
+            "H": 1352
+          },
+          "word_equiv_revisions": 441,
+          "word_equiv_per_1000_words": 314.3,
+          "word_native_revisions": 257,
+          "word_native_insertions": 111,
+          "word_native_deletions": 146,
+          "word_native_per_1000_words": 183.2,
+          "word_pdf_path": "word_reports/noscribe-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 11,
+            "term_accuracy_pct": 78.6,
+            "missed_terms": [
+              "Catherine Boisneau",
+              "Paimpont",
+              "Neuvic"
+            ]
+          },
+          "word_native_word_revisions": 100,
+          "word_native_punct_revisions": 157,
+          "word_native_word_per_1000_words": 71.3
+        }
+      },
+      "rank": 8,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.3,
+      "word_error_ratio_vs_leader": 1.53,
+      "wer_diff_ci95_vs_leader": [
+        4.92,
+        12.72
+      ],
+      "p_value_vs_leader": 0.0
+    },
+    {
+      "tool_id": "happyscribe",
+      "display_name": "Happy Scribe",
+      "short_name": "Happy Scribe",
+      "category": "software",
+      "engine_version": "Moteur ASR propriétaire (fr-FR)",
+      "run_date": "2026-11-25",
+      "s1_revs": 241,
+      "s2_revs": 297,
+      "s3_revs": 281,
+      "mean_revisions": 273.0,
+      "s1_word_revs": 127,
+      "s2_word_revs": 142,
+      "s3_word_revs": 118,
+      "mean_word_revisions": 129.0,
+      "mean_punct_revisions": 144.0,
+      "word_revisions_per_1000_words": 93.9,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 198.7,
+      "mean_wer_pct": 10.89,
+      "mean_wer_no_disf_pct": 10.09,
+      "total_substitutions": 121,
+      "total_deletions": 24,
+      "total_insertions": 279,
+      "mean_cpwer_pct": 10.89,
+      "mean_cer_pct": 7.2,
+      "mean_term_accuracy_pct": 78.2,
+      "mean_rtf": 0.0806,
+      "median_rtf": 0.075,
+      "speed_factor_x": 12.4,
+      "rtf_measurement_mode": "ui_stopwatch",
+      "hardware_or_network_context": "SaaS Cloud UE (post-upload)",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1130,
+          "wer_pct": 16.05,
+          "wer_no_disfluencies_pct": 15.66,
+          "cpwer_pct": 16.05,
+          "diarization": {
+            "cpwer_pct": 16.05,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "orateur 1",
+              "intervenant 2": "orateur 2"
+            }
+          },
+          "cer_pct": 9.98,
+          "wer_detail": {
+            "S": 49,
+            "D": 18,
+            "I": 101,
+            "H": 980
+          },
+          "word_equiv_revisions": 504,
+          "word_equiv_per_1000_words": 481.4,
+          "word_native_revisions": 241,
+          "word_native_insertions": 95,
+          "word_native_deletions": 146,
+          "word_native_per_1000_words": 230.2,
+          "word_pdf_path": "word_reports/happyscribe-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 9,
+            "term_accuracy_pct": 64.3,
+            "missed_terms": [
+              "Aussois",
+              "Lelord",
+              "Lebovici",
+              "Bursztejn",
+              "Grémy"
+            ]
+          },
+          "word_native_word_revisions": 127,
+          "word_native_punct_revisions": 114,
+          "word_native_word_per_1000_words": 121.3
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1772,
+          "wer_pct": 8.5,
+          "wer_no_disfluencies_pct": 7.9,
+          "cpwer_pct": 8.5,
+          "diarization": {
+            "cpwer_pct": 8.5,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "orateur 1",
+              "intervenant 2": "orateur 2"
+            }
+          },
+          "cer_pct": 6.25,
+          "wer_detail": {
+            "S": 33,
+            "D": 4,
+            "I": 105,
+            "H": 1634
+          },
+          "word_equiv_revisions": 536,
+          "word_equiv_per_1000_words": 320.8,
+          "word_native_revisions": 297,
+          "word_native_insertions": 103,
+          "word_native_deletions": 194,
+          "word_native_per_1000_words": 177.7,
+          "word_pdf_path": "word_reports/happyscribe-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 11,
+            "term_accuracy_pct": 91.7,
+            "missed_terms": [
+              "MANAA"
+            ]
+          },
+          "word_native_word_revisions": 142,
+          "word_native_punct_revisions": 155,
+          "word_native_word_per_1000_words": 85.0
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1474,
+          "wer_pct": 8.13,
+          "wer_no_disfluencies_pct": 6.7,
+          "cpwer_pct": 8.13,
+          "diarization": {
+            "cpwer_pct": 8.13,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "orateur 1",
+              "intervenant 2": "orateur 2"
+            }
+          },
+          "cer_pct": 5.37,
+          "wer_detail": {
+            "S": 39,
+            "D": 2,
+            "I": 73,
+            "H": 1362
+          },
+          "word_equiv_revisions": 505,
+          "word_equiv_per_1000_words": 359.9,
+          "word_native_revisions": 281,
+          "word_native_insertions": 114,
+          "word_native_deletions": 167,
+          "word_native_per_1000_words": 200.3,
+          "word_pdf_path": "word_reports/happyscribe-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 11,
+            "term_accuracy_pct": 78.6,
+            "missed_terms": [
+              "Catherine Boisneau",
+              "Allier",
+              "Neuvic"
+            ]
+          },
+          "word_native_word_revisions": 118,
+          "word_native_punct_revisions": 163,
+          "word_native_word_per_1000_words": 84.1
+        }
+      },
+      "rank": 9,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.33,
+      "word_error_ratio_vs_leader": 1.57,
+      "wer_diff_ci95_vs_leader": [
+        4.68,
+        14.82
+      ],
+      "p_value_vs_leader": 0.0004
+    },
+    {
+      "tool_id": "assemblyai_stt_3_7",
+      "display_name": "AssemblyAI STT-3.7",
+      "short_name": "AssemblyAI 3.7",
+      "category": "api_model",
+      "engine_version": "assemblyai-stt-3-7 (fr, speaker_labels=true)",
+      "run_date": "2026-11-25",
+      "s1_revs": 252,
+      "s2_revs": 254,
+      "s3_revs": 283,
+      "mean_revisions": 263.0,
+      "s1_word_revs": 133,
+      "s2_word_revs": 139,
+      "s3_word_revs": 142,
+      "mean_word_revisions": 138.0,
+      "mean_punct_revisions": 125.0,
+      "word_revisions_per_1000_words": 100.5,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 191.5,
+      "mean_wer_pct": 12.55,
+      "mean_wer_no_disf_pct": 11.25,
+      "total_substitutions": 120,
+      "total_deletions": 46,
+      "total_insertions": 325,
+      "mean_cpwer_pct": 14.06,
+      "mean_cer_pct": 8.42,
+      "mean_term_accuracy_pct": 92.9,
+      "mean_rtf": 0.0127,
+      "median_rtf": 0.0124,
+      "speed_factor_x": 78.7,
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud AssemblyAI (post-upload)",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1135,
+          "wer_pct": 17.29,
+          "wer_no_disfluencies_pct": 16.71,
+          "cpwer_pct": 17.29,
+          "diarization": {
+            "cpwer_pct": 17.29,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 11.3,
+          "wer_detail": {
+            "S": 47,
+            "D": 23,
+            "I": 111,
+            "H": 977
+          },
+          "word_equiv_revisions": 522,
+          "word_equiv_per_1000_words": 498.6,
+          "word_native_revisions": 252,
+          "word_native_insertions": 111,
+          "word_native_deletions": 141,
+          "word_native_per_1000_words": 240.7,
+          "word_pdf_path": "word_reports/assemblyai_stt_3_7-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 12,
+            "term_accuracy_pct": 85.7,
+            "missed_terms": [
+              "Aussois",
+              "Bursztejn"
+            ]
+          },
+          "word_native_word_revisions": 133,
+          "word_native_punct_revisions": 119,
+          "word_native_word_per_1000_words": 127.0
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1761,
+          "wer_pct": 9.1,
+          "wer_no_disfluencies_pct": 8.56,
+          "cpwer_pct": 13.64,
+          "diarization": {
+            "cpwer_pct": 13.64,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 2",
+              "intervenant 2": "intervenant 1"
+            }
+          },
+          "cer_pct": 6.67,
+          "wer_detail": {
+            "S": 40,
+            "D": 11,
+            "I": 101,
+            "H": 1620
+          },
+          "word_equiv_revisions": 434,
+          "word_equiv_per_1000_words": 259.7,
+          "word_native_revisions": 254,
+          "word_native_insertions": 121,
+          "word_native_deletions": 133,
+          "word_native_per_1000_words": 152.0,
+          "word_pdf_path": "word_reports/assemblyai_stt_3_7-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 12,
+            "term_accuracy_pct": 100.0,
+            "missed_terms": []
+          },
+          "word_native_word_revisions": 139,
+          "word_native_punct_revisions": 115,
+          "word_native_word_per_1000_words": 83.2
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1504,
+          "wer_pct": 11.26,
+          "wer_no_disfluencies_pct": 8.48,
+          "cpwer_pct": 11.26,
+          "diarization": {
+            "cpwer_pct": 11.26,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 7.29,
+          "wer_detail": {
+            "S": 33,
+            "D": 12,
+            "I": 113,
+            "H": 1358
+          },
+          "word_equiv_revisions": 472,
+          "word_equiv_per_1000_words": 336.4,
+          "word_native_revisions": 283,
+          "word_native_insertions": 132,
+          "word_native_deletions": 151,
+          "word_native_per_1000_words": 201.7,
+          "word_pdf_path": "word_reports/assemblyai_stt_3_7-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 13,
+            "term_accuracy_pct": 92.9,
+            "missed_terms": [
+              "Catherine Boisneau"
+            ]
+          },
+          "word_native_word_revisions": 142,
+          "word_native_punct_revisions": 141,
+          "word_native_word_per_1000_words": 101.2
+        }
+      },
+      "rank": 10,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.28,
+      "word_error_ratio_vs_leader": 1.68,
+      "wer_diff_ci95_vs_leader": [
+        9.11,
+        18.92
+      ],
+      "p_value_vs_leader": 0.0
+    },
+    {
+      "tool_id": "sonix",
+      "display_name": "Sonix",
+      "short_name": "Sonix",
+      "category": "software",
+      "engine_version": "Moteur ASR propriétaire (fr-FR)",
+      "run_date": "2026-11-25",
+      "s1_revs": 287,
+      "s2_revs": 325,
+      "s3_revs": 316,
+      "mean_revisions": 309.33,
+      "s1_word_revs": 139,
+      "s2_word_revs": 172,
+      "s3_word_revs": 113,
+      "mean_word_revisions": 141.33,
+      "mean_punct_revisions": 168.0,
+      "word_revisions_per_1000_words": 102.9,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 225.2,
+      "mean_wer_pct": 12.83,
+      "mean_wer_no_disf_pct": 12.75,
+      "total_substitutions": 173,
+      "total_deletions": 42,
+      "total_insertions": 286,
+      "mean_cpwer_pct": 16.71,
+      "mean_cer_pct": 7.46,
+      "mean_term_accuracy_pct": 87.7,
+      "mean_rtf": 0.0828,
+      "median_rtf": 0.0717,
+      "speed_factor_x": 12.1,
+      "rtf_measurement_mode": "ui_stopwatch",
+      "hardware_or_network_context": "SaaS Cloud US (post-upload)",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1145,
+          "wer_pct": 18.72,
+          "wer_no_disfluencies_pct": 18.72,
+          "cpwer_pct": 29.89,
+          "diarization": {
+            "cpwer_pct": 29.89,
+            "ref_speakers": 2,
+            "hyp_speakers": 1,
+            "speaker_mapping": {
+              "intervenant 1": null,
+              "intervenant 2": "speaker 1"
+            }
+          },
+          "cer_pct": 11.14,
+          "wer_detail": {
+            "S": 56,
+            "D": 21,
+            "I": 119,
+            "H": 970
+          },
+          "word_equiv_revisions": 585,
+          "word_equiv_per_1000_words": 558.7,
+          "word_native_revisions": 287,
+          "word_native_insertions": 143,
+          "word_native_deletions": 144,
+          "word_native_per_1000_words": 274.1,
+          "word_pdf_path": "word_reports/sonix-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 11,
+            "term_accuracy_pct": 78.6,
+            "missed_terms": [
+              "Aussois",
+              "Lelord",
+              "Bursztejn"
+            ]
+          },
+          "word_native_word_revisions": 139,
+          "word_native_punct_revisions": 148,
+          "word_native_word_per_1000_words": 132.8
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1751,
+          "wer_pct": 10.35,
+          "wer_no_disfluencies_pct": 10.35,
+          "cpwer_pct": 10.83,
+          "diarization": {
+            "cpwer_pct": 10.83,
+            "ref_speakers": 2,
+            "hyp_speakers": 3,
+            "speaker_mapping": {
+              "intervenant 1": "speaker 2",
+              "intervenant 2": "speaker 3"
+            }
+          },
+          "cer_pct": 6.3,
+          "wer_detail": {
+            "S": 69,
+            "D": 12,
+            "I": 92,
+            "H": 1590
+          },
+          "word_equiv_revisions": 528,
+          "word_equiv_per_1000_words": 316.0,
+          "word_native_revisions": 325,
+          "word_native_insertions": 162,
+          "word_native_deletions": 163,
+          "word_native_per_1000_words": 194.5,
+          "word_pdf_path": "word_reports/sonix-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 11,
+            "term_accuracy_pct": 91.7,
+            "missed_terms": [
+              "C2RMF"
+            ]
+          },
+          "word_native_word_revisions": 172,
+          "word_native_punct_revisions": 153,
+          "word_native_word_per_1000_words": 102.9
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1469,
+          "wer_pct": 9.41,
+          "wer_no_disfluencies_pct": 9.19,
+          "cpwer_pct": 9.41,
+          "diarization": {
+            "cpwer_pct": 9.41,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "speaker 1",
+              "intervenant 2": "speaker 2"
+            }
+          },
+          "cer_pct": 4.94,
+          "wer_detail": {
+            "S": 48,
+            "D": 9,
+            "I": 75,
+            "H": 1346
+          },
+          "word_equiv_revisions": 507,
+          "word_equiv_per_1000_words": 361.4,
+          "word_native_revisions": 316,
+          "word_native_insertions": 170,
+          "word_native_deletions": 146,
+          "word_native_per_1000_words": 225.2,
+          "word_pdf_path": "word_reports/sonix-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 13,
+            "term_accuracy_pct": 92.9,
+            "missed_terms": [
+              "Catherine Boisneau"
+            ]
+          },
+          "word_native_word_revisions": 113,
+          "word_native_punct_revisions": 203,
+          "word_native_word_per_1000_words": 80.5
+        }
+      },
+      "rank": 11,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.5,
+      "word_error_ratio_vs_leader": 1.72,
+      "wer_diff_ci95_vs_leader": [
+        7.04,
+        17.8
+      ],
+      "p_value_vs_leader": 0.0
+    },
+    {
+      "tool_id": "speechmatics",
+      "display_name": "Speechmatics Ursa 2",
+      "short_name": "Speechmatics",
+      "category": "api_model",
+      "engine_version": "Speechmatics Ursa 2 (EU1, enhanced, fr, speaker diarization)",
+      "run_date": "2026-11-25",
+      "s1_revs": 286,
+      "s2_revs": 326,
+      "s3_revs": 315,
+      "mean_revisions": 309.0,
+      "s1_word_revs": 138,
+      "s2_word_revs": 172,
+      "s3_word_revs": 115,
+      "mean_word_revisions": 141.67,
+      "mean_punct_revisions": 167.33,
+      "word_revisions_per_1000_words": 103.1,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 224.9,
+      "mean_wer_pct": 12.79,
+      "mean_wer_no_disf_pct": 12.72,
+      "total_substitutions": 173,
+      "total_deletions": 43,
+      "total_insertions": 284,
+      "mean_cpwer_pct": 16.67,
+      "mean_cer_pct": 7.44,
+      "mean_term_accuracy_pct": 87.7,
+      "mean_rtf": 0.1509,
+      "median_rtf": 0.082,
+      "speed_factor_x": 6.6,
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud Speechmatics (post-upload)",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1143,
+          "wer_pct": 18.53,
+          "wer_no_disfluencies_pct": 18.53,
+          "cpwer_pct": 29.7,
+          "diarization": {
+            "cpwer_pct": 29.7,
+            "ref_speakers": 2,
+            "hyp_speakers": 1,
+            "speaker_mapping": {
+              "intervenant 1": null,
+              "intervenant 2": "intervenant 1"
+            }
+          },
+          "cer_pct": 11.01,
+          "wer_detail": {
+            "S": 56,
+            "D": 21,
+            "I": 117,
+            "H": 970
+          },
+          "word_equiv_revisions": 582,
+          "word_equiv_per_1000_words": 555.9,
+          "word_native_revisions": 286,
+          "word_native_insertions": 143,
+          "word_native_deletions": 143,
+          "word_native_per_1000_words": 273.2,
+          "word_pdf_path": "word_reports/speechmatics-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 11,
+            "term_accuracy_pct": 78.6,
+            "missed_terms": [
+              "Aussois",
+              "Lelord",
+              "Bursztejn"
+            ]
+          },
+          "word_native_word_revisions": 138,
+          "word_native_punct_revisions": 148,
+          "word_native_word_per_1000_words": 131.8
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1751,
+          "wer_pct": 10.35,
+          "wer_no_disfluencies_pct": 10.35,
+          "cpwer_pct": 10.83,
+          "diarization": {
+            "cpwer_pct": 10.83,
+            "ref_speakers": 2,
+            "hyp_speakers": 3,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 2",
+              "intervenant 2": "intervenant 3"
+            }
+          },
+          "cer_pct": 6.3,
+          "wer_detail": {
+            "S": 69,
+            "D": 12,
+            "I": 92,
+            "H": 1590
+          },
+          "word_equiv_revisions": 528,
+          "word_equiv_per_1000_words": 316.0,
+          "word_native_revisions": 326,
+          "word_native_insertions": 162,
+          "word_native_deletions": 164,
+          "word_native_per_1000_words": 195.1,
+          "word_pdf_path": "word_reports/speechmatics-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 11,
+            "term_accuracy_pct": 91.7,
+            "missed_terms": [
+              "C2RMF"
+            ]
+          },
+          "word_native_word_revisions": 172,
+          "word_native_punct_revisions": 154,
+          "word_native_word_per_1000_words": 102.9
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1468,
+          "wer_pct": 9.48,
+          "wer_no_disfluencies_pct": 9.27,
+          "cpwer_pct": 9.48,
+          "diarization": {
+            "cpwer_pct": 9.48,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 5.01,
+          "wer_detail": {
+            "S": 48,
+            "D": 10,
+            "I": 75,
+            "H": 1345
+          },
+          "word_equiv_revisions": 511,
+          "word_equiv_per_1000_words": 364.2,
+          "word_native_revisions": 315,
+          "word_native_insertions": 168,
+          "word_native_deletions": 147,
+          "word_native_per_1000_words": 224.5,
+          "word_pdf_path": "word_reports/speechmatics-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 13,
+            "term_accuracy_pct": 92.9,
+            "missed_terms": [
+              "Catherine Boisneau"
+            ]
+          },
+          "word_native_word_revisions": 115,
+          "word_native_punct_revisions": 200,
+          "word_native_word_per_1000_words": 82.0
+        }
+      },
+      "rank": 12,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.5,
+      "word_error_ratio_vs_leader": 1.73,
+      "wer_diff_ci95_vs_leader": [
+        7.47,
+        18.38
+      ],
+      "p_value_vs_leader": 0.0
+    },
+    {
+      "tool_id": "elevenlabs_scribe_v3",
+      "display_name": "ElevenLabs Scribe v3",
+      "short_name": "ElevenLabs v3",
+      "category": "api_model",
+      "engine_version": "scribe_v3 (language=fra, diarize=true)",
+      "run_date": "2026-11-25",
+      "s1_revs": 255,
+      "s2_revs": 230,
+      "s3_revs": 283,
+      "mean_revisions": 256.0,
+      "s1_word_revs": 157,
+      "s2_word_revs": 143,
+      "s3_word_revs": 160,
+      "mean_word_revisions": 153.33,
+      "mean_punct_revisions": 102.67,
+      "word_revisions_per_1000_words": 111.6,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 186.4,
+      "mean_wer_pct": 14.95,
+      "mean_wer_no_disf_pct": 11.79,
+      "total_substitutions": 107,
+      "total_deletions": 27,
+      "total_insertions": 450,
+      "mean_cpwer_pct": 14.95,
+      "mean_cer_pct": 9.97,
+      "mean_term_accuracy_pct": 87.7,
+      "mean_rtf": 0.0167,
+      "median_rtf": 0.0158,
+      "speed_factor_x": 59.9,
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud ElevenLabs",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1191,
+          "wer_pct": 21.01,
+          "wer_no_disfluencies_pct": 18.53,
+          "cpwer_pct": 21.01,
+          "diarization": {
+            "cpwer_pct": 21.01,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 13.66,
+          "wer_detail": {
+            "S": 46,
+            "D": 15,
+            "I": 159,
+            "H": 986
+          },
+          "word_equiv_revisions": 596,
+          "word_equiv_per_1000_words": 569.2,
+          "word_native_revisions": 255,
+          "word_native_insertions": 104,
+          "word_native_deletions": 151,
+          "word_native_per_1000_words": 243.6,
+          "word_pdf_path": "word_reports/elevenlabs_scribe_v3-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 11,
+            "term_accuracy_pct": 78.6,
+            "missed_terms": [
+              "Aussois",
+              "Bursztejn",
+              "Grémy"
+            ]
+          },
+          "word_native_word_revisions": 157,
+          "word_native_punct_revisions": 98,
+          "word_native_word_per_1000_words": 150.0
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1811,
+          "wer_pct": 10.95,
+          "wer_no_disfluencies_pct": 8.86,
+          "cpwer_pct": 10.95,
+          "diarization": {
+            "cpwer_pct": 10.95,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 7.85,
+          "wer_detail": {
+            "S": 29,
+            "D": 7,
+            "I": 147,
+            "H": 1635
+          },
+          "word_equiv_revisions": 485,
+          "word_equiv_per_1000_words": 290.2,
+          "word_native_revisions": 230,
+          "word_native_insertions": 90,
+          "word_native_deletions": 140,
+          "word_native_per_1000_words": 137.6,
+          "word_pdf_path": "word_reports/elevenlabs_scribe_v3-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 11,
+            "term_accuracy_pct": 91.7,
+            "missed_terms": [
+              "VIVACE"
+            ]
+          },
+          "word_native_word_revisions": 143,
+          "word_native_punct_revisions": 87,
+          "word_native_word_per_1000_words": 85.6
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1542,
+          "wer_pct": 12.9,
+          "wer_no_disfluencies_pct": 7.98,
+          "cpwer_pct": 12.9,
+          "diarization": {
+            "cpwer_pct": 12.9,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 8.39,
+          "wer_detail": {
+            "S": 32,
+            "D": 5,
+            "I": 144,
+            "H": 1366
+          },
+          "word_equiv_revisions": 549,
+          "word_equiv_per_1000_words": 391.3,
+          "word_native_revisions": 283,
+          "word_native_insertions": 110,
+          "word_native_deletions": 173,
+          "word_native_per_1000_words": 201.7,
+          "word_pdf_path": "word_reports/elevenlabs_scribe_v3-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 13,
+            "term_accuracy_pct": 92.9,
+            "missed_terms": [
+              "Catherine Boisneau"
+            ]
+          },
+          "word_native_word_revisions": 160,
+          "word_native_punct_revisions": 123,
+          "word_native_word_per_1000_words": 114.0
+        }
+      },
+      "rank": 13,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.24,
+      "word_error_ratio_vs_leader": 1.87,
+      "wer_diff_ci95_vs_leader": [
+        24.2,
+        34.69
+      ],
+      "p_value_vs_leader": 0.0
+    },
+    {
+      "tool_id": "openai_gpt_transcribe_diarize",
+      "display_name": "OpenAI GPT-4o Transcribe Diarize",
+      "short_name": "GPT Transcribe",
+      "category": "api_model",
+      "engine_version": "gpt-4o-transcribe-diarize (fr, diarized_json)",
+      "run_date": "2026-11-25",
+      "s1_revs": 289,
+      "s2_revs": 295,
+      "s3_revs": 300,
+      "mean_revisions": 294.67,
+      "s1_word_revs": 173,
+      "s2_word_revs": 177,
+      "s3_word_revs": 131,
+      "mean_word_revisions": 160.33,
+      "mean_punct_revisions": 134.33,
+      "word_revisions_per_1000_words": 116.7,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 214.5,
+      "mean_wer_pct": 15.91,
+      "mean_wer_no_disf_pct": 15.28,
+      "total_substitutions": 326,
+      "total_deletions": 47,
+      "total_insertions": 275,
+      "mean_cpwer_pct": 29.63,
+      "mean_cer_pct": 9.19,
+      "mean_term_accuracy_pct": 73.0,
+      "mean_rtf": 0.4297,
+      "median_rtf": 0.4307,
+      "speed_factor_x": 2.3,
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud OpenAI",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1117,
+          "wer_pct": 20.15,
+          "wer_no_disfluencies_pct": 19.68,
+          "cpwer_pct": 22.06,
+          "diarization": {
+            "cpwer_pct": 22.06,
+            "ref_speakers": 2,
+            "hyp_speakers": 6,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 11.7,
+          "wer_detail": {
+            "S": 87,
+            "D": 27,
+            "I": 97,
+            "H": 933
+          },
+          "word_equiv_revisions": 658,
+          "word_equiv_per_1000_words": 628.5,
+          "word_native_revisions": 289,
+          "word_native_insertions": 147,
+          "word_native_deletions": 142,
+          "word_native_per_1000_words": 276.0,
+          "word_pdf_path": "word_reports/openai_gpt_transcribe_diarize-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 8,
+            "term_accuracy_pct": 57.1,
+            "missed_terms": [
+              "INSERM",
+              "Salpêtrière",
+              "Aussois",
+              "Croisic",
+              "Lelord",
+              "Bursztejn"
+            ]
+          },
+          "word_native_word_revisions": 173,
+          "word_native_punct_revisions": 116,
+          "word_native_word_per_1000_words": 165.2
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1787,
+          "wer_pct": 18.67,
+          "wer_no_disfluencies_pct": 17.53,
+          "cpwer_pct": 57.93,
+          "diarization": {
+            "cpwer_pct": 57.93,
+            "ref_speakers": 2,
+            "hyp_speakers": 4,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 3"
+            }
+          },
+          "cer_pct": 11.19,
+          "wer_detail": {
+            "S": 176,
+            "D": 10,
+            "I": 126,
+            "H": 1485
+          },
+          "word_equiv_revisions": 765,
+          "word_equiv_per_1000_words": 457.8,
+          "word_native_revisions": 295,
+          "word_native_insertions": 154,
+          "word_native_deletions": 141,
+          "word_native_per_1000_words": 176.5,
+          "word_pdf_path": "word_reports/openai_gpt_transcribe_diarize-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 10,
+            "term_accuracy_pct": 83.3,
+            "missed_terms": [
+              "CNRS",
+              "MANAA"
+            ]
+          },
+          "word_native_word_revisions": 177,
+          "word_native_punct_revisions": 118,
+          "word_native_word_per_1000_words": 105.9
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1445,
+          "wer_pct": 8.91,
+          "wer_no_disfluencies_pct": 8.62,
+          "cpwer_pct": 8.91,
+          "diarization": {
+            "cpwer_pct": 8.91,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 4.68,
+          "wer_detail": {
+            "S": 63,
+            "D": 10,
+            "I": 52,
+            "H": 1330
+          },
+          "word_equiv_revisions": 489,
+          "word_equiv_per_1000_words": 348.5,
+          "word_native_revisions": 300,
+          "word_native_insertions": 167,
+          "word_native_deletions": 133,
+          "word_native_per_1000_words": 213.8,
+          "word_pdf_path": "word_reports/openai_gpt_transcribe_diarize-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 11,
+            "term_accuracy_pct": 78.6,
+            "missed_terms": [
+              "Catherine Boisneau",
+              "Paimpont",
+              "Neuvic"
+            ]
+          },
+          "word_native_word_revisions": 131,
+          "word_native_punct_revisions": 169,
+          "word_native_word_per_1000_words": 93.4
+        }
+      },
+      "rank": 14,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.43,
+      "word_error_ratio_vs_leader": 1.96,
+      "wer_diff_ci95_vs_leader": [
+        8.3,
+        17.85
+      ],
+      "p_value_vs_leader": 0.0
+    },
+    {
+      "tool_id": "microsoft_word_365",
+      "display_name": "Microsoft Word 365",
+      "short_name": "Word 365",
+      "category": "software",
+      "engine_version": "Word 365 Transcrire intégré (fr-FR)",
+      "run_date": "2026-11-25",
+      "s1_revs": 283,
+      "s2_revs": 247,
+      "s3_revs": 383,
+      "mean_revisions": 304.33,
+      "s1_word_revs": 168,
+      "s2_word_revs": 145,
+      "s3_word_revs": 170,
+      "mean_word_revisions": 161.0,
+      "mean_punct_revisions": 143.33,
+      "word_revisions_per_1000_words": 117.2,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 221.5,
+      "mean_wer_pct": 14.44,
+      "mean_wer_no_disf_pct": 13.92,
+      "total_substitutions": 188,
+      "total_deletions": 79,
+      "total_insertions": 293,
+      "mean_cpwer_pct": 14.75,
+      "mean_cer_pct": 8.19,
+      "mean_term_accuracy_pct": 82.9,
+      "mean_rtf": 0.04,
+      "median_rtf": 0.04,
+      "speed_factor_x": 25.0,
+      "rtf_measurement_mode": "ui_stopwatch",
+      "hardware_or_network_context": "Cloud Microsoft 365 (post-upload)",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1142,
+          "wer_pct": 20.34,
+          "wer_no_disfluencies_pct": 20.34,
+          "cpwer_pct": 20.73,
+          "diarization": {
+            "cpwer_pct": 20.73,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "présentateur 1",
+              "intervenant 2": "présentateur 2"
+            }
+          },
+          "cer_pct": 11.11,
+          "wer_detail": {
+            "S": 80,
+            "D": 19,
+            "I": 114,
+            "H": 948
+          },
+          "word_equiv_revisions": 603,
+          "word_equiv_per_1000_words": 575.9,
+          "word_native_revisions": 283,
+          "word_native_insertions": 137,
+          "word_native_deletions": 146,
+          "word_native_per_1000_words": 270.3,
+          "word_pdf_path": "word_reports/microsoft_word_365-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 10,
+            "term_accuracy_pct": 71.4,
+            "missed_terms": [
+              "Lelord",
+              "Lebovici",
+              "Bursztejn",
+              "Grémy"
+            ]
+          },
+          "word_native_word_revisions": 168,
+          "word_native_punct_revisions": 115,
+          "word_native_word_per_1000_words": 160.5
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1706,
+          "wer_pct": 9.16,
+          "wer_no_disfluencies_pct": 9.16,
+          "cpwer_pct": 9.75,
+          "diarization": {
+            "cpwer_pct": 9.75,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "présentateur 1",
+              "intervenant 2": "présentateur 2"
+            }
+          },
+          "cer_pct": 6.15,
+          "wer_detail": {
+            "S": 44,
+            "D": 37,
+            "I": 72,
+            "H": 1590
+          },
+          "word_equiv_revisions": 420,
+          "word_equiv_per_1000_words": 251.3,
+          "word_native_revisions": 247,
+          "word_native_insertions": 125,
+          "word_native_deletions": 122,
+          "word_native_per_1000_words": 147.8,
+          "word_pdf_path": "word_reports/microsoft_word_365-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 11,
+            "term_accuracy_pct": 91.7,
+            "missed_terms": [
+              "MANAA"
+            ]
+          },
+          "word_native_word_revisions": 145,
+          "word_native_punct_revisions": 102,
+          "word_native_word_per_1000_words": 86.8
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1487,
+          "wer_pct": 13.83,
+          "wer_no_disfluencies_pct": 12.26,
+          "cpwer_pct": 13.76,
+          "diarization": {
+            "cpwer_pct": 13.76,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "présentateur 1",
+              "intervenant 2": "présentateur 2"
+            }
+          },
+          "cer_pct": 7.31,
+          "wer_detail": {
+            "S": 64,
+            "D": 23,
+            "I": 107,
+            "H": 1316
+          },
+          "word_equiv_revisions": 653,
+          "word_equiv_per_1000_words": 465.4,
+          "word_native_revisions": 383,
+          "word_native_insertions": 186,
+          "word_native_deletions": 197,
+          "word_native_per_1000_words": 273.0,
+          "word_pdf_path": "word_reports/microsoft_word_365-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 12,
+            "term_accuracy_pct": 85.7,
+            "missed_terms": [
+              "Catherine Boisneau",
+              "OFB"
+            ]
+          },
+          "word_native_word_revisions": 170,
+          "word_native_punct_revisions": 213,
+          "word_native_word_per_1000_words": 121.2
+        }
+      },
+      "rank": 15,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.48,
+      "word_error_ratio_vs_leader": 1.96,
+      "wer_diff_ci95_vs_leader": [
+        18.91,
+        29.49
+      ],
+      "p_value_vs_leader": 0.0
+    },
+    {
+      "tool_id": "amberscript",
+      "display_name": "AmberScript",
+      "short_name": "AmberScript",
+      "category": "software",
+      "engine_version": "Moteur ASR propriétaire (fr-FR)",
+      "run_date": "2026-11-25",
+      "s1_revs": 310,
+      "s2_revs": 337,
+      "s3_revs": 340,
+      "mean_revisions": 329.0,
+      "s1_word_revs": 175,
+      "s2_word_revs": 180,
+      "s3_word_revs": 133,
+      "mean_word_revisions": 162.67,
+      "mean_punct_revisions": 166.33,
+      "word_revisions_per_1000_words": 118.4,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 239.5,
+      "mean_wer_pct": 15.0,
+      "mean_wer_no_disf_pct": 14.88,
+      "total_substitutions": 231,
+      "total_deletions": 34,
+      "total_insertions": 318,
+      "mean_cpwer_pct": 18.13,
+      "mean_cer_pct": 8.27,
+      "mean_term_accuracy_pct": 69.8,
+      "mean_rtf": 0.0439,
+      "median_rtf": 0.0417,
+      "speed_factor_x": 22.8,
+      "rtf_measurement_mode": "ui_stopwatch",
+      "hardware_or_network_context": "SaaS Cloud UE (post-upload)",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1159,
+          "wer_pct": 22.25,
+          "wer_no_disfluencies_pct": 22.16,
+          "cpwer_pct": 22.25,
+          "diarization": {
+            "cpwer_pct": 22.25,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "speaker 1",
+              "intervenant 2": "speaker 2"
+            }
+          },
+          "cer_pct": 13.06,
+          "wer_detail": {
+            "S": 89,
+            "D": 16,
+            "I": 128,
+            "H": 942
+          },
+          "word_equiv_revisions": 691,
+          "word_equiv_per_1000_words": 660.0,
+          "word_native_revisions": 310,
+          "word_native_insertions": 154,
+          "word_native_deletions": 156,
+          "word_native_per_1000_words": 296.1,
+          "word_pdf_path": "word_reports/amberscript-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 8,
+            "term_accuracy_pct": 57.1,
+            "missed_terms": [
+              "ARAPI",
+              "inadaptations",
+              "Aussois",
+              "Lelord",
+              "Bursztejn",
+              "Grémy"
+            ]
+          },
+          "word_native_word_revisions": 175,
+          "word_native_punct_revisions": 135,
+          "word_native_word_per_1000_words": 167.1
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1763,
+          "wer_pct": 11.49,
+          "wer_no_disfluencies_pct": 11.43,
+          "cpwer_pct": 20.89,
+          "diarization": {
+            "cpwer_pct": 20.89,
+            "ref_speakers": 2,
+            "hyp_speakers": 1,
+            "speaker_mapping": {
+              "intervenant 1": null,
+              "intervenant 2": "speaker 1"
+            }
+          },
+          "cer_pct": 6.53,
+          "wer_detail": {
+            "S": 78,
+            "D": 11,
+            "I": 103,
+            "H": 1582
+          },
+          "word_equiv_revisions": 595,
+          "word_equiv_per_1000_words": 356.1,
+          "word_native_revisions": 337,
+          "word_native_insertions": 163,
+          "word_native_deletions": 174,
+          "word_native_per_1000_words": 201.7,
+          "word_pdf_path": "word_reports/amberscript-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 8,
+            "term_accuracy_pct": 66.7,
+            "missed_terms": [
+              "CEA",
+              "C2RMF",
+              "LRMH",
+              "MANAA"
+            ]
+          },
+          "word_native_word_revisions": 180,
+          "word_native_punct_revisions": 157,
+          "word_native_word_per_1000_words": 107.7
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1483,
+          "wer_pct": 11.26,
+          "wer_no_disfluencies_pct": 11.05,
+          "cpwer_pct": 11.26,
+          "diarization": {
+            "cpwer_pct": 11.26,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "speaker 1",
+              "intervenant 2": "speaker 2"
+            }
+          },
+          "cer_pct": 5.23,
+          "wer_detail": {
+            "S": 64,
+            "D": 7,
+            "I": 87,
+            "H": 1332
+          },
+          "word_equiv_revisions": 560,
+          "word_equiv_per_1000_words": 399.1,
+          "word_native_revisions": 340,
+          "word_native_insertions": 178,
+          "word_native_deletions": 162,
+          "word_native_per_1000_words": 242.3,
+          "word_pdf_path": "word_reports/amberscript-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 12,
+            "term_accuracy_pct": 85.7,
+            "missed_terms": [
+              "Catherine Boisneau",
+              "OFB"
+            ]
+          },
+          "word_native_word_revisions": 133,
+          "word_native_punct_revisions": 207,
+          "word_native_word_per_1000_words": 94.8
+        }
+      },
+      "rank": 16,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.6,
+      "word_error_ratio_vs_leader": 1.98,
+      "wer_diff_ci95_vs_leader": [
+        7.8,
+        17.47
+      ],
+      "p_value_vs_leader": 0.0
+    },
+    {
+      "tool_id": "gladia",
+      "display_name": "Gladia",
+      "short_name": "Gladia",
+      "category": "api_model",
+      "engine_version": "Gladia solaria-3 (fr, diarization=true)",
+      "run_date": "2026-11-25",
+      "s1_revs": 307,
+      "s2_revs": 335,
+      "s3_revs": 331,
+      "mean_revisions": 324.33,
+      "s1_word_revs": 178,
+      "s2_word_revs": 203,
+      "s3_word_revs": 156,
+      "mean_word_revisions": 179.0,
+      "mean_punct_revisions": 145.33,
+      "word_revisions_per_1000_words": 130.3,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 236.1,
+      "mean_wer_pct": 14.6,
+      "mean_wer_no_disf_pct": 14.08,
+      "total_substitutions": 215,
+      "total_deletions": 55,
+      "total_insertions": 303,
+      "mean_cpwer_pct": 15.79,
+      "mean_cer_pct": 8.69,
+      "mean_term_accuracy_pct": 75.0,
+      "mean_rtf": 0.0178,
+      "median_rtf": 0.0163,
+      "speed_factor_x": 56.2,
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud Gladia (post-upload)",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1136,
+          "wer_pct": 20.73,
+          "wer_no_disfluencies_pct": 20.63,
+          "cpwer_pct": 21.68,
+          "diarization": {
+            "cpwer_pct": 21.68,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 12.14,
+          "wer_detail": {
+            "S": 78,
+            "D": 25,
+            "I": 114,
+            "H": 944
+          },
+          "word_equiv_revisions": 621,
+          "word_equiv_per_1000_words": 593.1,
+          "word_native_revisions": 307,
+          "word_native_insertions": 147,
+          "word_native_deletions": 160,
+          "word_native_per_1000_words": 293.2,
+          "word_pdf_path": "word_reports/gladia-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 10,
+            "term_accuracy_pct": 71.4,
+            "missed_terms": [
+              "Aussois",
+              "Lelord",
+              "Lebovici",
+              "Bursztejn"
+            ]
+          },
+          "word_native_word_revisions": 178,
+          "word_native_punct_revisions": 129,
+          "word_native_word_per_1000_words": 170.0
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1760,
+          "wer_pct": 12.09,
+          "wer_no_disfluencies_pct": 11.85,
+          "cpwer_pct": 14.72,
+          "diarization": {
+            "cpwer_pct": 14.72,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 7.85,
+          "wer_detail": {
+            "S": 83,
+            "D": 15,
+            "I": 104,
+            "H": 1573
+          },
+          "word_equiv_revisions": 561,
+          "word_equiv_per_1000_words": 335.7,
+          "word_native_revisions": 335,
+          "word_native_insertions": 167,
+          "word_native_deletions": 168,
+          "word_native_per_1000_words": 200.5,
+          "word_pdf_path": "word_reports/gladia-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 9,
+            "term_accuracy_pct": 75.0,
+            "missed_terms": [
+              "VIVACE",
+              "MANAA",
+              "RMN"
+            ]
+          },
+          "word_native_word_revisions": 203,
+          "word_native_punct_revisions": 132,
+          "word_native_word_per_1000_words": 121.5
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1473,
+          "wer_pct": 10.98,
+          "wer_no_disfluencies_pct": 9.76,
+          "cpwer_pct": 10.98,
+          "diarization": {
+            "cpwer_pct": 10.98,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 6.09,
+          "wer_detail": {
+            "S": 54,
+            "D": 15,
+            "I": 85,
+            "H": 1334
+          },
+          "word_equiv_revisions": 571,
+          "word_equiv_per_1000_words": 407.0,
+          "word_native_revisions": 331,
+          "word_native_insertions": 167,
+          "word_native_deletions": 164,
+          "word_native_per_1000_words": 235.9,
+          "word_pdf_path": "word_reports/gladia-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 11,
+            "term_accuracy_pct": 78.6,
+            "missed_terms": [
+              "Catherine Boisneau",
+              "Paimpont",
+              "filet barrage"
+            ]
+          },
+          "word_native_word_revisions": 156,
+          "word_native_punct_revisions": 175,
+          "word_native_word_per_1000_words": 111.2
+        }
+      },
+      "rank": 17,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.57,
+      "word_error_ratio_vs_leader": 2.18,
+      "wer_diff_ci95_vs_leader": [
+        8.18,
+        18.34
+      ],
+      "p_value_vs_leader": 0.0
+    },
+    {
+      "tool_id": "deepgram_nova_3",
+      "display_name": "Deepgram Nova-3",
+      "short_name": "Deepgram Nova-3",
+      "category": "api_model",
+      "engine_version": "nova-3 (fr, smart_format=true, diarize=true)",
+      "run_date": "2026-11-25",
+      "s1_revs": 282,
+      "s2_revs": 319,
+      "s3_revs": 315,
+      "mean_revisions": 305.33,
+      "s1_word_revs": 189,
+      "s2_word_revs": 214,
+      "s3_word_revs": 143,
+      "mean_word_revisions": 182.0,
+      "mean_punct_revisions": 123.33,
+      "word_revisions_per_1000_words": 132.5,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 222.3,
+      "mean_wer_pct": 15.55,
+      "mean_wer_no_disf_pct": 15.55,
+      "total_substitutions": 200,
+      "total_deletions": 67,
+      "total_insertions": 338,
+      "mean_cpwer_pct": 16.84,
+      "mean_cer_pct": 9.46,
+      "mean_term_accuracy_pct": 72.6,
+      "mean_rtf": 0.0084,
+      "median_rtf": 0.0081,
+      "speed_factor_x": 119.0,
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud Deepgram",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1173,
+          "wer_pct": 23.4,
+          "wer_no_disfluencies_pct": 23.4,
+          "cpwer_pct": 25.21,
+          "diarization": {
+            "cpwer_pct": 25.21,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 13.93,
+          "wer_detail": {
+            "S": 73,
+            "D": 23,
+            "I": 149,
+            "H": 951
+          },
+          "word_equiv_revisions": 619,
+          "word_equiv_per_1000_words": 591.2,
+          "word_native_revisions": 282,
+          "word_native_insertions": 125,
+          "word_native_deletions": 157,
+          "word_native_per_1000_words": 269.3,
+          "word_pdf_path": "word_reports/deepgram_nova_3-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 9,
+            "term_accuracy_pct": 64.3,
+            "missed_terms": [
+              "Aussois",
+              "Croisic",
+              "Lelord",
+              "Bursztejn",
+              "Grémy"
+            ]
+          },
+          "word_native_word_revisions": 189,
+          "word_native_punct_revisions": 93,
+          "word_native_word_per_1000_words": 180.5
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1754,
+          "wer_pct": 12.63,
+          "wer_no_disfluencies_pct": 12.63,
+          "cpwer_pct": 14.54,
+          "diarization": {
+            "cpwer_pct": 14.54,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 8.54,
+          "wer_detail": {
+            "S": 70,
+            "D": 29,
+            "I": 112,
+            "H": 1572
+          },
+          "word_equiv_revisions": 540,
+          "word_equiv_per_1000_words": 323.2,
+          "word_native_revisions": 319,
+          "word_native_insertions": 153,
+          "word_native_deletions": 166,
+          "word_native_per_1000_words": 190.9,
+          "word_pdf_path": "word_reports/deepgram_nova_3-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 9,
+            "term_accuracy_pct": 75.0,
+            "missed_terms": [
+              "MANAA",
+              "RMN",
+              "Marcoule"
+            ]
+          },
+          "word_native_word_revisions": 214,
+          "word_native_punct_revisions": 105,
+          "word_native_word_per_1000_words": 128.1
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1465,
+          "wer_pct": 10.62,
+          "wer_no_disfluencies_pct": 10.62,
+          "cpwer_pct": 10.76,
+          "diarization": {
+            "cpwer_pct": 10.76,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 5.9,
+          "wer_detail": {
+            "S": 57,
+            "D": 15,
+            "I": 77,
+            "H": 1331
+          },
+          "word_equiv_revisions": 478,
+          "word_equiv_per_1000_words": 340.7,
+          "word_native_revisions": 315,
+          "word_native_insertions": 183,
+          "word_native_deletions": 132,
+          "word_native_per_1000_words": 224.5,
+          "word_pdf_path": "word_reports/deepgram_nova_3-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 11,
+            "term_accuracy_pct": 78.6,
+            "missed_terms": [
+              "Catherine Boisneau",
+              "Paimpont",
+              "Roscoff"
+            ]
+          },
+          "word_native_word_revisions": 143,
+          "word_native_punct_revisions": 172,
+          "word_native_word_per_1000_words": 101.9
+        }
+      },
+      "rank": 18,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.48,
+      "word_error_ratio_vs_leader": 2.22,
+      "wer_diff_ci95_vs_leader": [
+        6.06,
+        16.61
+      ],
+      "p_value_vs_leader": 0.0
+    },
+    {
+      "tool_id": "microsoft_mai_transcribe_2",
+      "display_name": "Microsoft MAI-Transcribe-2",
+      "short_name": "MAI-Transcribe-2",
+      "category": "api_model",
+      "engine_version": "MAI-Transcribe-2 (Azure Fast Transcription 2025-10-15, MAI-Transcribe-2+diarization)",
+      "run_date": "2026-11-25",
+      "s1_revs": 304,
+      "s2_revs": 306,
+      "s3_revs": 344,
+      "mean_revisions": 318.0,
+      "s1_word_revs": 206,
+      "s2_word_revs": 212,
+      "s3_word_revs": 217,
+      "mean_word_revisions": 211.67,
+      "mean_punct_revisions": 106.33,
+      "word_revisions_per_1000_words": 154.1,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 231.5,
+      "mean_wer_pct": 20.77,
+      "mean_wer_no_disf_pct": 15.2,
+      "total_substitutions": 140,
+      "total_deletions": 28,
+      "total_insertions": 635,
+      "mean_cpwer_pct": 46.72,
+      "mean_cer_pct": 13.65,
+      "mean_term_accuracy_pct": 87.7,
+      "mean_rtf": 0.0088,
+      "median_rtf": 0.009,
+      "speed_factor_x": 113.6,
+      "rtf_measurement_mode": "api_wall_clock",
+      "hardware_or_network_context": "API Cloud Azure / Microsoft Foundry",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1291,
+          "wer_pct": 30.56,
+          "wer_no_disfluencies_pct": 25.5,
+          "cpwer_pct": 108.4,
+          "diarization": {
+            "cpwer_pct": 108.4,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 2",
+              "intervenant 2": "intervenant 1"
+            }
+          },
+          "cer_pct": 19.76,
+          "wer_detail": {
+            "S": 50,
+            "D": 13,
+            "I": 257,
+            "H": 984
+          },
+          "word_equiv_revisions": 751,
+          "word_equiv_per_1000_words": 717.3,
+          "word_native_revisions": 304,
+          "word_native_insertions": 113,
+          "word_native_deletions": 191,
+          "word_native_per_1000_words": 290.4,
+          "word_pdf_path": "word_reports/microsoft_mai_transcribe_2-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 11,
+            "term_accuracy_pct": 78.6,
+            "missed_terms": [
+              "Lelord",
+              "Lebovici",
+              "Bursztejn"
+            ]
+          },
+          "word_native_word_revisions": 206,
+          "word_native_punct_revisions": 98,
+          "word_native_word_per_1000_words": 196.8
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1846,
+          "wer_pct": 13.94,
+          "wer_no_disfluencies_pct": 10.35,
+          "cpwer_pct": 13.94,
+          "diarization": {
+            "cpwer_pct": 13.94,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 9.57,
+          "wer_detail": {
+            "S": 48,
+            "D": 5,
+            "I": 180,
+            "H": 1618
+          },
+          "word_equiv_revisions": 555,
+          "word_equiv_per_1000_words": 332.1,
+          "word_native_revisions": 306,
+          "word_native_insertions": 112,
+          "word_native_deletions": 194,
+          "word_native_per_1000_words": 183.1,
+          "word_pdf_path": "word_reports/microsoft_mai_transcribe_2-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 11,
+            "term_accuracy_pct": 91.7,
+            "missed_terms": [
+              "MANAA"
+            ]
+          },
+          "word_native_word_revisions": 212,
+          "word_native_punct_revisions": 94,
+          "word_native_word_per_1000_words": 126.9
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1591,
+          "wer_pct": 17.82,
+          "wer_no_disfluencies_pct": 9.76,
+          "cpwer_pct": 17.82,
+          "diarization": {
+            "cpwer_pct": 17.82,
+            "ref_speakers": 2,
+            "hyp_speakers": 2,
+            "speaker_mapping": {
+              "intervenant 1": "intervenant 1",
+              "intervenant 2": "intervenant 2"
+            }
+          },
+          "cer_pct": 11.61,
+          "wer_detail": {
+            "S": 42,
+            "D": 10,
+            "I": 198,
+            "H": 1351
+          },
+          "word_equiv_revisions": 614,
+          "word_equiv_per_1000_words": 437.6,
+          "word_native_revisions": 344,
+          "word_native_insertions": 132,
+          "word_native_deletions": 212,
+          "word_native_per_1000_words": 245.2,
+          "word_pdf_path": "word_reports/microsoft_mai_transcribe_2-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 13,
+            "term_accuracy_pct": 92.9,
+            "missed_terms": [
+              "Catherine Boisneau"
+            ]
+          },
+          "word_native_word_revisions": 217,
+          "word_native_punct_revisions": 127,
+          "word_native_word_per_1000_words": 154.7
+        }
+      },
+      "rank": 19,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.54,
+      "word_error_ratio_vs_leader": 2.58,
+      "wer_diff_ci95_vs_leader": [
+        16.5,
+        28.46
+      ],
+      "p_value_vs_leader": 0.0
+    },
+    {
+      "tool_id": "nvidia_parakeet_v3",
+      "display_name": "NVIDIA Parakeet TDT v3 (Open-Weights)",
+      "short_name": "NVIDIA Parakeet v3",
+      "category": "api_model",
+      "engine_version": "nvidia/parakeet-tdt-0.6b-v3 (ONNX FP32 + Silero VAD, sans diarisation)",
+      "run_date": "2026-11-25",
+      "s1_revs": 356,
+      "s2_revs": 315,
+      "s3_revs": 392,
+      "mean_revisions": 354.33,
+      "s1_word_revs": 225,
+      "s2_word_revs": 216,
+      "s3_word_revs": 220,
+      "mean_word_revisions": 220.33,
+      "mean_punct_revisions": 134.0,
+      "word_revisions_per_1000_words": 160.4,
+      "total_ref_words": 4121,
+      "revisions_per_1000_words": 257.9,
+      "mean_wer_pct": 26.53,
+      "mean_wer_no_disf_pct": 25.26,
+      "total_substitutions": 475,
+      "total_deletions": 226,
+      "total_insertions": 358,
+      "mean_cpwer_pct": 35.45,
+      "mean_cer_pct": 16.64,
+      "mean_term_accuracy_pct": 70.2,
+      "mean_rtf": 0.1549,
+      "median_rtf": 0.1534,
+      "speed_factor_x": 6.5,
+      "rtf_measurement_mode": "local_wall_clock",
+      "hardware_or_network_context": "Local macOS 26.6.2 — Apple M1 Pro, 16 Go RAM (onnx-asr CPU FP32 + Silero VAD)",
+      "samples": {
+        "sample_01": {
+          "ref_words": 1047,
+          "hyp_words": 1169,
+          "wer_pct": 33.43,
+          "wer_no_disfluencies_pct": 31.9,
+          "cpwer_pct": 43.94,
+          "diarization": {
+            "cpwer_pct": 43.94,
+            "ref_speakers": 2,
+            "hyp_speakers": 1,
+            "speaker_mapping": {
+              "intervenant 1": null,
+              "intervenant 2": "__speaker_0__"
+            }
+          },
+          "cer_pct": 19.63,
+          "wer_detail": {
+            "S": 158,
+            "D": 35,
+            "I": 157,
+            "H": 854
+          },
+          "word_equiv_revisions": 992,
+          "word_equiv_per_1000_words": 947.5,
+          "word_native_revisions": 356,
+          "word_native_insertions": 171,
+          "word_native_deletions": 185,
+          "word_native_per_1000_words": 340.0,
+          "word_pdf_path": "word_reports/nvidia_parakeet_v3-sample_01.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 8,
+            "term_accuracy_pct": 57.1,
+            "missed_terms": [
+              "Salpêtrière",
+              "Aussois",
+              "Lelord",
+              "Lebovici",
+              "Bursztejn",
+              "Grémy"
+            ]
+          },
+          "word_native_word_revisions": 225,
+          "word_native_punct_revisions": 131,
+          "word_native_word_per_1000_words": 214.9
+        },
+        "sample_02": {
+          "ref_words": 1671,
+          "hyp_words": 1636,
+          "wer_pct": 22.92,
+          "wer_no_disfluencies_pct": 22.44,
+          "cpwer_pct": 30.4,
+          "diarization": {
+            "cpwer_pct": 30.4,
+            "ref_speakers": 2,
+            "hyp_speakers": 1,
+            "speaker_mapping": {
+              "intervenant 1": null,
+              "intervenant 2": "__speaker_0__"
+            }
+          },
+          "cer_pct": 16.22,
+          "wer_detail": {
+            "S": 150,
+            "D": 134,
+            "I": 99,
+            "H": 1387
+          },
+          "word_equiv_revisions": 867,
+          "word_equiv_per_1000_words": 518.9,
+          "word_native_revisions": 315,
+          "word_native_insertions": 154,
+          "word_native_deletions": 161,
+          "word_native_per_1000_words": 188.5,
+          "word_pdf_path": "word_reports/nvidia_parakeet_v3-sample_02.pdf",
+          "term_accuracy": {
+            "terms_tested": 12,
+            "terms_found": 9,
+            "term_accuracy_pct": 75.0,
+            "missed_terms": [
+              "MANAA",
+              "Marcoule",
+              "instrumentation"
+            ]
+          },
+          "word_native_word_revisions": 216,
+          "word_native_punct_revisions": 99,
+          "word_native_word_per_1000_words": 129.3
+        },
+        "sample_03": {
+          "ref_words": 1403,
+          "hyp_words": 1448,
+          "wer_pct": 23.24,
+          "wer_no_disfluencies_pct": 21.45,
+          "cpwer_pct": 32.0,
+          "diarization": {
+            "cpwer_pct": 32.0,
+            "ref_speakers": 2,
+            "hyp_speakers": 1,
+            "speaker_mapping": {
+              "intervenant 1": null,
+              "intervenant 2": "__speaker_0__"
+            }
+          },
+          "cer_pct": 14.07,
+          "wer_detail": {
+            "S": 167,
+            "D": 57,
+            "I": 102,
+            "H": 1179
+          },
+          "word_equiv_revisions": 901,
+          "word_equiv_per_1000_words": 642.2,
+          "word_native_revisions": 392,
+          "word_native_insertions": 192,
+          "word_native_deletions": 200,
+          "word_native_per_1000_words": 279.4,
+          "word_pdf_path": "word_reports/nvidia_parakeet_v3-sample_03.pdf",
+          "term_accuracy": {
+            "terms_tested": 14,
+            "terms_found": 11,
+            "term_accuracy_pct": 78.6,
+            "missed_terms": [
+              "Catherine Boisneau",
+              "Allier",
+              "Paimpont"
+            ]
+          },
+          "word_native_word_revisions": 220,
+          "word_native_punct_revisions": 172,
+          "word_native_word_per_1000_words": 156.8
+        }
+      },
+      "rank": 20,
+      "is_leader": false,
+      "error_ratio_vs_leader": 1.72,
+      "word_error_ratio_vs_leader": 2.69,
+      "wer_diff_ci95_vs_leader": [
+        28.62,
+        39.2
+      ],
+      "p_value_vs_leader": 0.0
+    }
+  ]
+}
